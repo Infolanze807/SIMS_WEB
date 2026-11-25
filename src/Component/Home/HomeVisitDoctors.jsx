@@ -107,7 +107,7 @@ const HomeVisitDoctors = () => {
             </h2>
 
             <p className="max-w-md text-sm leading-relaxed text-slate-200 sm:text-[15px]">
-              SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–40 minutes.
+              SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–45 minutes.
             </p>
 
             {/* <Link

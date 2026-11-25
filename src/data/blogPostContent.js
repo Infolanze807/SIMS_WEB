@@ -10,16 +10,32 @@ import { CHRONIC_PAIN_HOME_PHYSIOTHERAPY_ARTICLE } from './chronicPainHomePhysio
 import { SAME_DAY_LAB_CHECKUPS_AT_HOME_ARTICLE } from './sameDayLabCheckupsAtHomeArticle';
 import { DUBAI_RUN_2026_RECOVERY_ARTICLE } from './dubaiRun2026RecoveryArticle';
 import { MENS_HEALTH_MONTH_HOME_CARE_ARTICLE } from './mensHealthMonthHomeCareArticle';
+import {
+  PERSISTENT_ACIDITY_STOMACH_PAIN_ARTICLE,
+  PERSISTENT_ACIDITY_STOMACH_PAIN_FAQS,
+} from './persistentAcidityStomachPainArticle';
 
 export const BLOG_POST_CONTENT = {
-  'mens-health-month-complete-medical-care-at-home-dubai': {
+  'persistent-acidity-stomach-pain-doctor-at-home-dubai': {
     previousSlug: null,
+    nextSlug: 'mens-health-month-complete-medical-care-at-home-dubai',
+    cta: {
+      title: 'Book a Doctor at Home for Acidity & Stomach Pain',
+      description:
+        'Arrange a DHA-licensed doctor visit, H. pylori testing, or IV symptom relief at your home, office, or hotel in Dubai. Call or WhatsApp +971 52 523 1028 for 24/7 appointments across Al Barsha, Downtown, Dubai Marina, JVC, and surrounding communities.',
+      buttonText: 'Call +971 52 523 1028',
+    },
+    sections: PERSISTENT_ACIDITY_STOMACH_PAIN_ARTICLE,
+    faqs: PERSISTENT_ACIDITY_STOMACH_PAIN_FAQS,
+  },
+  'mens-health-month-complete-medical-care-at-home-dubai': {
+    previousSlug: 'persistent-acidity-stomach-pain-doctor-at-home-dubai',
     nextSlug: 'same-day-std-vitamin-full-body-checkups-at-home-dubai',
     cta: {
       title: 'Book Men’s Health Care at Home',
       description:
-        'Arrange a DHA-licensed doctor visit, men’s health blood panel, or recovery IV drip at your home or hotel in Dubai. Call or WhatsApp +971525231028 for 24/7 appointments across Downtown, DIFC, Dubai Marina, Palm Jumeirah, and surrounding communities.',
-      buttonText: 'Call +971525231028',
+        'Arrange a DHA-licensed doctor visit, men’s health blood panel, or recovery IV drip at your home or hotel in Dubai. Call or WhatsApp +971 52 523 1028 for 24/7 appointments across Downtown, DIFC, Dubai Marina, Palm Jumeirah, and surrounding communities.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: MENS_HEALTH_MONTH_HOME_CARE_ARTICLE,
   },
@@ -29,8 +45,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Book Same-Day Lab Tests at Home',
       description:
-        'Schedule confidential STD screening, vitamin panels, or a full body checkup with a DHA-licensed nurse at your home, hotel, or office in Dubai. Call +971525231028 for same-day appointments across Dubai Marina, Downtown, Jumeirah, Business Bay, and surrounding communities.',
-      buttonText: 'Call +971525231028',
+        'Schedule confidential STD screening, vitamin panels, or a full body checkup with a DHA-licensed nurse at your home, hotel, or office in Dubai. Call +971 52 523 1028 for same-day appointments across Dubai Marina, Downtown, Jumeirah, Business Bay, and surrounding communities.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: SAME_DAY_LAB_CHECKUPS_AT_HOME_ARTICLE,
   },
@@ -40,8 +56,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Book Post-Race Recovery at Home',
       description:
-        'Arrange DHA-licensed IV hydration, sports physiotherapy, or clinical injury screening at your home after Dubai Run 2026. Call +971525231028 for appointments across Downtown Dubai, Dubai Marina, Palm Jumeirah, Business Bay, and surrounding communities.',
-      buttonText: 'Call +971525231028',
+        'Arrange DHA-licensed IV hydration, sports physiotherapy, or clinical injury screening at your home after Dubai Run 2026. Call +971 52 523 1028 for appointments across Downtown Dubai, Dubai Marina, Palm Jumeirah, Business Bay, and surrounding communities.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: DUBAI_RUN_2026_RECOVERY_ARTICLE,
   },
@@ -51,8 +67,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Ready for Early Peace of Mind?',
       description:
-        'Start your pregnancy journey with complete clarity, safety, and comfort. Book your DHA-licensed At-Home NIPT Test in Dubai today. WhatsApp or call +971525231028, and a discreet, professional sample collection will be arranged at your home, hotel, or suite.',
-      buttonText: 'Call +971525231028',
+        'Start your pregnancy journey with complete clarity, safety, and comfort. Book your DHA-licensed At-Home NIPT Test in Dubai today. WhatsApp or call +971 52 523 1028, and a discreet, professional sample collection will be arranged at your home, hotel, or suite.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -258,8 +274,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Book Your At-Home Blood Test at Home in Dubai',
       description:
-        'Booking a rapid sample collection with SIMS Home Healthcare takes less than two minutes. Call or message +971525231028 for instant 24/7 dispatch. Our teams cover all Dubai communities, including Downtown Dubai, Dubai Marina, Business Bay, Palm Jumeirah, JBR, Al Barsha, and Arabian Ranches.',
-      buttonText: 'Call +971525231028',
+        'Booking a rapid sample collection with SIMS Home Healthcare takes less than two minutes. Call or message +971 52 523 1028 for instant 24/7 dispatch. Our teams cover all Dubai communities, including Downtown Dubai, Dubai Marina, Business Bay, Palm Jumeirah, JBR, Al Barsha, and Arabian Ranches.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -271,7 +287,7 @@ export const BLOG_POST_CONTENT = {
         type: 'bullets',
         items: [
           'What is an at-home blood test? A DHA-certified nurse or phlebotomist visits your home, hotel, or office in Dubai to collect blood samples using sterile equipment, delivering them directly to accredited diagnostic laboratories.',
-          'Rapid Response & Sample Collection: A certified clinician reaches your doorstep anywhere in Dubai within 30 to 60 minutes of booking.',
+          'Rapid Response & Sample Collection: A certified clinician reaches your doorstep anywhere in Dubai within 30 to 45 minutes of booking.',
           'Customized & Tailored Testing: Patients can build fully customized blood test packages or add specific biomarkers based on personal health goals or doctor recommendations.',
           'Accuracy & Standards: Mobile lab tests follow the exact same laboratory processing, cold-chain handling, and safety standards as hospital clinic visits.',
           'Turnaround Time: Digital results are delivered securely via email or WhatsApp within 12 to 24 hours.',
@@ -298,7 +314,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Instead of commuting through Dubai traffic, waiting in hospital reception lounges, or taking time off work, a licensed nurse brings medical-grade blood extraction equipment straight to your doorstep within 30 to 60 minutes. The samples are immediately secured in temperature-controlled bio-transport units and dispatched to accredited Dubai health laboratories for processing.',
+          'Instead of commuting through Dubai traffic, waiting in hospital reception lounges, or taking time off work, a licensed nurse brings medical-grade blood extraction equipment straight to your doorstep within 30 to 45 minutes. The samples are immediately secured in temperature-controlled bio-transport units and dispatched to accredited Dubai health laboratories for processing.',
         ],
       },
       {
@@ -316,7 +332,7 @@ export const BLOG_POST_CONTENT = {
         type: 'bullets',
         items: [
           'Select or Customize Your Test: Choose a pre-designed health package or request a tailored biomarker selection based on your specific health requirements or prescription.',
-          'Rapid Professional Visit: A DHA-licensed nurse or phlebotomist arrives at your location within 30 to 60 minutes with sterile, single-use phlebotomy kits.',
+          'Rapid Professional Visit: A DHA-licensed nurse or phlebotomist arrives at your location within 30 to 45 minutes with sterile, single-use phlebotomy kits.',
           'Painless Sample Collection: The extraction takes less than 10 minutes following international sanitary protocols.',
           'Cold-Chain Specimen Transport: Blood samples are placed in refrigerated containers to maintain sample integrity during transport.',
           'Fast Digital Delivery: Lab reports are reviewed by certified pathologists and sent directly to your phone or email, complete with doctor recommendations.',
@@ -422,7 +438,7 @@ export const BLOG_POST_CONTENT = {
           [
             'Response & Arrival',
             'Travel + registration time',
-            'Sample collector arrives in 30–60 minutes',
+            'Sample collector arrives in 30–45 minutes',
           ],
           [
             'Travel & Traffic',
@@ -431,7 +447,7 @@ export const BLOG_POST_CONTENT = {
           ],
           [
             'Waiting Time',
-            '30–60 minutes in waiting areas',
+            '30–45 minutes in waiting areas',
             'Instant appointment at your exact time',
           ],
           [
@@ -456,7 +472,7 @@ export const BLOG_POST_CONTENT = {
       {
         question: 'How fast does the phlebotomist arrive for sample collection?',
         answer:
-          'With SIMS Home Healthcare’s 24/7 rapid response service across Dubai, a DHA-certified professional typically arrives at your home, hotel room, or office within 30 to 60 minutes of booking confirmation.',
+          'With SIMS Home Healthcare’s 24/7 rapid response service across Dubai, a DHA-certified professional typically arrives at your home, hotel room, or office within 30 to 45 minutes of booking confirmation.',
       },
       {
         question: 'Can I request specific customized blood tests that are not in a standard package?',
@@ -487,7 +503,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Take Control of Your Health at Home',
       description:
         'You do not have to live with persistent pain or rely indefinitely on medications and invasive procedures. SIMS Home Healthcare brings customized in-home physical therapy to your doorstep, helping you rebuild confidence, move comfortably, and work toward long-term recovery in the environment that matters most. Consult a qualified healthcare professional before changing prescribed medication or treatment.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: CHRONIC_PAIN_HOME_PHYSIOTHERAPY_ARTICLE,
   },
@@ -497,8 +513,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Call SIMS Home Healthcare for a Doctor at Your Hotel',
       description:
-        "Don't let an illness ruin your plans to travel. SIMS Home Healthcare is here for you if you're worried about your health while you're in Dubai or need reliable medical care at your hotel. You can book a visit online or call us at +971525231028 for help right away. Let us bring the medical care to you so you can relax and enjoy your time in Dubai.",
-      buttonText: 'Call +971525231028',
+        "Don't let an illness ruin your plans to travel. SIMS Home Healthcare is here for you if you're worried about your health while you're in Dubai or need reliable medical care at your hotel. You can book a visit online or call us at +971 52 523 1028 for help right away. Let us bring the medical care to you so you can relax and enjoy your time in Dubai.",
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: DOCTOR_ON_CALL_HOTEL_ARTICLE,
   },
@@ -508,8 +524,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Book IV Therapy at Your Dubai Marina Hotel',
       description:
-        'If you are feeling tired, dehydrated, or in need of extra wellness support during your stay in Dubai, SIMS Home Healthcare is here to help. Book a visit or call +971525231028. IV therapy is supervised by DHA-certified doctors and brought directly to you.',
-      buttonText: 'Call +971525231028',
+        'If you are feeling tired, dehydrated, or in need of extra wellness support during your stay in Dubai, SIMS Home Healthcare is here to help. Book a visit or call +971 52 523 1028. IV therapy is supervised by DHA-certified doctors and brought directly to you.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -997,8 +1013,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Book a Doctor at Your Dubai Hotel',
       description:
-        'If you need medical help while staying in a hotel in Dubai, SIMS Home Healthcare brings professional care to you within 30–40 minutes. Book a visit by call or WhatsApp on +971525231028.',
-      buttonText: 'Call +971525231028',
+        'If you need medical help while staying in a hotel in Dubai, SIMS Home Healthcare brings professional care to you within 30–45 minutes. Book a visit by call or WhatsApp on +971 52 523 1028.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -1374,7 +1390,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'We bring care to you within 30–40 minutes in Dubai, whether it is a minor illness, a vaccination, or support for a long-term health problem. To arrange a visit, call or WhatsApp +971525231028.',
+          'We bring care to you within 30–45 minutes in Dubai, whether it is a minor illness, a vaccination, or support for a long-term health problem. To arrange a visit, call or WhatsApp +971 52 523 1028.',
         ],
       },
       {
@@ -1398,7 +1414,7 @@ export const BLOG_POST_CONTENT = {
       {
         question: 'When can a doctor on call get there?',
         answer:
-          'A doctor on call usually arrives quickly. SIMS Home Healthcare aims to reach hotel guests in Dubai within 30–40 minutes, and urgent cases that are still suitable for a hotel visit are given priority.',
+          'A doctor on call usually arrives quickly. SIMS Home Healthcare aims to reach hotel guests in Dubai within 30–45 minutes, and urgent cases that are still suitable for a hotel visit are given priority.',
       },
       {
         question: 'Can a doctor on call give IV therapy to people staying in hotels?',
@@ -1434,7 +1450,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Book a Hotel Doctor in Dubai',
       description:
         'If you feel unwell in your hotel, SIMS Home Healthcare can send a licensed physician to your room. Care is available 24/7 across Dubai, including evenings, weekends, and public holidays.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -1646,7 +1662,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Ready to Book Your IV Drip at Home?',
       description:
         'IV therapy at home in Dubai isn’t a luxury reserved for the few—it’s practical, effective, and increasingly accessible. Contact SIMS Home Healthcare to book your session. A DHA-licensed nurse can be at your door, often within the hour.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -1704,7 +1720,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'list',
         items: [
-          { label: 'Rapid rehydration:', text: 'Restores fluid and electrolyte balance in 30–60 minutes.' },
+          { label: 'Rapid rehydration:', text: 'Restores fluid and electrolyte balance in 30–45 minutes.' },
           { label: 'Sustained energy boost:', text: 'B12, magnesium, and amino acid infusions give you clean energy without a crash.' },
           { label: 'Immune system support:', text: 'High-dose Vitamin C and Zinc prime your defences against illness and seasonal infections.' },
           { label: 'Skin radiance and anti-ageing:', text: 'Glutathione drips, the cornerstone of the vitamin IV drip Dubai trend, visibly brighten skin and combat oxidative stress.' },
@@ -1841,7 +1857,7 @@ export const BLOG_POST_CONTENT = {
       {
         question: 'What is IV drip therapy, and how does it work?',
         answer:
-          'IV drip therapy delivers fluids, vitamins, minerals, and electrolytes directly into the bloodstream through a small intravenous cannula. Because it bypasses the digestive system, your body absorbs close to 100% of the nutrients, far more than oral supplements. A typical session takes 30–60 minutes and is administered by a licensed healthcare professional.',
+          'IV drip therapy delivers fluids, vitamins, minerals, and electrolytes directly into the bloodstream through a small intravenous cannula. Because it bypasses the digestive system, your body absorbs close to 100% of the nutrients, far more than oral supplements. A typical session takes 30–45 minutes and is administered by a licensed healthcare professional.',
       },
       {
         question: 'Is an IV drip at home safe in Dubai?',
@@ -1877,7 +1893,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Book a Home Doctor Visit Today',
       description:
         'SIMS Home Healthcare is here to make the process seamless. Whether it’s a weekday afternoon or the middle of a Friday night, our doctors come to you—fully equipped, fully licensed, and fully focused on your recovery.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -1961,7 +1977,7 @@ export const BLOG_POST_CONTENT = {
         type: 'list',
         items: [
           { label: 'DHA-licensed doctors and facilities', text: '— verify credentials before booking' },
-          { label: 'Clear response time commitment', text: '— most reputable providers aim for arrival within 30–60 minutes' },
+          { label: 'Clear response time commitment', text: '— most reputable providers aim for arrival within 30–45 minutes' },
           { label: 'Transparent pricing', text: '— know the consultation fee upfront with no hidden charges' },
           { label: '24/7 availability', text: '— illness doesn’t keep office hours, and neither should your healthcare provider' },
           {
@@ -2162,7 +2178,7 @@ export const BLOG_POST_CONTENT = {
       {
         question: 'How quickly can a home doctor arrive in Dubai?',
         answer:
-          'Most reputable providers aim to have a doctor at your door within 30 to 60 minutes of booking, depending on your location and the time of day. During peak hours, it’s worth calling ahead so your appointment can be scheduled accurately.',
+          'Most reputable providers aim to have a doctor at your door within 30 to 45 minutes of booking, depending on your location and the time of day. During peak hours, it’s worth calling ahead so your appointment can be scheduled accurately.',
       },
       {
         question: 'Is a home doctor visit in Dubai covered by insurance?',
@@ -2197,8 +2213,8 @@ export const BLOG_POST_CONTENT = {
     cta: {
       title: 'Book a Home Visit Doctor in Dubai — 24/7, Any Area',
       description:
-        'Ready to book a home visit doctor in Dubai? Call us now on +971525231028 or WhatsApp us to get a DHA-licensed doctor at your door, any time of day or night.',
-      buttonText: 'Call +971525231028',
+        'Ready to book a home visit doctor in Dubai? Call us now on +971 52 523 1028 or WhatsApp us to get a DHA-licensed doctor at your door, any time of day or night.',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -2517,7 +2533,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Book a Doctor at Your Hotel in Dubai',
       description:
         'If you’re feeling unwell, don’t wait or struggle to travel. Book a doctor at your hotel and get treated comfortably, safely, and quickly—available 24/7 across Dubai.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -2835,7 +2851,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Post-Surgery & Rehabilitation Care at Home in Dubai',
       description:
         'With SIMS Home Healthcare’s post-surgery and rehabilitation services in Dubai, recovery becomes smoother, safer, and more comfortable. Our expert team ensures patients receive high-quality, compassionate care at home—helping them regain independence and return to daily life with confidence.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -2930,7 +2946,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Book Lab Tests at Home in Dubai',
       description:
         'With SIMS Home Healthcare’s home lab testing services, taking care of your health has never been easier. Accurate, fast, and professional—these services provide peace of mind while keeping you safe and comfortable at home.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -3019,7 +3035,7 @@ export const BLOG_POST_CONTENT = {
       title: 'Book a Doctor on Call in Dubai — 24/7',
       description:
         'Take the stress out of medical emergencies—contact SIMS Home Healthcare today and have a professional doctor on call whenever you need one. Available across Dubai, 24/7.',
-      buttonText: 'Call +971525231028',
+      buttonText: 'Call +971 52 523 1028',
     },
     sections: [
       {
@@ -3056,7 +3072,7 @@ export const BLOG_POST_CONTENT = {
           },
           {
             label: 'Fast Response:',
-            text: 'Most requests are attended within 30–60 minutes, ensuring timely care.',
+            text: 'Most requests are attended within 30–45 minutes, ensuring timely care.',
           },
           {
             label: 'Licensed Professionals:',

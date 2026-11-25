@@ -12,14 +12,34 @@ import labTestAtHome01Image from '../assets/LabTestAtHome01.webp';
 import niptTestAtHomeImage from '../assets/NIPTTestAtHome001.webp';
 import bloggImage from '../assets/Blogg.webp';
 import healthCheckupAtHomeImage from '../assets/HealthCheckupAtHome03.webp';
+import acidityStomachPainImage from '../assets/blog/acidity-stomach-pain-doctor-at-home-dubai.webp';
 import mensHealthHomeCareImage from '../assets/blog/mens-health-home-care-dubai.webp';
 
 export const BLOG_POSTS = [
   {
+    slug: 'persistent-acidity-stomach-pain-doctor-at-home-dubai',
+    title:
+      'Persistent Acidity or Stomach Pain in Dubai: When to Request a Doctor at Home',
+    metaTitle: 'Persistent Acidity & Stomach Pain in Dubai | Doctor at Home',
+    blogNumber: '09',
+    author: 'Dr. Syeda Marsha Noor',
+    date: 'November 25, 2026',
+    day: '25',
+    month: 'Nov',
+    category: 'Digestive Health',
+    comments: 'No Comments',
+    commentCount: 0,
+    excerpt:
+      'When heartburn, acid regurgitation, or upper abdominal pain keeps returning for more than two weeks, antacids rarely fix the cause. A DHA-licensed doctor can examine, test for H. pylori, and give IV relief at your home in Dubai within 30 to 45 minutes.',
+    metaDescription:
+      'Persistent acidity or stomach pain in Dubai? Learn the causes (GERD, gastritis, H. pylori), red-flag symptoms, and how a DHA-licensed doctor at home helps in 30–45 minutes.',
+    image: acidityStomachPainImage,
+  },
+  {
     slug: 'mens-health-month-complete-medical-care-at-home-dubai',
     title:
       'Prioritizing Men’s Health This Month: Complete Medical Care Without Leaving Home',
-    blogNumber: '07',
+    blogNumber: '08',
     author: 'Dr. Syeda Marsha Noor',
     date: 'November 18, 2026',
     day: '18',
@@ -36,7 +56,7 @@ export const BLOG_POSTS = [
   {
     slug: 'same-day-std-vitamin-full-body-checkups-at-home-dubai',
     title: 'Same-Day STD, Vitamin Deficiency, and Full Body Checkups at Home in Dubai',
-    blogNumber: '06',
+    blogNumber: '07',
     author: 'Dr. Syeda Marsha Noor',
     date: 'November 16, 2026',
     day: '16',
@@ -45,16 +65,16 @@ export const BLOG_POSTS = [
     comments: 'No Comments',
     commentCount: 0,
     excerpt:
-      'Patients across Dubai—including Dubai Marina, Downtown Dubai, Jumeirah, and Business Bay—can book same-day STD screenings, vitamin deficiency tests, and full body checkups at home through DHA-licensed home healthcare providers. A certified DHA-registered nurse arrives within 30 to 60 minutes for sterile, discreet blood and urine collection.',
+      'Patients across Dubai—including Dubai Marina, Downtown Dubai, Jumeirah, and Business Bay—can book same-day STD screenings, vitamin deficiency tests, and full body checkups at home through DHA-licensed home healthcare providers. A certified DHA-registered nurse arrives within 30 to 45 minutes for sterile, discreet blood and urine collection.',
     metaDescription:
-      'Book same-day STD screenings, vitamin deficiency tests, and full body checkups at home in Dubai. DHA-licensed nurses collect samples in 30–60 minutes with lab reports in 6–24 hours.',
+      'Book same-day STD screenings, vitamin deficiency tests, and full body checkups at home in Dubai. DHA-licensed nurses collect samples in 30–45 minutes with lab reports in 6–24 hours.',
     image: healthCheckupAtHomeImage,
   },
   {
     slug: 'dubai-run-2026-musculoskeletal-care-hydration-in-home-nursing-recovery',
     title:
       'Dubai Run 2026: Musculoskeletal Care, Hydration Strategy & In-Home Nursing Recovery',
-    blogNumber: '05',
+    blogNumber: '06',
     author: 'Dr. Mamoona Fatima',
     date: 'November 6, 2026',
     day: '06',
@@ -72,7 +92,7 @@ export const BLOG_POSTS = [
     slug: 'early-fetal-gender-genetic-screening-at-home-nipt-dubai',
     title:
       'Early Fetal Gender & Genetic Screening: At-Home Prenatal Testing for Dubai Moms',
-    blogNumber: '04',
+    blogNumber: '05',
     author: 'Dr. Syeda Marsha Noor',
     date: 'November 2, 2026',
     day: '02',
@@ -90,7 +110,7 @@ export const BLOG_POSTS = [
     slug: 'at-home-blood-tests-dubai-lab-quality-diagnostics',
     title:
       'At-Home Blood Tests in Dubai: How Lab-Quality Diagnostics Come to Your Living Room',
-    blogNumber: '03',
+    blogNumber: '04',
     author: 'Dr. Syeda Marsha Noor',
     date: 'November 2, 2026',
     day: '02',
@@ -99,9 +119,9 @@ export const BLOG_POSTS = [
     comments: 'No Comments',
     commentCount: 0,
     excerpt:
-      'At-home blood testing is a concierge healthcare service where certified medical professionals collect diagnostic blood samples directly at your residence, hotel room, or office across Dubai. Instead of commuting through Dubai traffic, or waiting in hospital reception lounges, a licensed nurse brings medical-grade blood extraction equipment straight to your doorstep within 30 to 60 minutes.',
+      'At-home blood testing is a concierge healthcare service where certified medical professionals collect diagnostic blood samples directly at your residence, hotel room, or office across Dubai. Instead of commuting through Dubai traffic, or waiting in hospital reception lounges, a licensed nurse brings medical-grade blood extraction equipment straight to your doorstep within 30 to 45 minutes.',
     metaDescription:
-      'At-home blood tests in Dubai: DHA-certified nurses collect samples at your home, hotel, or office within 30 to 60 minutes, with results delivered in 12 to 24 hours. Call or WhatsApp +971 52 523 1028.',
+      'At-home blood tests in Dubai: DHA-certified nurses collect samples at your home, hotel, or office within 30 to 45 minutes, with results delivered in 12 to 24 hours. Call or WhatsApp +971 52 523 1028.',
     image: labTestAtHome01Image,
   },
   {

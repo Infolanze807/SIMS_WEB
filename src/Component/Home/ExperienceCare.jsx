@@ -99,7 +99,7 @@ const ExperienceCare = () => {
               </div>
               
               <div className="mt-4 pt-3 border-t border-white/20 flex flex-col items-center justify-center">
-                <span className="text-[11px] font-black text-white tracking-wider uppercase">SIMS Home HEALTHCARE</span>
+                <span className="text-[11px] font-black text-white tracking-wider uppercase">SIMS HOME HEALTHCARE</span>
                 <span className="text-[8px] font-bold text-teal-100 uppercase tracking-tight mt-0.5">Trusted Healthcare. Delivered to You.</span>
               </div>
             </div>

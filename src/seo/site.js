@@ -1,5 +1,6 @@
 export const SITE_URL = 'https://www.simshomehealthcare.ae';
 export const SITE_NAME = 'SIMS Home Healthcare';
+export const DHA_LICENSE_NO = '6394609';
 export const HOME_TITLE = 'Doctor on Call in Dubai: Fast, 24/7 Care at Your Door';
 export const HOME_DESCRIPTION =
   'Need a doctor at home in Dubai? Our DHA-licensed team provides fast, 24/7 on-call healthcare to your door. Book a visit in minutes.';
@@ -27,6 +28,28 @@ const AREA_SERVED = {
   '@type': 'City',
   name: 'Dubai',
 };
+
+const DHA_CREDENTIAL = {
+  '@type': 'EducationalOccupationalCredential',
+  credentialCategory: 'license',
+  name: `DHA License No. ${DHA_LICENSE_NO}`,
+  identifier: DHA_LICENSE_NO,
+  recognizedBy: {
+    '@type': 'GovernmentOrganization',
+    name: 'Dubai Health Authority',
+    url: 'https://www.dha.gov.ae/',
+  },
+};
+
+const SERVICE_AREAS = [
+  'Downtown Dubai', 'Business Bay', 'DIFC', 'Dubai Marina', 'JBR', 'JLT', 'Palm Jumeirah',
+  'Al Barsha', 'Jumeirah', 'Jumeirah Village Circle', 'Dubai Hills Estate', 'Arabian Ranches',
+  'Mirdif', 'Deira', 'Bur Dubai', 'Dubai Creek Harbour',
+].map((name) => ({
+  '@type': 'Place',
+  name,
+  containedInPlace: { '@type': 'City', name: 'Dubai' },
+}));
 
 const OPENING_HOURS = {
   '@type': 'OpeningHoursSpecification',
@@ -57,6 +80,7 @@ export const organizationNode = () => ({
   email: 'connect@simshomehealthcare.ae',
   telephone: '+971525231028',
   address: ADDRESS,
+  hasCredential: DHA_CREDENTIAL,
   areaServed: AREA_SERVED,
   sameAs: SAME_AS,
 });
@@ -69,6 +93,7 @@ export const localBusinessNode = () => ({
   telephone: '+971525231028',
   email: 'connect@simshomehealthcare.ae',
   address: ADDRESS,
+  hasCredential: DHA_CREDENTIAL,
   areaServed: AREA_SERVED,
   openingHoursSpecification: OPENING_HOURS,
   parentOrganization: { '@id': ORG_ID },
@@ -85,14 +110,42 @@ const FEATURED_SERVICES = [
   { name: 'Nurse at Home', path: '/services/nursing-care-at-home', serviceType: 'Home nursing' },
 ];
 
+const serviceProvider = () => ({
+  '@type': ['LocalBusiness', 'MedicalBusiness'],
+  '@id': BUSINESS_ID,
+  name: SITE_NAME,
+  url: `${SITE_URL}/`,
+  telephone: '+971525231028',
+  email: 'connect@simshomehealthcare.ae',
+  address: ADDRESS,
+  hasCredential: DHA_CREDENTIAL,
+  sameAs: SAME_AS,
+});
+
 export const serviceNode = ({ name, description, path, serviceType }) => ({
   '@type': 'Service',
+  '@id': `${absoluteUrl(path)}#service`,
   name,
   serviceType: serviceType || name,
   description,
   url: absoluteUrl(path),
-  provider: { '@id': BUSINESS_ID },
-  areaServed: AREA_SERVED,
+  provider: serviceProvider(),
+  brand: { '@id': ORG_ID },
+  areaServed: [AREA_SERVED, ...SERVICE_AREAS],
+  hoursAvailable: OPENING_HOURS,
+  availableChannel: {
+    '@type': 'ServiceChannel',
+    serviceUrl: absoluteUrl(path),
+    servicePhone: {
+      '@type': 'ContactPoint',
+      telephone: '+971525231028',
+      contactType: 'customer service',
+      availableLanguage: ['English', 'Arabic', 'Hindi', 'Urdu', 'Tagalog'],
+      hoursAvailable: OPENING_HOURS,
+    },
+    availableLanguage: ['English', 'Arabic', 'Hindi', 'Urdu', 'Tagalog'],
+  },
+  sameAs: SAME_AS,
 });
 
 export const homepageJsonLd = () => ({

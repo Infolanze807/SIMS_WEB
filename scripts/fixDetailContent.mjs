@@ -21,9 +21,9 @@ const getServiceDetail = `export const getServiceDetail = (slug) => {
 
   if (!merged.testimonials?.length) {
     merged.testimonials = [
-      { name: 'Mohammed R.', initials: 'MR', role: base.title, location: 'Dubai', text: \`I used \${base.title.toLowerCase()} by SIMS Health Care — the process was private, quick, and professional. Staff ensured confidentiality throughout.\` },
+      { name: 'Mohammed R.', initials: 'MR', role: base.title, location: 'Dubai', text: \`I used \${base.title.toLowerCase()} by SIMS Home Healthcare — the process was private, quick, and professional. Staff ensured confidentiality throughout.\` },
       { name: 'Omar T.', initials: 'OT', role: base.title, location: 'Dubai', text: 'SIMS Healthcare provided excellent care. The team was professional, punctual, and very thorough. Highly recommended!' },
-      { name: 'Zahra M.', initials: 'ZM', role: base.title, location: 'Dubai', text: \`Very satisfied with \${base.title.toLowerCase()} by SIMS Health Care. Staff was polite, punctual, and delivered with care and total privacy ensured.\` },
+      { name: 'Zahra M.', initials: 'ZM', role: base.title, location: 'Dubai', text: \`Very satisfied with \${base.title.toLowerCase()} by SIMS Home Healthcare. Staff was polite, punctual, and delivered with care and total privacy ensured.\` },
     ];
   }
 

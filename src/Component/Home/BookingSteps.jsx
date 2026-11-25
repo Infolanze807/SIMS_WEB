@@ -9,7 +9,7 @@ const STEPS_DATA = [
   {
     stepNumber: "01",
     title: "Contact SIMS Home Healthcare",
-    description: "Call us at +971 5252 31028 or send a message via WhatsApp to schedule your appointment instantly.",
+    description: "Call us at +971 52 523 1028 or send a message via WhatsApp to schedule your appointment instantly.",
     icon: <FaPhoneAlt className="text-xl text-[#003d4d] group-hover:text-white transition-colors duration-300" />,
     accent: "from-[#0a5568] to-[#25b8a7]",
     bgImage: doctorOnCallImage
@@ -53,7 +53,7 @@ const BookingSteps = () => {
           
           <div className="lg:col-span-5">
             <p className="text-sm text-gray-500 font-light leading-relaxed">
-              Hospital-grade care in Dubai by SIMS Home Healthcare. On-call DHA doctors, home nursing, IV therapy, and lab tests at your doorstep within 30–40 mins. Available 24/7.
+              Hospital-grade care in Dubai by SIMS Home Healthcare. On-call DHA doctors, home nursing, IV therapy, and lab tests at your doorstep within 30–45 mins. Available 24/7.
             </p>
           </div>
         </AnimateInView>

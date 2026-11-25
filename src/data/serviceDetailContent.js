@@ -50,7 +50,7 @@ const CATEGORY_DEFAULTS = {
       { title: 'Comprehensive On-Site Treatment', description: 'From diagnosis to prescriptions and follow-up guidance—all handled at your location.' },
     ],
     steps: [
-      { title: 'Contact Us 24/7', description: 'Call or WhatsApp +971525231028 to book your visit.', points: ['Available 24/7', 'Quick booking', 'Immediate confirmation'] },
+      { title: 'Contact Us 24/7', description: 'Call or WhatsApp +971 52 523 1028 to book your visit.', points: ['Available 24/7', 'Quick booking', 'Immediate confirmation'] },
       { title: 'Doctor Arrives at Your Location', description: 'A DHA-certified doctor comes to your home, hotel, or office equipped for care.', points: ['Licensed professionals', 'Fully equipped', 'Safe and discreet'] },
       { title: 'Receive Expert Medical Care', description: 'Get personalized consultation, treatment, and follow-up support on-site.', points: ['One-on-one attention', 'Prescriptions if needed', 'Aftercare guidance'] },
     ],
@@ -88,7 +88,7 @@ const CATEGORY_DEFAULTS = {
       'Results within 12–24 hours',
     ],
     faqs: (title) => [
-      { question: `1. What is ${title}?`, answer: `${title} by SIMS Health Care offers safe sample collection at your location with accurate results and complete privacy, processed in DHA-approved laboratories.` },
+      { question: `1. What is ${title}?`, answer: `${title} by SIMS Home Healthcare offers safe sample collection at your location with accurate results and complete privacy, processed in DHA-approved laboratories.` },
       { question: '2. How long do results take?', answer: 'Most results are delivered within 12 to 24 hours via secure digital channels.' },
       { question: '3. Is the service confidential?', answer: 'Yes. We ensure complete privacy and discretion throughout the entire testing process.' },
       { question: '4. Can I book from a hotel in Dubai?', answer: 'Yes. We collect samples from homes, hotels, and offices across Dubai.' },
@@ -114,7 +114,7 @@ const CATEGORY_DEFAULTS = {
       'ECG, dressing, and catheter management',
     ],
     faqs: (title) => [
-      { question: `1. What does ${title} include?`, answer: `${title} by SIMS Health Care provides professional nursing support at home with expert care, safety, comfort, and personalized attention for patients of all ages.` },
+      { question: `1. What does ${title} include?`, answer: `${title} by SIMS Home Healthcare provides professional nursing support at home with expert care, safety, comfort, and personalized attention for patients of all ages.` },
       { question: '2. Are your nurses licensed?', answer: 'Yes. All our nurses are DHA-licensed and experienced in home-based medical care.' },
       { question: '3. Is 24/7 nursing care available?', answer: 'Yes. We offer round-the-clock nursing support for patients who need continuous care at home.' },
       { question: '4. Do you offer post-surgical care?', answer: 'Absolutely. We provide expert post-surgical monitoring, wound management, and medication support at home.' },
@@ -154,7 +154,7 @@ const CATEGORY_DEFAULTS = {
       { title: 'Safe, Private & Professional', description: 'Strict hygiene protocols with complete confidentiality for every patient.' },
     ],
     steps: [
-      { title: 'Book Your Service', description: 'Call or WhatsApp +971525231028 to schedule.', points: ['Available 24/7', 'Quick response', 'Easy booking'] },
+      { title: 'Book Your Service', description: 'Call or WhatsApp +971 52 523 1028 to schedule.', points: ['Available 24/7', 'Quick response', 'Easy booking'] },
       { title: 'We Come to You', description: 'Our certified professional arrives at your location within 30–45 minutes.', points: ['Licensed staff', 'Fully equipped', 'Professional care'] },
       { title: 'Receive Expert Care', description: 'Complete service delivered at your doorstep with follow-up support.', points: ['Personalized care', 'Safe procedures', 'Aftercare guidance'] },
     ],
@@ -166,9 +166,9 @@ const CATEGORY_DEFAULTS = {
       '24/7 booking and support',
     ],
     faqs: (title) => [
-      { question: `1. What is ${title}?`, answer: `SIMS Health Care offers ${title.toLowerCase()} with trained professionals, ensuring comfort, safety, and complete privacy at your location in Dubai.` },
-      { question: '2. How do I book?', answer: 'Call or WhatsApp us 24/7 at +971525231028. Share your location and preferred time—we handle the rest.' },
-      { question: '3. Are your staff licensed?', answer: 'Yes. All SIMS healthcare professionals are DHA-certified and trained for home-based care.' },
+      { question: `1. What is ${title}?`, answer: `SIMS Home Healthcare offers ${title.toLowerCase()} with trained professionals, ensuring comfort, safety, and complete privacy at your location in Dubai.` },
+      { question: '2. How do I book?', answer: 'Call or WhatsApp us 24/7 at +971 52 523 1028. Share your location and preferred time—we handle the rest.' },
+      { question: '3. Are your staff licensed?', answer: 'Yes. All SIMS Home Healthcare professionals are DHA-certified and trained for home-based care.' },
       { question: '4. Is the service available 24/7?', answer: 'Yes. We are available around the clock, including weekends and public holidays.' },
     ],
   },

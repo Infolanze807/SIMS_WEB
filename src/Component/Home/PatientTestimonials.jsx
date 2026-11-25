@@ -9,7 +9,7 @@ const reviews = [
     role: 'Post-Surgery Care',
     location: 'Jumeirah, Dubai',
     initials: 'FM',
-    text: 'SIMS Health Care provided exceptional nursing support after my surgery. The nurse was kind, professional, and always punctual. Truly a lifesaver at home!',
+    text: 'SIMS Home Healthcare provided exceptional nursing support after my surgery. The nurse was kind, professional, and always punctual. Truly a lifesaver at home!',
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const reviews = [
     role: 'Home Lab Diagnostics',
     location: 'Marina, Dubai',
     initials: 'AH',
-    text: '"Very satisfied with lab test at home by SIMS Health Care. Staff was polite, punctual, were accurate and delivered with care and total privacy ensured."',
+    text: '"Very satisfied with lab test at home by SIMS Home Healthcare. Staff was polite, punctual, were accurate and delivered with care and total privacy ensured."',
   },
 ];
 

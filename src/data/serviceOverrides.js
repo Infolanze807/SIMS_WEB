@@ -40,7 +40,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Fast Response Time",
-        "description": "We usually arrive in 30–60 minutes, based on your location in Dubai."
+        "description": "We usually arrive in 30–45 minutes, based on your location in Dubai."
       }
     ],
     "stepsTitle": "How It Works – Doctor at Home in 3 Simple Steps",
@@ -57,7 +57,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Doctor Arrives",
-        "description": "Our DHA-certified doctor comes to you within 30–60 mins, fully equipped.",
+        "description": "Our DHA-certified doctor comes to you within 30–45 mins, fully equipped.",
         "points": [
           "Fast & discreet",
           "Consultation-based care",
@@ -146,7 +146,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "FA",
         "role": "Patient",
         "location": "Dubai",
-        "text": "The home visit service was a blessing when I coundn't move due to back pain. The Docter was very attentive and professional. SIMS Healthcare is truly reliable and best ."
+        "text": "The home visit service was a blessing when I coundn't move due to back pain. The Docter was very attentive and professional. SIMS Home Healthcare is truly reliable and best ."
       },
       {
         "name": "Omar Khan",
@@ -165,7 +165,7 @@ export const DETAIL_OVERRIDES = {
     ],
     "cta": {
       "title": "Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays",
-      "description": "At SIMS Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
+      "description": "At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
       "buttonText": "Your Wellness Is Just A Call Away"
     },
     "faqsTitle": "Doctor at Home - Frequently Asked Questions",
@@ -176,7 +176,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "2. How fast can a doctor arrive?",
-        "answer": "Usually within 30 to 60 minutes, depending on where in Dubai you are."
+        "answer": "Usually within 30 to 45 minutes, depending on where in Dubai you are."
       },
       {
         "question": "3. What conditions can be treated at home?",
@@ -231,7 +231,7 @@ export const DETAIL_OVERRIDES = {
         "description": "No waiting. No exposure. Medical care in your hotel room with full privacy."
       },
       {
-        "title": "Fast Arrival – Within 30–60 Minutes",
+        "title": "Fast Arrival – Within 30–45 Minutes",
         "description": "We arrive quickly at your hotel, ensuring no delays in receiving essential care."
       }
     ],
@@ -247,7 +247,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Doctor Visits Your Hotel",
-        "description": "Our DHA-licensed doctor reaches you—usually within 30–60 mins.",
+        "description": "Our DHA-licensed doctor reaches you—usually within 30–45 mins.",
         "points": [
           "Fast & private",
           "Prescription provided"
@@ -351,7 +351,7 @@ export const DETAIL_OVERRIDES = {
     ],
     "cta": {
       "title": "Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays",
-      "description": "At SIMS Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
+      "description": "At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
       "buttonText": "Your Wellness Is Just A Call Away"
     },
     "faqsTitle": "Doctor at Hotel Frequently Asked Questions",
@@ -374,7 +374,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "5. How fast can the doctor arrive?",
-        "answer": "We typically reach your hotel within 30 to 60 minutes, depending on your location in Dubai."
+        "answer": "We typically reach your hotel within 30 to 45 minutes, depending on your location in Dubai."
       },
       {
         "question": "6. Will I receive a prescription or medical certificate?",
@@ -387,7 +387,7 @@ export const DETAIL_OVERRIDES = {
     ]
   },
   "home-visit-doctor": {
-    "metaDescription": "SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–40 minutes.",
+    "metaDescription": "SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–45 minutes.",
     "hero": {
       "eyebrow": "Available 24/7 Support",
       "headline": "Home Visit Doctor in Dubai – 24/7 Medical Care at Your Doorstep",
@@ -422,7 +422,7 @@ export const DETAIL_OVERRIDES = {
         "description": "No waiting. No exposure. Medical care in your home with full privacy."
       },
       {
-        "title": "Fast Arrival – Within 30–60 Minutes",
+        "title": "Fast Arrival – Within 30–45 Minutes",
         "description": "We arrive quickly at your home, ensuring no delays in receiving essential care."
       }
     ],
@@ -438,7 +438,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Doctor Visits Your Home",
-        "description": "Our DHA-licensed doctor reaches you—usually within 30–60 mins.",
+        "description": "Our DHA-licensed doctor reaches you—usually within 30–45 mins.",
         "points": [
           "Fast & private",
           "Prescription provided"
@@ -540,7 +540,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "FA",
         "role": "Patient",
         "location": "Dubai",
-        "text": "The home visit service was a blessing when I couldn't move due to back pain. The doctor was very attentive and professional. SIMS Healthcare is truly reliable."
+        "text": "The home visit service was a blessing when I couldn't move due to back pain. The doctor was very attentive and professional. SIMS Home Healthcare is truly reliable."
       },
       {
         "name": "Omar Khan",
@@ -559,7 +559,7 @@ export const DETAIL_OVERRIDES = {
     ],
     "cta": {
       "title": "Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays",
-      "description": "At SIMS Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
+      "description": "At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
       "buttonText": "Your Wellness Is Just A Call Away"
     },
     "faqsTitle": "Home Visit Doctor - Frequently Asked Questions",
@@ -628,7 +628,7 @@ export const DETAIL_OVERRIDES = {
   //     },
   //     {
   //       "title": "We Come to You",
-  //       "description": "Our DHA-licensed pediatrician arrives within 30–60 minutes at your home, hotel, or Airbnb",
+  //       "description": "Our DHA-licensed pediatrician arrives within 30–45 minutes at your home, hotel, or Airbnb",
   //       "points": [
   //         "Sterile equipment"
   //       ]
@@ -699,7 +699,7 @@ export const DETAIL_OVERRIDES = {
   //     },
   //     {
   //       "question": "5. How soon can a doctor arrive?",
-  //       "answer": "Usually within 30 to 60 minutes, depending on your location in Dubai."
+  //       "answer": "Usually within 30 to 45 minutes, depending on your location in Dubai."
   //     },
   //     {
   //       "question": "6. Do you serve tourists or short-term visitors?",
@@ -743,7 +743,7 @@ export const DETAIL_OVERRIDES = {
   //     },
   //     {
   //       "title": "Fast Response Across Dubai",
-  //       "description": "Our doctors usually reach your hotel within 30–60 minutes across all Dubai areas."
+  //       "description": "Our doctors usually reach your hotel within 30–45 minutes across all Dubai areas."
   //     },
   //     {
   //       "title": "Personalized, Safe & Evidence-Based Treatment",
@@ -762,7 +762,7 @@ export const DETAIL_OVERRIDES = {
   //     },
   //     {
   //       "title": "We Come to Your Hotel",
-  //       "description": "Our DHA-certified pediatrician arrives at your hotel room—usually within 30–60 minutes.",
+  //       "description": "Our DHA-certified pediatrician arrives at your hotel room—usually within 30–45 minutes.",
   //       "points": [
   //         "No long queues or waiting",
   //         "Child-safe, gentle approach"
@@ -866,7 +866,7 @@ export const DETAIL_OVERRIDES = {
   //     },
   //     {
   //       "question": "4. How fast can a doctor arrive?",
-  //       "answer": "Typically within 30–60 minutes, depending on your hotel location in Dubai."
+  //       "answer": "Typically within 30–45 minutes, depending on your hotel location in Dubai."
   //     },
   //     {
   //       "question": "5. Do you serve all hotels in Dubai?",
@@ -1035,21 +1035,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "JR",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Excellent home lab testing service. SIMS Health Care ensured safe sample collection, accurate results, and complete privacy throughout the process.\""
+        "text": "\"Excellent home lab testing service. SIMS Home Healthcare ensured safe sample collection, accurate results, and complete privacy throughout the process.\""
       },
       {
         "name": "Aisha Khan",
         "initials": "AK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s lab test at home was quick, accurate, and private. The nurse was professional, and results were delivered promptly with full confidentiality.\""
+        "text": "\"SIMS Home Healthcare’s lab test at home was quick, accurate, and private. The nurse was professional, and results were delivered promptly with full confidentiality.\""
       },
       {
         "name": "Haruto Yamazaki",
         "initials": "HY",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\" Lab test at home by SIMS Health Care. Staff was polite, punctual, and results were accurate, timely, and delivered with care and total privacy ensured.\""
+        "text": "\" Lab test at home by SIMS Home Healthcare. Staff was polite, punctual, and results were accurate, timely, and delivered with care and total privacy ensured.\""
       }
     ],
     "cta": {
@@ -1108,7 +1108,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our STD Test at Home Services in Dubai",
       "title": "Confidential and Convenient STD Testing Without Leaving Your Home",
       "paragraphs": [
-        "Are you searching for “STD test at home Dubai,” “STD test near me,” or “confidential STD testing in Dubai”? SIMS Healthcare offers a discreet and professional STD test at home service designed to protect your privacy and provide quick, reliable results.",
+        "Are you searching for “STD test at home Dubai,” “STD test near me,” or “confidential STD testing in Dubai”? SIMS Home Healthcare offers a discreet and professional STD test at home service designed to protect your privacy and provide quick, reliable results.",
         "Our DHA-certified medical professionals come to your home, office, or hotel to collect samples using safe and hygienic methods. Whether you’re concerned about your sexual health, require routine screening, or need testing after exposure, we deliver reliable STD diagnostics with the utmost confidentiality.",
         "Dubai residents trust us for accurate, lab-processed STD testing, including HIV, syphilis, chlamydia, gonorrhea, herpes, and more—all without visiting a clinic or lab."
       ]
@@ -1245,7 +1245,7 @@ export const DETAIL_OVERRIDES = {
     ],
     "cta": {
       "title": "Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays",
-      "description": "At SIMS Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
+      "description": "At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
       "buttonText": "Your Wellness Is Just A Call Away"
     },
     "faqsTitle": "STD Test at Home Frequently Asked Questions",
@@ -1291,13 +1291,13 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our NIPT Test at Home Services in Dubai",
       "title": "Non-Invasive Prenatal Testing with Comfort, Accuracy & Privacy",
       "paragraphs": [
-        "Looking for a “NIPT test at home”, “NIPT test near me”, or trusted “NIPT test Dubai”? SIMS Healthcare offers expectant parents a safe, stress-free, and private way to complete their Non-Invasive Prenatal Testing (NIPT) without visiting a clinic.",
+        "Looking for a “NIPT test at home”, “NIPT test near me”, or trusted “NIPT test Dubai”? SIMS Home Healthcare offers expectant parents a safe, stress-free, and private way to complete their Non-Invasive Prenatal Testing (NIPT) without visiting a clinic.",
         "Our DHA-certified nurses visit you at your preferred location—home, hotel, or office—to collect a small blood sample using hygienic, pain-minimized techniques. This advanced test screens for common chromosomal conditions such as Down syndrome (Trisomy 21), Trisomy 18, and Trisomy 13, typically as early as week 10 of pregnancy.",
         "We prioritize your privacy, comfort, and convenience, ensuring you get accurate prenatal screening with lab-certified results—without delays or stress."
       ]
     },
     "reasonsTitle": "Why Choose NIPT Test at Home in Dubai?",
-    "reasonsSubtitle": "Trust SIMS Healthcare for Discreet, Professional Prenatal",
+    "reasonsSubtitle": "Trust SIMS Home Healthcare for Discreet, Professional Prenatal",
     "reasons": [
       {
         "title": "DHA-Certified Phlebotomists & Nurses",
@@ -1395,21 +1395,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "AG",
         "role": "Patient",
         "location": "Dubai",
-        "text": "The NIPT test at home by SIMS Healthcare was excellent. The nurse arrived on time, maintained privacy, and made me feel comfortable. Truly a professional and caring service."
+        "text": "The NIPT test at home by SIMS Home Healthcare was excellent. The nurse arrived on time, maintained privacy, and made me feel comfortable. Truly a professional and caring service."
       },
       {
         "name": "Nicole Suárez",
         "initials": "NS",
         "role": "Patient",
         "location": "Dubai",
-        "text": "The NIPT test at home with SIMS Healthcare was outstanding. Professional staff, timely service, and complete privacy made the process comfortable and stress-free from start to finish."
+        "text": "The NIPT test at home with SIMS Home Healthcare was outstanding. Professional staff, timely service, and complete privacy made the process comfortable and stress-free from start to finish."
       },
       {
         "name": "Martina Lombardi",
         "initials": "ML",
         "role": "Patient",
         "location": "Dubai",
-        "text": "My NIPT test at home with SIMS Healthcare was excellent. The nurse was punctual, ensuring privacy and comfort throughout, making the entire process smooth, safe, &completely stress-free"
+        "text": "My NIPT test at home with SIMS Home Healthcare was excellent. The nurse was punctual, ensuring privacy and comfort throughout, making the entire process smooth, safe, &completely stress-free"
       }
     ],
     "cta": {
@@ -1460,7 +1460,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our DNA Test at Home Services in Dubai",
       "title": "Confidential DNA Testing From the Comfort of Your Home",
       "paragraphs": [
-        "Searching for “DNA test at home Dubai”, “DNA test near me”, or “DNA test Dubai”? SIMS Healthcare provides expert at-home DNA testing services designed for privacy, convenience, and reliability.",
+        "Searching for “DNA test at home Dubai”, “DNA test near me”, or “DNA test Dubai”? SIMS Home Healthcare provides expert at-home DNA testing services designed for privacy, convenience, and reliability.",
         "Whether you need a paternity test, maternity test, legal DNA test, or ancestry test, we send trained DHA-certified professionals to your home, office, or hotel to collect the required samples with care and confidentiality.",
         "All samples are processed in certified genetics laboratories, ensuring accurate and court-admissible results (if needed). From personal peace of mind to legal documentation, we make DNA testing in Dubai simple and secure."
       ]
@@ -1574,21 +1574,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "AK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Downtown Dubai \"The DNA test at home from SIMS Healthcare was outstanding. The nurse was punctual, discreet, and professional, ensuring my privacy and comfort from start to finish of the process.\""
+        "text": "Downtown Dubai \"The DNA test at home from SIMS Home Healthcare was outstanding. The nurse was punctual, discreet, and professional, ensuring my privacy and comfort from start to finish of the process.\""
       },
       {
         "name": "Yasmine Khalil",
         "initials": "YK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Dubai Marina \"I booked a DNA test at home and SIMS Healthcare delivered beyond expectations. Skilled staff, complete privacy, and great care made the entire process smooth, easy, and comfortable.\""
+        "text": "Dubai Marina \"I booked a DNA test at home and SIMS Home Healthcare delivered beyond expectations. Skilled staff, complete privacy, and great care made the entire process smooth, easy, and comfortable.\""
       },
       {
         "name": "Faisal Khan",
         "initials": "FK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Jumeirah \"SIMS Healthcare’s DNA test at home was excellent. The nurse arrived on time, was polite and professional, ensured privacy, and made the entire process smooth, safe, comfortable and completely.\""
+        "text": "Jumeirah \"SIMS Home Healthcare’s DNA test at home was excellent. The nurse arrived on time, was polite and professional, ensured privacy, and made the entire process smooth, safe, comfortable and completely.\""
       }
     ],
     "cta": {
@@ -1638,7 +1638,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our Semen Analysis at Home Services in Dubai",
       "title": "Discreet and Accurate Semen Testing Without Visiting a Clinic",
       "paragraphs": [
-        "Searching for “semen analysis at home in Dubai” or “semen analysis near me”? SIMS Healthcare brings confidential, certified semen testing to the privacy of your home, hotel, or office anywhere in Dubai.",
+        "Searching for “semen analysis at home in Dubai” or “semen analysis near me”? SIMS Home Healthcare brings confidential, certified semen testing to the privacy of your home, hotel, or office anywhere in Dubai.",
         "Our DHA-licensed healthcare professionals collect your sample using sterile, medically approved kits. Whether you’re evaluating fertility, verifying a vasectomy result, or undergoing general male health testing, our process is quick, safe, and completely private.",
         "We understand the sensitivity of this service—so we handle every step with discretion, professionalism, and compassion."
       ]
@@ -1747,26 +1747,26 @@ export const DETAIL_OVERRIDES = {
         "initials": "DR",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Downtown Dubai SIMS Health Care made my semen analysis test at home stress-free. The process was discreet, professional, and comfortable, and the results came on time with full privacy maintained."
+        "text": "Downtown Dubai SIMS Home Healthcare made my semen analysis test at home stress-free. The process was discreet, professional, and comfortable, and the results came on time with full privacy maintained."
       },
       {
         "name": "Viktor Pavlov",
         "initials": "VP",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Dubai Marina I booked semen analysis at home with SIMS Health Care. The staff was polite, punctual, and ensured complete confidentiality. Results were accurate and delivered quickly ."
+        "text": "Dubai Marina I booked semen analysis at home with SIMS Home Healthcare. The staff was polite, punctual, and ensured complete confidentiality. Results were accurate and delivered quickly ."
       },
       {
         "name": "Ivan Volkov",
         "initials": "IV",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Jumeirah Professional and private semen analysis service at home. SIMS Health Care handled the process with care, ensuring comfort and accurate results delivered promptly."
+        "text": "Jumeirah Professional and private semen analysis service at home. SIMS Home Healthcare handled the process with care, ensuring comfort and accurate results delivered promptly."
       }
     ],
     "cta": {
       "title": "Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays",
-      "description": "At SIMS Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
+      "description": "At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
       "buttonText": "Your Wellness Is Just A Call Away"
     },
     "faqsTitle": "Semen Analysis at Home – Frequently Asked Questions",
@@ -1811,7 +1811,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our Hormone Testing at Home Services in Dubai",
       "title": "Hormone Testing Made Easy, Private, and Accessible",
       "paragraphs": [
-        "Looking for a “hormones lab test at home in Dubai” or “hormone blood test near me”? SIMS Healthcare offers a reliable at-home testing service, allowing you to check your hormone levels without visiting a clinic.",
+        "Looking for a “hormones lab test at home in Dubai” or “hormone blood test near me”? SIMS Home Healthcare offers a reliable at-home testing service, allowing you to check your hormone levels without visiting a clinic.",
         "Whether you’re experiencing fatigue, mood changes, weight issues, menstrual irregularities, or fertility concerns, our DHA-certified professionals collect your sample at your preferred location—home, hotel, or office.",
         "We provide lab-processed, confidential reports covering a wide range of hormone markers. Ideal for men, women, and teens seeking accurate insights into thyroid, reproductive, stress, or metabolic health."
       ]
@@ -1920,21 +1920,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "OT",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Hormones testing at home from SIMS Health Care was comfortable, private, and reliable. The staff was friendly, and results were delivered on time."
+        "text": "Hormones testing at home from SIMS Home Healthcare was comfortable, private, and reliable. The staff was friendly, and results were delivered on time."
       },
       {
         "name": "Zoran Milosevic",
         "initials": "ZM",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Very smooth hormones lab test at home experience with SIMS Health Care. Professional service, timely results, and privacy maintained at every step."
+        "text": "Very smooth hormones lab test at home experience with SIMS Home Healthcare. Professional service, timely results, and privacy maintained at every step."
       },
       {
         "name": "Isabella Grant",
         "initials": "IG",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Hormones lab test at home by SIMS Health Care was quick, accurate, and private. The nurse was professional and results came promptly with complete privacy."
+        "text": "Hormones lab test at home by SIMS Home Healthcare was quick, accurate, and private. The nurse was professional and results came promptly with complete privacy."
       }
     ],
     "cta": {
@@ -1981,7 +1981,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our At-Home Beta HCG Pregnancy Testing in Dubai",
       "title": "Lab-Verified Pregnancy Testing, Delivered to Your Doorstep",
       "paragraphs": [
-        "Searching for a “Beta HCG pregnancy test at home” or “pregnancy blood test near me” in Dubai? SIMS Healthcare offers professional at-home pregnancy confirmation testing with fast and accurate results.",
+        "Searching for a “Beta HCG pregnancy test at home” or “pregnancy blood test near me” in Dubai? SIMS Home Healthcare offers professional at-home pregnancy confirmation testing with fast and accurate results.",
         "Whether you suspect pregnancy or require confirmation for medical purposes, our DHA-certified medical staff will collect your sample discreetly at your preferred location—home, hotel, or office.",
         "We test for Beta HCG (human chorionic gonadotropin), a hormone produced in early pregnancy. The results are highly accurate and digitally delivered within 24–48 hours."
       ]
@@ -2090,26 +2090,26 @@ export const DETAIL_OVERRIDES = {
         "initials": "FM",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s Beta HCG test at home was quick, private, and accurate. The nurse was polite, and results came promptly with full confidentiality.\""
+        "text": "\"SIMS Home Healthcare’s Beta HCG test at home was quick, private, and accurate. The nurse was polite, and results came promptly with full confidentiality.\""
       },
       {
         "name": "Rodrigo Silva",
         "initials": "RS",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Excellent Beta HCG testing at home. SIMS Health Care ensured safe sample collection, timely results, and complete privacy throughout the process.\""
+        "text": "\"Excellent Beta HCG testing at home. SIMS Home Healthcare ensured safe sample collection, timely results, and complete privacy throughout the process.\""
       },
       {
         "name": "Chiara Bianchi",
         "initials": "CB",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Very satisfied with Beta HCG test at home from SIMS Health Care. The process was smooth, results accurate, and the staff professional and caring.\""
+        "text": "\"Very satisfied with Beta HCG test at home from SIMS Home Healthcare. The process was smooth, results accurate, and the staff professional and caring.\""
       }
     ],
     "cta": {
       "title": "Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays",
-      "description": "At SIMS Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
+      "description": "At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.",
       "buttonText": "Your Wellness Is Just A Call Away"
     },
     "faqsTitle": "Beta HCG Test - Frequently Asked Questions",
@@ -2151,7 +2151,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our Vitamin & Minerals Test at Home in Dubai",
       "title": "Private and Accurate Testing from the Comfort of Your Home",
       "paragraphs": [
-        "Searching for a “vitamin & minerals test at home,” “vitamin test near me,” or “vitamin and mineral test Dubai”? SIMS Healthcare brings lab-grade diagnostics to your doorstep.",
+        "Searching for a “vitamin & minerals test at home,” “vitamin test near me,” or “vitamin and mineral test Dubai”? SIMS Home Healthcare brings lab-grade diagnostics to your doorstep.",
         "Whether you’re experiencing fatigue, hair thinning, bone pain, or general weakness, a micronutrient test can help identify deficiencies in essential vitamins and minerals. Our DHA-licensed medical professionals visit your location and collect your blood sample discreetly and safely. All samples are processed in DHA-approved labs with accurate results delivered digitally within 24–48 hours.",
         "Ideal for anyone looking to assess their nutritional status, boost immunity, or support chronic health conditions with actionable lab insights."
       ]
@@ -2274,7 +2274,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "IS",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Mirdif, Dubai I regularly check my vitamin levels, and SIMS Health Care makes it so easy with their home testing service. Always on time and professional."
+        "text": "Mirdif, Dubai I regularly check my vitamin levels, and SIMS Home Healthcare makes it so easy with their home testing service. Always on time and professional."
       }
     ],
     "cta": {
@@ -2514,7 +2514,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "We Come to You",
-        "description": "Our DHA-certified nurse arrives at your home, hotel, or office—usually within 30–60 minutes. Every visit is conducted with care, privacy, and professionalism. .",
+        "description": "Our DHA-certified nurse arrives at your home, hotel, or office—usually within 30–45 minutes. Every visit is conducted with care, privacy, and professionalism. .",
         "points": [
           "Licensed, trained nurse assigned",
           "Medical-grade hygiene and PPE",
@@ -2746,21 +2746,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "IG",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s elderly care at home was excellent. The caregiver was patient, kind, and ensured safety, dignity, and comfort for my father with complete professionalism.\""
+        "text": "\"SIMS Home Healthcare’s elderly care at home was excellent. The caregiver was patient, kind, and ensured safety, dignity, and comfort for my father with complete professionalism.\""
       },
       {
         "name": "Khalid Rahman",
         "initials": "KR",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Very satisfied with SIMS Health Care’s elderly care service. The staff was compassionate, punctual, and supportive, making my mother feel valued and cared for daily.\""
+        "text": "\"Very satisfied with SIMS Home Healthcare’s elderly care service. The staff was compassionate, punctual, and supportive, making my mother feel valued and cared for daily.\""
       },
       {
         "name": "Alessandro Fontana",
         "initials": "AF",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Professional elderly care service by SIMS Health Care. The team ensured dignity, medical support, and companionship, giving us peace of mind for our elderly parent’s care.\""
+        "text": "Professional elderly care service by SIMS Home Healthcare. The team ensured dignity, medical support, and companionship, giving us peace of mind for our elderly parent’s care.\""
       }
     ],
     "cta": {
@@ -2876,21 +2876,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "IG",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s mother & baby care service was outstanding. The nurse was gentle, supportive, and ensured both me and my baby were safe, comfortable.\""
+        "text": "\"SIMS Home Healthcare’s mother & baby care service was outstanding. The nurse was gentle, supportive, and ensured both me and my baby were safe, comfortable.\""
       },
       {
         "name": "Khalid Rahman",
         "initials": "KR",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"I booked mother & baby care with SIMS Health Care. The staff was compassionate, professional, and caring, making my recovery and my baby’s early days stress-free.\""
+        "text": "\"I booked mother & baby care with SIMS Home Healthcare. The staff was compassionate, professional, and caring, making my recovery and my baby’s early days stress-free.\""
       },
       {
         "name": "Alessandro Fontana",
         "initials": "AF",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Excellent mother & baby care service by SIMS Health Care. The nurse provided great guidance, maintained hygiene, and offered caring support for me and my newborn.\""
+        "text": "\"Excellent mother & baby care service by SIMS Home Healthcare. The nurse provided great guidance, maintained hygiene, and offered caring support for me and my newborn.\""
       }
     ],
     "cta": {
@@ -2914,7 +2914,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "4. How soon can you send a nurse?",
-        "answer": "We usually arrive within 30–60 minutes depending on your Dubai location."
+        "answer": "We usually arrive within 30–45 minutes depending on your Dubai location."
       },
       {
         "question": "5. Can you provide long-term care?",
@@ -2937,7 +2937,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our Post-Surgical Care at Home in Dubai",
       "title": "Recover Safely at Home—Without Hospital Stress",
       "paragraphs": [
-        "Searching for “post-surgical care at home near me” or “home recovery nurse in Dubai”? SIMS Healthcare delivers hospital-grade post-operative care to your doorstep.",
+        "Searching for “post-surgical care at home near me” or “home recovery nurse in Dubai”? SIMS Home Healthcare delivers hospital-grade post-operative care to your doorstep.",
         "From pain management and mobility support to dressing changes and wound monitoring, our DHA-certified nurses help patients heal faster and more comfortably—right in their own home.",
         "Our services are tailored to your surgery type (orthopedic, cardiac, abdominal, C-section, etc.) with full clinical supervision and compassionate care."
       ]
@@ -3016,7 +3016,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "OH",
         "role": "Patient",
         "location": "Dubai",
-        "text": "–Omar H. SIMS Healthcare made my recovery smooth and comfortable at home."
+        "text": "–Omar H. SIMS Home Healthcare made my recovery smooth and comfortable at home."
       }
     ],
     "cta": {
@@ -3711,7 +3711,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Quick Response, Comfort & Privacy",
-        "description": "We arrive within 30–60 minutes and deliver care in a calm, private environment—your home, hotel, or office."
+        "description": "We arrive within 30–45 minutes and deliver care in a calm, private environment—your home, hotel, or office."
       }
     ],
     "stepsTitle": "IV Therapy at Home 3 Easy Steps",
@@ -3727,7 +3727,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "We Come to You",
-        "description": "Our DHA-licensed nurse arrives at your home, hotel, or office—usually within 30–60 minutes. Equipped with sterile supplies and pharmacy-approved solutions.",
+        "description": "Our DHA-licensed nurse arrives at your home, hotel, or office—usually within 30–45 minutes. Equipped with sterile supplies and pharmacy-approved solutions.",
         "points": [
           "Safety-first care",
           "Hygienic setup",
@@ -3776,7 +3776,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "IG",
         "role": "Patient",
         "location": "Dubai",
-        "text": "I was feeling weak after a long flight, and SIMS Healthcare's IV therapy at home helped me recover within hours. The nurse was professional and gentle."
+        "text": "I was feeling weak after a long flight, and SIMS Home Healthcare's IV therapy at home helped me recover within hours. The nurse was professional and gentle."
       },
       {
         "name": "Khalid Rahman",
@@ -3818,7 +3818,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "5. How soon can you arrive?",
-        "answer": "We usually reach your location within 30 to 60 minutes, depending on where in Dubai you are."
+        "answer": "We usually reach your location within 30 to 45 minutes, depending on where in Dubai you are."
       },
       {
         "question": "6. Is IV therapy safe?",
@@ -3866,7 +3866,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Fast Response & Complete Privacy",
-        "description": "We arrive within 30–60 minutes to provide discreet care in the comfort of your home, hotel, or workplace."
+        "description": "We arrive within 30–45 minutes to provide discreet care in the comfort of your home, hotel, or workplace."
       }
     ],
     "stepsTitle": "Oxygen Therapy at Home 3 Easy Steps",
@@ -3883,7 +3883,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Rapid Response to Your Location A",
-        "description": "DHA-certified nurse or technician arrives within 30–60 minutes with the necessary equipment and monitors your vital signs before starting .",
+        "description": "DHA-certified nurse or technician arrives within 30–45 minutes with the necessary equipment and monitors your vital signs before starting .",
         "points": []
       },
       {
@@ -3952,7 +3952,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "3. How fast can you deliver the service?",
-        "answer": "We typically arrive within 30 to 60 minutes after booking, depending on your location in Dubai."
+        "answer": "We typically arrive within 30 to 45 minutes after booking, depending on your location in Dubai."
       },
       {
         "question": "4. Who can benefit from oxygen therapy at home?",
@@ -4025,7 +4025,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Our Nurse Visits You Our DHA-certified",
-        "description": "professional arrives within 30-60 minutes with full PPE..",
+        "description": "professional arrives within 30-45 minutes with full PPE..",
         "points": [
           "Licensed, trained nurse assigned",
           "Medical-grade hygiene and PPE",
@@ -4067,21 +4067,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "ZS",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s COVID-19 PCR test at home was quick and safe. The staff was professional, and I received my accurate results on time with full privacy.\""
+        "text": "\"SIMS Home Healthcare’s COVID-19 PCR test at home was quick and safe. The staff was professional, and I received my accurate results on time with full privacy.\""
       },
       {
         "name": "Ayesha Khan",
         "initials": "AK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Excellent COVID-19 PCR testing service. SIMS Health Care ensured safe sample collection, complete confidentiality, and delivered fast, reliable results.\""
+        "text": "\"Excellent COVID-19 PCR testing service. SIMS Home Healthcare ensured safe sample collection, complete confidentiality, and delivered fast, reliable results.\""
       },
       {
         "name": "Fatima Hussain",
         "initials": "FH",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Very smooth COVID-19 PCR test at home by SIMS Health Care. The process was hassle-free, results accurate, and the team handled everything with care.\""
+        "text": "\"Very smooth COVID-19 PCR test at home by SIMS Home Healthcare. The process was hassle-free, results accurate, and the team handled everything with care.\""
       }
     ],
     "cta": {
@@ -4210,21 +4210,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "GC",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Excellent flu vaccination service at home. SIMS Health Care provided a professional experience with timely service, safe procedures, and great care.\""
+        "text": "\"Excellent flu vaccination service at home. SIMS Home Healthcare provided a professional experience with timely service, safe procedures, and great care.\""
       },
       {
         "name": "Nikolai Orlov",
         "initials": "NO",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Booking was so easy, and the nurse arrived exactly on time. The service felt very personalized and respectful. SIMS Healthcare made healthcare truly accessible."
+        "text": "Booking was so easy, and the nurse arrived exactly on time. The service felt very personalized and respectful. SIMS Home Healthcare made healthcare truly accessible."
       },
       {
         "name": "Emilia Herrera",
         "initials": "EH",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s flu vaccination at home was safe, quick, and stress-free. The nurse was gentle, punctual, and ensured complete hygiene.\""
+        "text": "\"SIMS Home Healthcare’s flu vaccination at home was safe, quick, and stress-free. The nurse was gentle, punctual, and ensured complete hygiene.\""
       }
     ],
     "cta": {
@@ -4356,21 +4356,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "YK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care made my health checkup at home easy and stress-free. The staff was skilled, friendly, and results came fast with complete confidentiality.\""
+        "text": "\"SIMS Home Healthcare made my health checkup at home easy and stress-free. The staff was skilled, friendly, and results came fast with complete confidentiality.\""
       },
       {
         "name": "Kenji Yamamoto",
         "initials": "KY",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s health checkup at home was convenient, accurate, and private. The staff was professional, and results came quickly.Tysm SIMS!\""
+        "text": "\"SIMS Home Healthcare’s health checkup at home was convenient, accurate, and private. The staff was professional, and results came quickly.Tysm SIMS!\""
       },
       {
         "name": "Domenico Rinaldi",
         "initials": "DR",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Excellent health checkup service at home. SIMS Health Care ensured safe sample collection, timely results, and complete privacy throughout the process.\""
+        "text": "\"Excellent health checkup service at home. SIMS Home Healthcare ensured safe sample collection, timely results, and complete privacy throughout the process.\""
       }
     ],
     "cta": {
@@ -4502,7 +4502,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "IG",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"SIMS Health Care’s injection service at home was very safe and convenient. The nurse was gentle, skilled, and ensured proper hygiene and comfort during the entire process.\""
+        "text": "\"SIMS Home Healthcare’s injection service at home was very safe and convenient. The nurse was gentle, skilled, and ensured proper hygiene and comfort during the entire process.\""
       },
       {
         "name": "Khalid Rahman",
@@ -4516,7 +4516,7 @@ export const DETAIL_OVERRIDES = {
         "initials": "AF",
         "role": "Patient",
         "location": "Dubai",
-        "text": "\"Injection service at home from SIMS Health Care was quick, safe, and reliable. The nurse was caring, professional, and handled everything with proper hygiene.\""
+        "text": "\"Injection service at home from SIMS Home Healthcare was quick, safe, and reliable. The nurse was caring, professional, and handled everything with proper hygiene.\""
       }
     ],
     "cta": {
@@ -4544,7 +4544,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "5. How fast can you arrive?",
-        "answer": "Usually within 30–60 minutes, depending on your location in Dubai."
+        "answer": "Usually within 30–45 minutes, depending on your location in Dubai."
       },
       {
         "question": "6. Can you give injections at hotels or offices?",
@@ -4569,7 +4569,7 @@ export const DETAIL_OVERRIDES = {
       "eyebrow": "About Our HIV Test at Home Services in Dubai",
       "title": "Discreet and Reliable HIV Testing—Right at Your Doorstep",
       "paragraphs": [
-        "Are you searching for \"HIV test at home Dubai,\" \"HIV test near me,\" or \"confidential HIV testing in Dubai\"? SIMS Healthcare offers a convenient and confidential HIV testing service from the comfort of your home, hotel, or office.",
+        "Are you searching for \"HIV test at home Dubai,\" \"HIV test near me,\" or \"confidential HIV testing in Dubai\"? SIMS Home Healthcare offers a convenient and confidential HIV testing service from the comfort of your home, hotel, or office.",
         "Our DHA-licensed medical professionals ensure hygienic, secure sample collection with complete discretion. Whether you're looking for peace of mind, routine screening, or testing after exposure, we deliver fast and accurate results—without the stress of visiting a clinic.",
         "Dubai residents rely on us for private HIV testing using lab-validated methods, with reports delivered confidentially within 12 to 24 hours.",
         "Our trained nurses and technicians provide safe and discreet sample collection anywhere across Dubai. Need urgent HIV testing? We're available 24/7 with flexible appointments—even on weekends."
@@ -4679,21 +4679,21 @@ export const DETAIL_OVERRIDES = {
         "initials": "HT",
         "role": "Patient",
         "location": "Dubai",
-        "text": "SIMS Health Care provided excellent HIV testing at home. The process was quick, private, and handled professionally. Results were delivered on time, and I felt completely."
+        "text": "SIMS Home Healthcare provided excellent HIV testing at home. The process was quick, private, and handled professionally. Results were delivered on time, and I felt completely."
       },
       {
         "name": "Aisha Khan",
         "initials": "AK",
         "role": "Patient",
         "location": "Dubai",
-        "text": "I booked HIV testing at home with SIMS Health Care. The staff was discreet, friendly & professional. The results came fast, and the entire process felt safe, confidential, and stress-free."
+        "text": "I booked HIV testing at home with SIMS Home Healthcare. The staff was discreet, friendly & professional. The results came fast, and the entire process felt safe, confidential, and stress-free."
       },
       {
         "name": "Karim Zayed",
         "initials": "KZ",
         "role": "Patient",
         "location": "Dubai",
-        "text": "Highly recommend SIMS Health Care for HIV home testing. Discreet service, punctual staff, accurate results, and complete privacy from start to finish. A very professional."
+        "text": "Highly recommend SIMS Home Healthcare for HIV home testing. Discreet service, punctual staff, accurate results, and complete privacy from start to finish. A very professional."
       }
     ],
     "cta": {
@@ -4733,7 +4733,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "question": "8. How fast can a doctor arrive?",
-        "answer": "Usually within 30 to 60 minutes, depending on where in Dubai you are."
+        "answer": "Usually within 30 to 45 minutes, depending on where in Dubai you are."
       },
       {
         "question": "9. What conditions can be treated at home?",

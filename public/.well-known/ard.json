@@ -46,9 +46,9 @@
     },
     {
       "identifier": "urn:air:simshomehealthcare.ae:skill:services",
-      "displayName": "SIMS Healthcare Services Catalog",
+      "displayName": "SIMS Home Healthcare Services Catalog",
       "type": "application/agent-skills+json",
-      "description": "Catalog of SIMS home healthcare services available across Dubai.",
+      "description": "Catalog of SIMS Home Healthcare services available across Dubai.",
       "capabilities": ["ListServices", "ServiceDetails"],
       "representativeQueries": [
         "what home healthcare services does SIMS offer",

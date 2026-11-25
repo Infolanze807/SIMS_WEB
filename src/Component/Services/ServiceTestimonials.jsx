@@ -18,7 +18,7 @@ const reviews = [
     role: 'Pediatrician at Home',
     location: 'Dubai',
     initials: 'OT',
-    text: 'SIMS Healthcare provided excellent care when I needed a pediatrician urgently at home. Dr. Sarah was very gentle with my daughter and resolved her fever issue promptly.',
+    text: 'SIMS Home Healthcare provided excellent care when I needed a pediatrician urgently at home. Dr. Sarah was very gentle with my daughter and resolved her fever issue promptly.',
   },
   {
     id: 3,

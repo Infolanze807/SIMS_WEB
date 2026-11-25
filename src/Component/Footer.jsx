@@ -24,6 +24,7 @@ import { HEADER_NAV_SERVICES } from '../data/headerNavServices';
 import { LEGAL_LINKS } from '../data/legalContent';
 import { IconX } from './BrandIcons';
 import { SiOpenai, SiClaude, SiPerplexity, SiGooglepay } from 'react-icons/si';
+import { DHA_LICENSE_NO } from '../seo/site';
 
 /** Official xAI Grok mark (not yet in react-icons/simple-icons). */
 const SiGrok = ({ className = '' }) => (
@@ -149,7 +150,7 @@ const Footer = () => {
                   <div className="flex h-16 w-[250px] items-center justify-center rounded-2xl bg-white px-6 shadow-lg transition-all duration-300 hover:scale-[1.02]">
                     <img
                       src={simsLogo}
-                      alt="SIMS Healthcare"
+                      alt="SIMS Home Healthcare"
                       width="180"
                       height="40"
                       loading="lazy"
@@ -193,7 +194,7 @@ const Footer = () => {
                       Officially Licensed
                     </p>
                     <p className="text-xs font-bold text-white">DHA Certified Professionals</p>
-                    <p className="text-[11px] font-semibold text-white/80">License No. 6394609</p>
+                    <p className="text-[11px] font-semibold text-white/80">DHA License No. {DHA_LICENSE_NO}</p>
                   </div>
                 </div>
               </div>
@@ -328,7 +329,7 @@ const Footer = () => {
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-accent/15 text-brand-accent-light">
                     <FaPhoneAlt className="text-sm" />
                   </span>
-                  <span className="min-w-0 flex-1 text-sm font-bold text-white pt-2">+971525231028</span>
+                  <span className="min-w-0 flex-1 text-sm font-bold text-white pt-2">+971 52 523 1028</span>
                 </a>
               </div>
 
@@ -406,7 +407,7 @@ const Footer = () => {
             <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
               <div className="min-w-0 space-y-1">
                 <p className="text-base font-bold tracking-tight text-white sm:text-lg">
-                  Get to know SIMS Healthcare with AI
+                  Get to know SIMS Home Healthcare with AI
                 </p>
                 <p className="text-sm text-white/60">Ask AI about our services</p>
               </div>
@@ -419,7 +420,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl bg-white px-3.5 py-2.5 text-sm font-semibold text-[#111827] shadow-sm transition hover:bg-slate-50"
-                    aria-label={`Ask ${label} about SIMS Healthcare services`}
+                    aria-label={`Ask ${label} about SIMS Home Healthcare services`}
                   >
                     <Icon className={`h-4 w-4 shrink-0 ${iconClass}`} aria-hidden="true" />
                     <span>{label}</span>
@@ -434,7 +435,7 @@ const Footer = () => {
         <div className="relative border-t border-white/10">
           <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-5 text-center text-xs text-white/50 sm:flex-row lg:px-10">
             <p>
-              © 2026 SIMS Home Healthcare | Licensed by Dubai Health Authority (DHA) | All Rights
+              © 2026 SIMS Home Healthcare | Licensed by Dubai Health Authority (DHA), License No. {DHA_LICENSE_NO} | All Rights
               Reserved
             </p>
             <p className="font-bold text-brand-accent-light">Your Health, Our Priority</p>

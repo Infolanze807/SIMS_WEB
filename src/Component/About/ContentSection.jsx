@@ -57,7 +57,7 @@ const ContentSection = () => {
   return (
     <div className="w-full bg-white font-sans antialiased text-slate-800">
 
-      {/* SECTION 1: ABOUT SIMS HEALTHCARE */}
+      {/* SECTION 1: ABOUT SIMS HOME HEALTHCARE */}
       <section className="relative w-full overflow-hidden px-6 py-20 lg:px-12 lg:py-28">
         <div className="pointer-events-none absolute left-1/4 top-1/2 h-96 w-96 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#25b8a7]/5 blur-3xl" />
 
@@ -94,7 +94,7 @@ const ContentSection = () => {
           <AnimateInView variants={slideFromRight} className="space-y-8 lg:col-span-7">
             <div className="space-y-4">
               <span className="text-xs font-extrabold tracking-widest text-[#25b8a7] uppercase bg-[#25b8a7]/10 px-4 py-2 rounded-full inline-block">
-                About SIMS Healthcare
+                About SIMS Home Healthcare
               </span>
               <h2 className="text-4xl sm:text-5xl font-black text-[#003d4d] leading-[1.1] tracking-tight">
                 Redefining Medical Care <br />
@@ -103,7 +103,7 @@ const ContentSection = () => {
             </div>
 
             <p className="text-base sm:text-lg text-slate-600 font-light leading-relaxed">
-              <strong className="font-bold text-[#003d4d]">SIMS Home Healthcare</strong> provides 24/7 DHA-licensed home medical services across Dubai, offering personalized care for residences, hotel suites, and corporate offices. Our team delivers comprehensive clinical solutions including on-demand doctor home visits, specialized physical therapy, diagnostic blood lab testing, and customized wellness IV drip therapy. Designed for Dubai families, seniors, and expatriates, SIMS Healthcare ensures convenient, reliable, and continuous medical support without requiring hospital visits.
+              <strong className="font-bold text-[#003d4d]">SIMS Home Healthcare</strong> provides 24/7 DHA-licensed home medical services across Dubai, offering personalized care for residences, hotel suites, and corporate offices. Our team delivers comprehensive clinical solutions including on-demand doctor home visits, specialized physical therapy, diagnostic blood lab testing, and customized wellness IV drip therapy. Designed for Dubai families, seniors, and expatriates, SIMS Home Healthcare ensures convenient, reliable, and continuous medical support without requiring hospital visits.
             </p>
 
             <div className="rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm leading-relaxed text-amber-950">

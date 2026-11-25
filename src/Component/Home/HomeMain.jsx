@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { FaPhoneAlt, FaWhatsapp, FaBriefcaseMedical } from 'react-icons/fa';
 import { GoogleRatingBadge } from '../GoogleRatingBadge';
+import { DHA_LICENSE_NO } from '../../seo/site';
 
 export { GoogleRatingBadge };
 
@@ -237,7 +238,7 @@ const HomeMain = () => {
             <div>
               <p className="text-[9px] font-extrabold uppercase tracking-widest text-gray-400 leading-none mb-1">Officially Licensed</p>
               <p className="text-xs font-black leading-tight text-[#003d4d]">DHA Certified Professionals</p>
-              <p className="text-[11px] font-bold leading-tight text-[#25b8a7] mt-1">License No. 6394609</p>
+              <p className="text-[11px] font-bold leading-tight text-[#25b8a7] mt-1">DHA License No. {DHA_LICENSE_NO}</p>
             </div>
           </div>
 

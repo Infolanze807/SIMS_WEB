@@ -95,7 +95,7 @@ const ServicePanel = ({
                     <div>
                       <p className="text-xs font-bold text-[#003d4d]">{imageLabel}</p>
                       <p className="text-[9px] font-semibold uppercase tracking-wider text-slate-500">
-                        SIMS Healthcare
+                        SIMS Home Healthcare
                       </p>
                     </div>
                   </div>

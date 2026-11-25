@@ -75,7 +75,7 @@ const ServiceEmergencyBooking = () => {
             href="tel:+971525231028"
             className="inline-flex items-center gap-3 bg-brand-dark text-white px-8 py-4 rounded-2xl font-black text-sm tracking-wide hover:bg-brand-dark-mid transition-all shadow-lg"
           >
-            <FaPhoneAlt /> +971525231028
+            <FaPhoneAlt /> +971 52 523 1028
           </a>
         </AnimateInView>
 

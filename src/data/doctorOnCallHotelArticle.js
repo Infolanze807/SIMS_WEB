@@ -46,7 +46,7 @@ export const DOCTOR_ON_CALL_HOTEL_ARTICLE = [
   paragraph("Using on-call doctor services at Dubai hotels is very easy and convenient. Here's a simple breakdown:"),
   orderedList(
     ['Request:', 'The guest calls the hotel concierge or the on-call doctor service directly (which is usually available through an app or phone call).'],
-    ['Arrival of the Doctor:', 'A doctor comes to the hotel room within 30-40 minutes, ready to check on and treat the patient.'],
+    ['Arrival of the Doctor:', 'A doctor comes to the hotel room within 30-45 minutes, ready to check on and treat the patient.'],
     ['Consultation:', 'The doctor does a full exam, talks about the symptoms, and makes a diagnosis.'],
     ['Treatment:', 'The doctor gives the right treatment based on the diagnosis, which could be medicine, advice, or a referral for more tests or specialists.'],
     ['Follow-up:', 'The doctor makes arrangements for follow-up care, which could include monitoring, more visits, or more consultations.']
@@ -113,5 +113,5 @@ export const DOCTOR_ON_CALL_HOTEL_ARTICLE = [
   paragraph("Travelers can get a unique mix of convenience, comfort, and high-quality healthcare from the on-call doctor services offered by Dubai's best hotels. These services make sure that your health problems are taken care of quickly and professionally, without getting in the way of your plans, whether you're staying in a luxury hotel for business, pleasure, or any other reason. Having a doctor come to your room is the most convenient and stress-free way to get care for everything from minor illnesses to more serious ones."),
   paragraph("Dubai is a world leader in hospitality and innovation. It has embraced this new way of providing healthcare, which makes it easier than ever for travelers to stay healthy, safe, and comfortable while they are there. So, if you ever need medical help while you're in Dubai, keep in mind that you can reach an experienced doctor by phone. They will be there for you no matter where you are."),
   heading(2, 'Call to Action'),
-  paragraph("Don't let an illness ruin your plans to travel. SIMS Home Healthcare is here for you if you're worried about your health while you're in Dubai or need reliable medical care at your hotel. You can book a visit online or call us at +971525231028 for help right away. Let us bring the medical care to you so you can relax and enjoy your time in Dubai.")
+  paragraph("Don't let an illness ruin your plans to travel. SIMS Home Healthcare is here for you if you're worried about your health while you're in Dubai or need reliable medical care at your hotel. You can book a visit online or call us at +971 52 523 1028 for help right away. Let us bring the medical care to you so you can relax and enjoy your time in Dubai.")
 ];

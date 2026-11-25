@@ -2,11 +2,11 @@
 
 > SIMS Home Healthcare is a DHA-licensed home healthcare provider in Dubai offering 24/7 doctor visits, nursing care, lab tests, IV therapy, physiotherapy, and related medical services at home, hotel, or office.
 
-SIMS brings DHA-approved medical care directly to patients across Dubai. Services are delivered by licensed doctors, nurses, and physiotherapists. Bookings are available 24/7 by phone or WhatsApp at +971525231028. Email: connect@simshomehealthcare.ae. Address: 207, AB Center, Sheikh Zayed Road, Al Barsha First, Dubai. Website: https://www.simshomehealthcare.ae
+SIMS brings DHA-approved medical care directly to patients across Dubai. Services are delivered by licensed doctors, nurses, and physiotherapists. Bookings are available 24/7 by phone or WhatsApp at +971 52 523 1028. Email: connect@simshomehealthcare.ae. Address: 207, AB Center, Sheikh Zayed Road, Al Barsha First, Dubai. Website: https://www.simshomehealthcare.ae
 
 ## Main pages
 
-- [Home](https://www.simshomehealthcare.ae/): Overview of SIMS home healthcare services in Dubai
+- [Home](https://www.simshomehealthcare.ae/): Overview of SIMS Home Healthcare services in Dubai
 - [About Us](https://www.simshomehealthcare.ae/about): Company background, mission, and DHA licensing
 - [Our Services](https://www.simshomehealthcare.ae/services): Full catalog of home healthcare services
 - [Contact Us](https://www.simshomehealthcare.ae/contact): Phone, email, WhatsApp, and location details

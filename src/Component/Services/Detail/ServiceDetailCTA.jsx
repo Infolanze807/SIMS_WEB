@@ -23,7 +23,7 @@ const ServiceDetailCTA = ({ title, description, buttonText }) => {
               whileTap={{ scale: 0.98 }}
             >
               <FaPhoneAlt />
-              {buttonText || 'Call +971525231028'}
+              {buttonText || 'Call +971 52 523 1028'}
             </motion.a>
           </div>
         </div>

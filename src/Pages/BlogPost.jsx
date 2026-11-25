@@ -52,7 +52,7 @@ const BlogPost = () => {
   return (
     <div className="font-sans antialiased">
       <Seo
-        title={`${post.title} | ${SITE_NAME}`}
+        title={post.metaTitle || `${post.title} | ${SITE_NAME}`}
         description={description}
         path={`/blog/${post.slug}`}
         jsonLd={blogPostingJsonLd({

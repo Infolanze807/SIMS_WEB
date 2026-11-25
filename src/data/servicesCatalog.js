@@ -117,7 +117,7 @@ export const SERVICES_CATALOG = [
     slug: 'injection-service-at-home',
     title: 'Injection Service at Home',
     description:
-      'SIMS Health Care offers safe and professional injection service at home with trained nurses, ensuring comfort, hygiene, and complete privacy.',
+      'SIMS Home Healthcare offers safe and professional injection service at home with trained nurses, ensuring comfort, hygiene, and complete privacy.',
     image: injectionServiceAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['nursing-care-at-home', 'iv-therapies', 'medication-management'],
@@ -126,7 +126,7 @@ export const SERVICES_CATALOG = [
   //   slug: 'pediatrician-at-home',
   //   title: 'Pediatrician at Home',
   //   description:
-  //     'SIMS Health Care provides pediatrician at home services, ensuring expert, safe, and convenient healthcare for your child.',
+  //     'SIMS Home Healthcare provides pediatrician at home services, ensuring expert, safe, and convenient healthcare for your child.',
   //   image: pediatricianAtHomeImage,
   //   category: 'doctor',
   //   relatedSlugs: ['pediatrician-at-hotel', 'doctor-on-call', 'doctor-at-home'],
@@ -135,7 +135,7 @@ export const SERVICES_CATALOG = [
     slug: 'home-visit-doctor',
     title: 'Home Visit Doctor',
     description:
-      'SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–40 minutes.',
+      'SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–45 minutes.',
     image: homeVisitDoctorImage,
     category: 'doctor',
     relatedSlugs: ['doctor-on-call', 'doctor-at-home', 'doctor-at-hotel', // 'pediatrician-at-home'
@@ -145,7 +145,7 @@ export const SERVICES_CATALOG = [
   //   slug: 'pediatrician-at-hotel',
   //   title: 'Pediatrician at Hotel',
   //   description:
-  //     'SIMS Health Care offers pediatrician at hotel services in Dubai—expert child care delivered discreetly to your hotel room, 24/7.',
+  //     'SIMS Home Healthcare offers pediatrician at hotel services in Dubai—expert child care delivered discreetly to your hotel room, 24/7.',
   //   image: pediatricianAtHotelImage,
   //   category: 'doctor',
   //   relatedSlugs: ['pediatrician-at-home', 'doctor-on-call', 'doctor-at-hotel', 'home-visit-doctor'],
@@ -154,7 +154,7 @@ export const SERVICES_CATALOG = [
     slug: 'doctor-at-home',
     title: 'Doctor at Home',
     description:
-      'SIMS Health Care offers doctor at home services, providing safe, reliable, and personalized medical care at your doorstep.',
+      'SIMS Home Healthcare offers doctor at home services, providing safe, reliable, and personalized medical care at your doorstep.',
     image: doctorAtHomeImage,
     category: 'doctor',
     relatedSlugs: ['doctor-on-call', 'doctor-at-hotel', // 'pediatrician-at-home'
@@ -164,7 +164,7 @@ export const SERVICES_CATALOG = [
     slug: 'doctor-at-hotel',
     title: 'Doctor at Hotel',
     description:
-      'SIMS Health Care provides doctor at hotel services, offering convenient, professional, and timely medical care wherever you stay.',
+      'SIMS Home Healthcare provides doctor at hotel services, offering convenient, professional, and timely medical care wherever you stay.',
     image: doctorAtHotelImage,
     category: 'doctor',
     relatedSlugs: ['doctor-on-call', 'doctor-at-home', 
@@ -175,7 +175,7 @@ export const SERVICES_CATALOG = [
     slug: 'beta-hcg-test-at-home',
     title: 'Beta HCG Test at Home',
     description:
-      'SIMS Health Care provides Beta HCG testing at home with safe sample collection, accurate results, and complete privacy for pregnancy and health monitoring.',
+      'SIMS Home Healthcare provides Beta HCG testing at home with safe sample collection, accurate results, and complete privacy for pregnancy and health monitoring.',
     image: betaHcgTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['lab-test-at-home', 'nipt-test-at-home', 'hormones-lab-test'],
@@ -184,7 +184,7 @@ export const SERVICES_CATALOG = [
     slug: 'vitamin-minerals-test-at-home',
     title: 'Vitamin & Minerals Test at Home',
     description:
-      'SIMS Health Care offers vitamin and minerals testing at home with safe sample collection, accurate results, and complete privacy for better health management.',
+      'SIMS Home Healthcare offers vitamin and minerals testing at home with safe sample collection, accurate results, and complete privacy for better health management.',
     image: vitaminMineralsTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['lab-test-at-home', 'health-checkup-at-home', 'hormones-lab-test'],
@@ -193,7 +193,7 @@ export const SERVICES_CATALOG = [
     slug: 'allergy-food-intolerance-test',
     title: 'Allergy & Food Intolerance Test',
     description:
-      'SIMS Health Care offers allergy & food intolerance tests at home with safe sample collection, accurate results, and complete privacy for better health management.',
+      'SIMS Home Healthcare offers allergy & food intolerance tests at home with safe sample collection, accurate results, and complete privacy for better health management.',
     image: allergyFoodIntoleranceTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['lab-test-at-home', 'hormones-lab-test', 'health-checkup-at-home'],
@@ -202,7 +202,7 @@ export const SERVICES_CATALOG = [
     slug: 'std-test-at-home',
     title: 'STD Test at Home',
     description:
-      'SIMS Health Care offers confidential STD testing at home with safe sample collection, accurate results, and complete privacy.',
+      'SIMS Home Healthcare offers confidential STD testing at home with safe sample collection, accurate results, and complete privacy.',
     image: stdTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['hiv-test-at-home', 'lab-test-at-home', 'dna-test-at-home'],
@@ -211,7 +211,7 @@ export const SERVICES_CATALOG = [
     slug: 'nipt-test-at-home',
     title: 'NIPT Test at Home',
     description:
-      'SIMS Health Care provides NIPT testing at home with safe sample collection, accurate results, and complete privacy for expectant mothers.',
+      'SIMS Home Healthcare provides NIPT testing at home with safe sample collection, accurate results, and complete privacy for expectant mothers.',
     image: NIPTTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['beta-hcg-test-at-home', 'lab-test-at-home', 'mother-baby-care'],
@@ -220,7 +220,7 @@ export const SERVICES_CATALOG = [
     slug: 'dna-test-at-home',
     title: 'DNA Test at Home',
     description:
-      'SIMS Health Care offers DNA testing at home with safe sample collection, accurate results, and full privacy for reliable genetic analysis.',
+      'SIMS Home Healthcare offers DNA testing at home with safe sample collection, accurate results, and full privacy for reliable genetic analysis.',
     image: dnaTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['std-test-at-home', 'hiv-test-at-home', 'lab-test-at-home'],
@@ -229,7 +229,7 @@ export const SERVICES_CATALOG = [
     slug: 'hiv-test-at-home',
     title: 'HIV Test at Home',
     description:
-      'SIMS Health Care provides HIV testing at home with discreet sample collection, accurate results, and complete privacy for your peace of mind.',
+      'SIMS Home Healthcare provides HIV testing at home with discreet sample collection, accurate results, and complete privacy for your peace of mind.',
     image: hivTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['std-test-at-home', 'lab-test-at-home', 'semen-analysis'],
@@ -238,7 +238,7 @@ export const SERVICES_CATALOG = [
     slug: 'semen-analysis',
     title: 'Semen Analysis',
     description:
-      'SIMS Health Care offers semen analysis at home with safe sample collection, accurate results, and complete privacy in a comfortable environment.',
+      'SIMS Home Healthcare offers semen analysis at home with safe sample collection, accurate results, and complete privacy in a comfortable environment.',
     image: semenAnalysisAtHomeImage,
     category: 'lab',
     relatedSlugs: ['hormones-lab-test', 'lab-test-at-home', 'beta-hcg-test-at-home'],
@@ -247,7 +247,7 @@ export const SERVICES_CATALOG = [
     slug: 'hormones-lab-test',
     title: 'Hormones Lab Test',
     description:
-      'SIMS Health Care provides hormones lab tests at home with safe sample collection, accurate results, and complete privacy for your health monitoring.',
+      'SIMS Home Healthcare provides hormones lab tests at home with safe sample collection, accurate results, and complete privacy for your health monitoring.',
     image: hormonesLabTestAtHomeImage,
     category: 'lab',
     relatedSlugs: ['lab-test-at-home', 'allergy-food-intolerance-test', 'health-checkup-at-home'],
@@ -256,7 +256,7 @@ export const SERVICES_CATALOG = [
   //   slug: 'elderly-care',
   //   title: 'Elderly care',
   //   description:
-  //     'SIMS Health Care offers compassionate elderly care at home with trained caregivers, ensuring dignity, safety, comfort, and reliable daily support.',
+  //     'SIMS Home Healthcare offers compassionate elderly care at home with trained caregivers, ensuring dignity, safety, comfort, and reliable daily support.',
   //   image:
   //     'https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&q=80&w=1200',
   //   category: 'nursing',
@@ -266,7 +266,7 @@ export const SERVICES_CATALOG = [
     slug: 'medication-management',
     title: 'Medication Management',
     description:
-      'SIMS Health Care offers medication management at home with expert guidance, timely reminders, and complete support to ensure safe and effective treatment.',
+      'SIMS Home Healthcare offers medication management at home with expert guidance, timely reminders, and complete support to ensure safe and effective treatment.',
     image: medicationManagementAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['nursing-care-at-home', 'elderly-care', 'injection-service-at-home'],
@@ -275,7 +275,7 @@ export const SERVICES_CATALOG = [
     slug: 'ecg-at-home',
     title: 'ECG at Home',
     description:
-      'SIMS Health Care provides ECG at home with expert technicians, accurate heart monitoring, and complete comfort in a safe and private environment.',
+      'SIMS Home Healthcare provides ECG at home with expert technicians, accurate heart monitoring, and complete comfort in a safe and private environment.',
     image: ecgAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['health-checkup-at-home', 'doctor-on-call', 'nursing-care-at-home'],
@@ -284,7 +284,7 @@ export const SERVICES_CATALOG = [
     slug: 'wound-care',
     title: 'Wound Care',
     description:
-      'SIMS Health Care offers wound care at home with expert medical attention, safe dressing, infection prevention, and faster healing in a comfortable environment.',
+      'SIMS Home Healthcare offers wound care at home with expert medical attention, safe dressing, infection prevention, and faster healing in a comfortable environment.',
     image: woundCareAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['dressing-care-at-home', 'post-surgical-care', 'nursing-care-at-home'],
@@ -293,7 +293,7 @@ export const SERVICES_CATALOG = [
     slug: 'dressing-care-at-home',
     title: 'Dressing Care at Home',
     description:
-      'SIMS Health Care provides dressing care at home with expert nurses, safe wound management, infection control, and personalized healing support.',
+      'SIMS Home Healthcare provides dressing care at home with expert nurses, safe wound management, infection control, and personalized healing support.',
     image: dressingCareAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['wound-care', 'post-surgical-care', 'nursing-care-at-home'],
@@ -302,7 +302,7 @@ export const SERVICES_CATALOG = [
     slug: 'urine-catheter-management',
     title: 'Urine Catheter Management',
     description:
-      'SIMS Health Care offers urine catheter management at home with expert care, hygiene maintenance, infection prevention, and patient comfort support.',
+      'SIMS Home Healthcare offers urine catheter management at home with expert care, hygiene maintenance, infection prevention, and patient comfort support.',
     image: urineCatheterManagementAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['nursing-care-at-home', 'elderly-care', 'post-surgical-care'],
@@ -311,7 +311,7 @@ export const SERVICES_CATALOG = [
   //   slug: 'mother-baby-care',
   //   title: 'Mother & baby care',
   //   description:
-  //     'SIMS Health Care provides mother & baby care at home with expert support, newborn checkups, feeding guidance, and postnatal care for a healthy recovery and growth.',
+  //     'SIMS Home Healthcare provides mother & baby care at home with expert support, newborn checkups, feeding guidance, and postnatal care for a healthy recovery and growth.',
   //   image:
   //     'https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&q=80&w=1200',
   //   category: 'nursing',
@@ -321,7 +321,7 @@ export const SERVICES_CATALOG = [
     slug: 'post-surgical-care',
     title: 'Post-Surgical Care',
     description:
-      'SIMS Health Care provides post-surgical care at home with expert monitoring, wound management, medication support, and faster, safe recovery in comfort.',
+      'SIMS Home Healthcare provides post-surgical care at home with expert monitoring, wound management, medication support, and faster, safe recovery in comfort.',
     image: postSurgicalCareAtHomeImage,
     category: 'nursing',
     relatedSlugs: ['physiotherapy-at-home', 'wound-care', 'nursing-care-at-home'],

@@ -2,12 +2,14 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import AnimateInView, { fadeUp, scaleIn, slideFromRight, staggerContainer } from '../Services/AnimateInView';
 import sendEmail from '../../utils/email';
+import { DHA_LICENSE_NO } from '../../seo/site';
 
 const CONTACT_ITEMS = [
   { title: 'Address', val: 'AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai' },
-  { title: 'Phone Support', val: '+971525231028' },
+  { title: 'Phone Support', val: '+971 52 523 1028' },
   { title: 'Direct Email', val: 'connect@simshomehealthcare.ae' },
   { title: 'Working Hours', val: '24/7 Professional Assistance' },
+  { title: 'DHA License', val: `License No. ${DHA_LICENSE_NO}` },
 ];
 
 const MAP_SRC =
@@ -106,7 +108,7 @@ const SimsHealthcarePage = () => {
         >
           <h1 className="mb-6 text-5xl font-extrabold uppercase text-slate-950">Get in Touch</h1>
           <p className="max-w-xl text-lg text-slate-600">
-            Have questions or need assistance with our healthcare services? Our team is here to help you anytime. Reach out to SIMS Health Care for bookings, inquiries, or support, and we&apos;ll respond promptly with care.
+            Have questions or need assistance with our healthcare services? Our team is here to help you anytime. Reach out to SIMS Home Healthcare for bookings, inquiries, or support, and we&apos;ll respond promptly with care.
           </p>
         </motion.div>
 

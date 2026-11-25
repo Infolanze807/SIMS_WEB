@@ -84,7 +84,7 @@ const Header = () => {
         <NavLink to="/" onClick={closeMobileMenu}>
           <img
             src={simsLogo}
-            alt="SIMS Healthcare"
+            alt="SIMS Home Healthcare"
             width="200"
             height="64"
             decoding="async"
@@ -230,7 +230,7 @@ const Header = () => {
             className="hidden items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-brand-dark transition hover:border-brand-accent/30 hover:text-brand-accent sm:flex sm:px-4"
           >
             <FaPhoneAlt />
-            <span className="hidden md:inline">+971525231028</span>
+            <span className="hidden md:inline">+971 52 523 1028</span>
           </a>
 
           <a
@@ -405,7 +405,7 @@ const Header = () => {
                   className="flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-brand-dark transition hover:border-brand-accent/30 hover:text-brand-accent"
                 >
                   <FaPhoneAlt />
-                  +971525231028
+                  +971 52 523 1028
                 </a>
                 <a
                   href="https://wa.me/971525231028"

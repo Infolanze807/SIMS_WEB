@@ -91,7 +91,7 @@ const AboutHero = () => {
               whileHover={{ y: -3, scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <FaPhoneAlt /> +971525231028
+              <FaPhoneAlt /> +971 52 523 1028
             </motion.a>
           </motion.div>
         </motion.div>
@@ -105,7 +105,7 @@ const AboutHero = () => {
           <div className="relative w-full max-w-lg overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-2 shadow-[0_30px_70px_rgba(0,0,0,0.4)] sm:rounded-[40px] sm:p-3 lg:h-[500px]">
             <img
               src={aboutHeroImage}
-              alt="SIMS Healthcare"
+              alt="SIMS Home Healthcare"
               className="h-auto w-full rounded-[22px] object-contain sm:rounded-[32px] lg:h-full lg:rounded-[36px] lg:object-cover lg:object-center"
             />            {/* <motion.div
               className="absolute bottom-8 right-0 flex items-center gap-4 rounded-3xl bg-white/95 p-6 text-[#003d4d] shadow-[0_20px_40px_rgba(0,0,0,0.3)] backdrop-blur-md"

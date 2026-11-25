@@ -83,7 +83,7 @@ const ServiceHero = () => {
               whileHover={{ y: -3, scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <FaPhoneAlt /> +971525231028
+              <FaPhoneAlt /> +971 52 523 1028
             </motion.a>
           </motion.div>
         </motion.div>

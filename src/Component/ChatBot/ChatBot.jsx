@@ -35,7 +35,7 @@ const linkIconClass =
 const getPageContext = (pathname) => {
   if (pathname === '/') {
     return {
-      message: 'Welcome to SIMS Healthcare! What would you like to do?',
+      message: 'Welcome to SIMS Home Healthcare! What would you like to do?',
       actions: [
         { to: '/services', icon: FaStethoscope, label: 'View our services' },
         { to: '/contact', icon: FaClipboardList, label: 'Book an appointment' },

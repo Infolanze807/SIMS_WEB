@@ -110,7 +110,7 @@ const SERVICES_DATA = [
     slug: 'injection-service-at-home',
     title: 'Injection Service at Home',
     description:
-      'SIMS Health Care offers safe and professional injection service at home with trained nurses, ensuring comfort, hygiene, and complete privacy.',
+      'SIMS Home Healthcare offers safe and professional injection service at home with trained nurses, ensuring comfort, hygiene, and complete privacy.',
     icon: <FaSyringe />,
     bgImage:
       injectionServiceAtHomeImage,
@@ -119,7 +119,7 @@ const SERVICES_DATA = [
   //   slug: 'mother-baby-care',
   //   title: 'Mother & baby care',
   //   description:
-  //     'SIMS Health Care provides expert mother & baby care at home with skilled nurses, ensuring safety, comfort, support, and personalized attention.',
+  //     'SIMS Home Healthcare provides expert mother & baby care at home with skilled nurses, ensuring safety, comfort, support, and personalized attention.',
   //   icon: <FaBaby />,
   //   bgImage:
   //     'https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&q=80&w=600',
@@ -128,7 +128,7 @@ const SERVICES_DATA = [
   //   slug: 'elderly-care',
   //   title: 'Elderly care',
   //   description:
-  //     'SIMS Health Care offers compassionate elderly care at home with trained caregivers, ensuring dignity, safety, comfort, and reliable daily support.',
+  //     'SIMS Home Healthcare offers compassionate elderly care at home with trained caregivers, ensuring dignity, safety, comfort, and reliable daily support.',
   //   icon: <FaUserMd />,
   //   bgImage:
   //     'https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&q=80&w=600',

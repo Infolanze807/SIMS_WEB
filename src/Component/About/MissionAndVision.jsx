@@ -27,7 +27,7 @@ const MissionAndVision = () => {
             Commitment to <span className="text-teal-200">Excellence</span>
           </h2>
           <p className="mx-auto max-w-2xl text-lg font-light text-teal-50 opacity-90 md:text-xl">
-            Bridging the gap between clinical expertise and home comfort, SIMS Healthcare is driven by a core set of principles.
+            Bridging the gap between clinical expertise and home comfort, SIMS Home Healthcare is driven by a core set of principles.
           </p>
         </AnimateInView>
 

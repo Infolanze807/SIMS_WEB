@@ -24,7 +24,7 @@ export const SAME_DAY_LAB_CHECKUPS_AT_HOME_ARTICLE = [
   {
     type: 'paragraph',
     parts: [
-      'Patients across Dubai—including Dubai Marina, Downtown Dubai, Jumeirah, and Business Bay—can book same-day STD screenings, vitamin deficiency tests, and full body checkups at home through DHA-licensed home healthcare providers. A certified DHA-registered nurse arrives within 30 to 60 minutes for sterile, discreet blood and urine collection, with accredited laboratory reports delivered digitally within 6 to 24 hours.',
+      'Patients across Dubai—including Dubai Marina, Downtown Dubai, Jumeirah, and Business Bay—can book same-day STD screenings, vitamin deficiency tests, and full body checkups at home through DHA-licensed home healthcare providers. A certified DHA-registered nurse arrives within 30 to 45 minutes for sterile, discreet blood and urine collection, with accredited laboratory reports delivered digitally within 6 to 24 hours.',
     ],
   },
   {
@@ -154,7 +154,7 @@ export const SAME_DAY_LAB_CHECKUPS_AT_HOME_ARTICLE = [
       'Select your diagnostic panel online or via phone and confirm your Dubai location (e.g., Dubai Marina, Palm Jumeirah, Downtown, JVC, or DIFC). A coordinator verifies fasting requirements and valid Emirates ID or passport details per DHA registration regulations.',
     ],
     [
-      'Nurse Dispatch (30–60 Minutes):',
+      'Nurse Dispatch (30–45 Minutes):',
       'A DHA-licensed registered nurse arrives at your doorstep carrying single-use, sterile vacutainer systems and personal protective equipment (PPE).',
     ],
     [

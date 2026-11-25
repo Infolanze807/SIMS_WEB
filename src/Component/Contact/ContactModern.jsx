@@ -6,7 +6,7 @@ const ContactModern = () => {
  <div className="bg-[#0A0F1D] text-white min-h-screen font-sans">
       {/* 1. Header Section */}
       <nav className="p-6 flex justify-between items-center border-b border-white/10">
-        <div className="text-xl font-bold text-teal-400">SIMS HEALTHCARE</div>
+        <div className="text-xl font-bold text-teal-400">SIMS HOME HEALTHCARE</div>
         <div className="space-x-6 text-sm uppercase tracking-widest">
           {['Home', 'About Us', 'Services', 'Contact', 'Blog'].map(link => (
             <a key={link} href="#" className="hover:text-teal-400 transition">{link}</a>
@@ -30,7 +30,7 @@ const ContactModern = () => {
           <div className="grid grid-cols-2 gap-6">
             {[
               { label: 'Address', val: 'AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai' },
-              { label: 'Contact', val: '+971525231028' },
+              { label: 'Contact', val: '+971 52 523 1028' },
               { label: 'Hours', val: '24/7 Available' },
               { label: 'Email', val: 'connect@simshealthcare.ae' }
             ].map(item => (
@@ -56,7 +56,7 @@ const ContactModern = () => {
       <section className="h-[400px] mt-20 bg-slate-900 border-t border-white/10 relative">
         <div className="absolute inset-0 flex items-center justify-center text-teal-800">
            {/* Replace with actual Map component (e.g., Google Maps API) */}
-           [Sims Home Healthcare | 24/7 Doctor on call Dubai Location Map]
+           [SIMS Home Healthcare | 24/7 Doctor on call Dubai Location Map]
         </div>
       </section>
 
