@@ -1,8 +1,6 @@
 import React from 'react';
 
-const GOOGLE_RATING = 4.9;
-const GOOGLE_REVIEW_COUNT = 129;
-const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=17407437960497757157&hl=en';
+import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
 
 const GoogleMark = () => (
   <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" aria-hidden="true">

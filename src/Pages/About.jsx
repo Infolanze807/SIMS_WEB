@@ -5,7 +5,7 @@ import AboutHero from '../Component/About/AboutHero'
 import ContentSection from '../Component/About/ContentSection'
 import HealthcareServices from '../Component/Home/HealthcareServices'
 import WhyChooseUs from '../Component/Home/WhyChooseUs'
-import PatientTestimonials from '../Component/Home/PatientTestimonials'
+import GoogleReviews from '../Component/GoogleReviews'
 import MissionAndVision from '../Component/About/MissionAndVision'
 import ExpertTeam from '../Component/About/ExpertTeam'
 
@@ -31,7 +31,7 @@ const About = () => {
          <WhyChooseUs />
          <MissionAndVision />
          <ExpertTeam />
-         <PatientTestimonials />
+         <GoogleReviews />
     </div>
   )
 }

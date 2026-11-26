@@ -438,7 +438,13 @@ const Footer = () => {
               © 2026 SIMS Home Healthcare | Licensed by Dubai Health Authority (DHA), License No. {DHA_LICENSE_NO} | All Rights
               Reserved
             </p>
-            <p className="font-bold text-brand-accent-light">Your Health, Our Priority</p>
+            <nav aria-label="Legal" className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+              <Link to="/legal/privacy-policy" className="transition-colors hover:text-white">Privacy Policy</Link>
+              <span aria-hidden="true">|</span>
+              <a href="/sitemap_index.xml" className="transition-colors hover:text-white">Sitemap</a>
+              <span aria-hidden="true">|</span>
+              <Link to="/legal/terms-and-conditions" className="transition-colors hover:text-white">Terms &amp; Conditions</Link>
+            </nav>
           </div>
         </div>
       </footer>

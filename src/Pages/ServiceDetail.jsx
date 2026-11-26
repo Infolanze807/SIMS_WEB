@@ -12,7 +12,7 @@ import ServiceDetailCoverAreas from '../Component/Services/Detail/ServiceDetailC
 import ServiceDetailVisitExpect from '../Component/Services/Detail/ServiceDetailVisitExpect';
 import ServiceDetailFamilies from '../Component/Services/Detail/ServiceDetailFamilies';
 import ServiceDetailRelated from '../Component/Services/Detail/ServiceDetailRelated';
-import ServiceDetailTestimonials from '../Component/Services/Detail/ServiceDetailTestimonials';
+import GoogleReviews from '../Component/GoogleReviews';
 import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
@@ -93,7 +93,7 @@ const ServiceDetail = () => {
         items={detail.exploreServices}
         services={related}
       />
-      <ServiceDetailTestimonials testimonials={detail.testimonials} />
+      <GoogleReviews />
       <ServiceDetailFAQs title={detail.faqsTitle} faqs={detail.faqs} />
       {detail.cta && (
         <div className="pb-20">

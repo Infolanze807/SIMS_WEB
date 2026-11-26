@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://www.simshomehealthcare.ae/page-sitemap.xml</loc>
+    <lastmod>2026-07-16</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.simshomehealthcare.ae/service-sitemap.xml</loc>
+    <lastmod>2026-07-16</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.simshomehealthcare.ae/post-sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+</sitemapindex>

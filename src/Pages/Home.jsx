@@ -13,7 +13,7 @@ const loadWhyChooseUs = () => import('../Component/Home/WhyChooseUs')
 const loadExperienceCare = () => import('../Component/Home/ExperienceCare')
 const loadSIMSBookingAndAudience = () => import('../Component/Home/SIMSBookingAndAudience')
 const loadMeetOurDoctors = () => import('../Component/Home/MeetOurDoctors')
-const loadPatientTestimonials = () => import('../Component/Home/PatientTestimonials')
+const loadGoogleReviews = () => import('../Component/GoogleReviews')
 const loadNewsAndBlog = () => import('../Component/Home/NewsAndBlog')
 const loadHomeLocation = () => import('../Component/Home/HomeLocation')
 const loadModernFAQs = () => import('../Component/Home/ModernFAQs')
@@ -32,7 +32,7 @@ const Home = () => {
       <LazySection loader={loadExperienceCare} minHeight={640} />
       <LazySection loader={loadSIMSBookingAndAudience} minHeight={780} />
       <LazySection loader={loadMeetOurDoctors} minHeight={640} />
-      <LazySection loader={loadPatientTestimonials} minHeight={520} />
+      <LazySection loader={loadGoogleReviews} minHeight={520} />
       <LazySection loader={loadNewsAndBlog} minHeight={560} />
       <LazySection loader={loadHomeLocation} minHeight={520} />
       <LazySection loader={loadModernFAQs} minHeight={560} />
