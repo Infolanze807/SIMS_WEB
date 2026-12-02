@@ -13,9 +13,49 @@ import niptTestAtHomeImage from '../assets/NIPTTestAtHome001.webp';
 import bloggImage from '../assets/Blogg.webp';
 import healthCheckupAtHomeImage from '../assets/HealthCheckupAtHome03.webp';
 import acidityStomachPainImage from '../assets/blog/acidity-stomach-pain-doctor-at-home-dubai.webp';
+import hotelDoctorIvLabImage from '../assets/blog/doctor-iv-lab-tests-dubai-hotels.webp';
+import stdTestAtHomeDubaiImage from '../assets/blog/std-test-at-home-dubai.webp';
 import mensHealthHomeCareImage from '../assets/blog/mens-health-home-care-dubai.webp';
 
 export const BLOG_POSTS = [
+  {
+    slug: 'doctor-on-call-iv-therapy-lab-tests-dubai-hotels',
+    title:
+      '24/7 Doctor on Call, IV Drip Therapy & At-Home Lab Tests for Dubai Hotel Guests',
+    metaTitle: 'Hotel Doctor, IV Therapy & Lab Tests Dubai | SIMS Healthcare',
+    blogNumber: '11',
+    author: 'Dr. Syeda Marsha Noor',
+    date: 'December 2, 2026',
+    day: '02',
+    month: 'Dec',
+    category: 'Hotel Doctor',
+    comments: 'No Comments',
+    commentCount: 0,
+    excerpt:
+      'DHA-licensed doctors bring 24/7 consultations, IV drip therapy, bedside lab tests, and prescriptions directly to your hotel room anywhere in Dubai within 30 to 45 minutes.',
+    metaDescription:
+      'Need a doctor, IV hydration, or lab tests at your Dubai hotel? SIMS Home Healthcare offers 24/7 DHA-licensed care across all Dubai areas in 30–45 minutes.',
+    image: hotelDoctorIvLabImage,
+  },
+  {
+    slug: 'std-test-dubai',
+    title:
+      'Discreet STD Test at Home in Dubai for Residents & Tourists: How Home Visits Work',
+    metaTitle: 'Discreet STD Test at Home in Dubai | SIMS Home Healthcare',
+    blogNumber: '10',
+    author: 'Dr. Syeda Marsha Noor',
+    date: 'December 1, 2026',
+    day: '01',
+    month: 'Dec',
+    category: 'Sexual Health',
+    comments: 'No Comments',
+    commentCount: 0,
+    excerpt:
+      'A DHA-certified nurse visits your apartment, villa, or hotel room in Dubai to collect STD test samples in 10 to 15 minutes, with fully confidential digital results from accredited labs within 12 to 48 hours.',
+    metaDescription:
+      'Book a fully confidential STD test at home or hotel in Dubai with SIMS Home Healthcare. DHA-certified nurses, accredited labs & fast results.',
+    image: stdTestAtHomeDubaiImage,
+  },
   {
     slug: 'persistent-acidity-stomach-pain-doctor-at-home-dubai',
     title:

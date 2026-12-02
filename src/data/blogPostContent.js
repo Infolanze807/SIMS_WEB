@@ -15,9 +15,43 @@ import {
   PERSISTENT_ACIDITY_STOMACH_PAIN_FAQS,
 } from './persistentAcidityStomachPainArticle';
 
+import {
+  STD_TEST_AT_HOME_DUBAI_ARTICLE,
+  STD_TEST_AT_HOME_DUBAI_FAQS,
+} from './stdTestAtHomeDubaiArticle';
+
+import {
+  HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_ARTICLE,
+  HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_FAQS,
+} from './hotelDoctorIvLabTestsDubaiArticle';
+
 export const BLOG_POST_CONTENT = {
-  'persistent-acidity-stomach-pain-doctor-at-home-dubai': {
+  'doctor-on-call-iv-therapy-lab-tests-dubai-hotels': {
     previousSlug: null,
+    nextSlug: 'std-test-dubai',
+    cta: {
+      title: 'Book a Doctor at Your Dubai Hotel',
+      description:
+        'Arrange a DHA-licensed doctor visit, in-room IV drip therapy, or bedside lab tests at your hotel anywhere in Dubai. Call or WhatsApp +971 52 523 1028 for 24/7 visits across Downtown, Business Bay, Dubai Marina, JBR, Palm Jumeirah, DIFC, and all Dubai areas.',
+      buttonText: 'Call +971 52 523 1028',
+    },
+    sections: HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_ARTICLE,
+    faqs: HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_FAQS,
+  },
+  'std-test-dubai': {
+    previousSlug: 'doctor-on-call-iv-therapy-lab-tests-dubai-hotels',
+    nextSlug: 'persistent-acidity-stomach-pain-doctor-at-home-dubai',
+    cta: {
+      title: 'Book a Confidential STD Test at Home',
+      description:
+        'Arrange discreet STD and HIV sample collection by a DHA-certified nurse at your home, office, or hotel in Dubai. Call or WhatsApp +971 52 523 1028, 7 days a week across Dubai Marina, JBR, Downtown, Business Bay, Palm Jumeirah, DIFC, and all Dubai communities.',
+      buttonText: 'Call +971 52 523 1028',
+    },
+    sections: STD_TEST_AT_HOME_DUBAI_ARTICLE,
+    faqs: STD_TEST_AT_HOME_DUBAI_FAQS,
+  },
+  'persistent-acidity-stomach-pain-doctor-at-home-dubai': {
+    previousSlug: 'std-test-dubai',
     nextSlug: 'mens-health-month-complete-medical-care-at-home-dubai',
     cta: {
       title: 'Book a Doctor at Home for Acidity & Stomach Pain',
