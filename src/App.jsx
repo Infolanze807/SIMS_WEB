@@ -5,11 +5,13 @@ import Header from './Component/Header';
 import ScrollToTop from './Component/ScrollToTop';
 import PageLoader from './Component/PageLoader';
 import Home from './Pages/Home';
+import { doctorOnCallAreas, areaPath } from './data/doctorOnCallAreas';
 
 const About = lazy(() => import('./Pages/About'));
 const Contact = lazy(() => import('./Pages/Contact'));
 const Service = lazy(() => import('./Pages/Service'));
 const ServiceDetail = lazy(() => import('./Pages/ServiceDetail'));
+const DoctorOnCallArea = lazy(() => import('./Pages/DoctorOnCallArea'));
 const Blog = lazy(() => import('./Pages/Blog'));
 const BlogPost = lazy(() => import('./Pages/BlogPost'));
 const Legal = lazy(() => import('./Pages/Legal'));
@@ -79,6 +81,9 @@ const App = () => {
               <Route path="/contact" element={<Contact />} />
               <Route path="/services" element={<Service />} />
               <Route path="/services/:slug" element={<ServiceDetail />} />
+              {doctorOnCallAreas.map((a) => (
+                <Route key={a.slug} path={areaPath(a.slug)} element={<DoctorOnCallArea slug={a.slug} />} />
+              ))}
               <Route path="/blog" element={<Blog />} />
               <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="/legal/:slug" element={<Legal />} />

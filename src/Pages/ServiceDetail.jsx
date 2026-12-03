@@ -9,6 +9,7 @@ import ServiceDetailReasons from '../Component/Services/Detail/ServiceDetailReas
 import ServiceDetailSteps from '../Component/Services/Detail/ServiceDetailSteps';
 import ServiceDetailCoverage from '../Component/Services/Detail/ServiceDetailCoverage';
 import ServiceDetailCoverAreas from '../Component/Services/Detail/ServiceDetailCoverAreas';
+import DoctorOnCallAreasSection from '../Component/Services/Detail/DoctorOnCallAreasSection';
 import ServiceDetailVisitExpect from '../Component/Services/Detail/ServiceDetailVisitExpect';
 import ServiceDetailFamilies from '../Component/Services/Detail/ServiceDetailFamilies';
 import ServiceDetailRelated from '../Component/Services/Detail/ServiceDetailRelated';
@@ -92,7 +93,8 @@ const ServiceDetail = () => {
         title={detail.exploreTitle}
         items={detail.exploreServices}
         services={related}
-      />
+        />
+        {detail.slug === 'doctor-on-call' && <DoctorOnCallAreasSection />}
       <GoogleReviews />
       <ServiceDetailFAQs title={detail.faqsTitle} faqs={detail.faqs} />
       {detail.cta && (

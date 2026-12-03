@@ -32,6 +32,56 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Doctor on call area pages -->
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-business-bay</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-downtown-dubai</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-dubai-marina</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-damac-hills</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-arabian-ranches</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-nad-al-sheba</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-jvc</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.simshomehealthcare.ae/doctor-on-call-jvt</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- Service detail pages -->
   <url>
     <loc>https://www.simshomehealthcare.ae/services/doctor-on-call</loc>
