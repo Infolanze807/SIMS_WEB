@@ -25,12 +25,12 @@ const BlogHero = () => {
             Available 24/7 Support
           </motion.span>
           <motion.h1
-            className="text-4xl font-black uppercase leading-tight tracking-tight sm:text-5xl lg:text-6xl"
+            className="text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.25, duration: 0.7 }}
           >
-            SIMS Health <span className="text-brand-accent-light">Blog</span>
+            Home Healthcare Blog – Dubai
           </motion.h1>
           <motion.p
             className="text-sm leading-relaxed text-white/80 sm:text-base"
@@ -38,7 +38,7 @@ const BlogHero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
           >
-            Expert insights on home healthcare in Dubai — from doctor on call and IV therapy to
+            Expert insights on home healthcare in Dubai — from Doctor on Call and IV therapy to
             hotel visits and everyday wellness tips from our DHA-certified team.
           </motion.p>
           <motion.div

@@ -13,7 +13,6 @@ import DoctorOnCallAreasSection from '../Component/Services/Detail/DoctorOnCallA
 import ServiceDetailVisitExpect from '../Component/Services/Detail/ServiceDetailVisitExpect';
 import ServiceDetailFamilies from '../Component/Services/Detail/ServiceDetailFamilies';
 import ServiceDetailRelated from '../Component/Services/Detail/ServiceDetailRelated';
-import GoogleReviews from '../Component/GoogleReviews';
 import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
@@ -26,6 +25,7 @@ const ServiceDetail = () => {
   const [notFound, setNotFound] = useState(false);
 
   useEffect(() => {
+    if (slug === 'std-test-at-home') return undefined;
     let active = true;
     setLoading(true);
     setNotFound(false);
@@ -44,6 +44,10 @@ const ServiceDetail = () => {
       active = false;
     };
   }, [slug]);
+
+  if (slug === 'std-test-at-home') {
+    return <Navigate to="/std-test-at-home-dubai/" replace />;
+  }
 
   if (loading) {
     return <PageLoader label="Loading service…" />;
@@ -95,7 +99,6 @@ const ServiceDetail = () => {
         services={related}
         />
         {detail.slug === 'doctor-on-call' && <DoctorOnCallAreasSection />}
-      <GoogleReviews />
       <ServiceDetailFAQs title={detail.faqsTitle} faqs={detail.faqs} />
       {detail.cta && (
         <div className="pb-20">

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { absoluteUrl } from '../seo/site';
+import { absoluteUrl, DEFAULT_OG_IMAGE, ROBOTS_META, SITE_NAME } from '../seo/site';
 
 const upsertMeta = (name, content) => {
   if (!content) return;
@@ -12,14 +12,26 @@ const upsertMeta = (name, content) => {
   el.setAttribute('content', content);
 };
 
-const upsertCanonical = (href) => {
-  let el = document.head.querySelector('link[rel="canonical"]');
+const upsertProperty = (property, content) => {
+  if (!content) return;
+  let el = document.head.querySelector(`meta[property="${property}"]`);
   if (!el) {
-    el = document.createElement('link');
-    el.setAttribute('rel', 'canonical');
+    el = document.createElement('meta');
+    el.setAttribute('property', property);
     document.head.appendChild(el);
   }
+  el.setAttribute('content', content);
+};
+
+const upsertCanonical = (href) => {
+  const existing = document.head.querySelectorAll('link[rel="canonical"]');
+  const el = existing[0] || document.createElement('link');
+  el.setAttribute('rel', 'canonical');
   el.setAttribute('href', href);
+  if (!el.parentNode) document.head.appendChild(el);
+  existing.forEach((node, index) => {
+    if (index > 0) node.remove();
+  });
 };
 
 const upsertJsonLd = (data) => {
@@ -39,9 +51,23 @@ const upsertJsonLd = (data) => {
 
 const Seo = ({ title, description, path = '/', jsonLd }) => {
   useEffect(() => {
+    const url = absoluteUrl(path);
+    const image = DEFAULT_OG_IMAGE;
+    const type = path.startsWith('/blog/') ? 'article' : 'website';
     if (title) document.title = title;
     upsertMeta('description', description);
-    upsertCanonical(absoluteUrl(path));
+    upsertMeta('robots', ROBOTS_META);
+    upsertCanonical(url);
+    upsertProperty('og:type', type);
+    upsertProperty('og:site_name', SITE_NAME);
+    upsertProperty('og:title', title);
+    upsertProperty('og:description', description);
+    upsertProperty('og:url', url);
+    upsertProperty('og:image', image);
+    upsertMeta('twitter:card', 'summary_large_image');
+    upsertMeta('twitter:title', title);
+    upsertMeta('twitter:description', description);
+    upsertMeta('twitter:image', image);
     upsertJsonLd(jsonLd);
   }, [title, description, path, jsonLd]);
 

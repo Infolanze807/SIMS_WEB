@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaArrowRight } from 'react-icons/fa';
 import AnimateInView, { fadeUp, staggerContainer } from '../AnimateInView';
+import { serviceHref } from '../../../data/servicePaths';
 
 const ServiceDetailRelated = ({
   title = 'Explore more of our home health offerings',
@@ -98,7 +99,7 @@ const ServiceDetailRelated = ({
             );
 
             return slug ? (
-              <Link key={cardKey} to={`/services/${slug}`} className="block">
+              <Link key={cardKey} to={serviceHref(slug)} className="block">
                 {card}
               </Link>
             ) : (

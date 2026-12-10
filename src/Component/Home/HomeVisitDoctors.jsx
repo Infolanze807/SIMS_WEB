@@ -10,6 +10,7 @@ import {
 } from 'react-icons/fa';
 import AnimateInView, { fadeUp } from '../Services/AnimateInView';
 import { getServiceBySlug } from '../../data/servicesCatalog';
+import { serviceHref } from '../../data/servicePaths';
 import fallbackDoctorImage from '../../assets/DoctorOnCall03.webp';
 import staff02 from '../../assets/Staff02.webp';
 import staff03 from '../../assets/Staff03.webp';
@@ -174,7 +175,7 @@ const HomeVisitDoctors = () => {
           {VISIT_SERVICES.map((service) => (
             <div key={service.slug}>
               <Link
-                to={`/services/${service.slug}`}
+                to={serviceHref(service.slug)}
                 className="group flex items-center gap-4 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-3 shadow-[0_8px_32px_rgba(0,0,0,0.15)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#25b8a7]/40 hover:bg-white/[0.07] hover:shadow-[0_20px_50px_rgba(0,0,0,0.25)]"
               >
                 <div className="relative h-[72px] w-[72px] shrink-0 overflow-hidden rounded-xl ring-1 ring-white/10">

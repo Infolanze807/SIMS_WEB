@@ -70,7 +70,7 @@ export const SAME_DAY_LAB_CHECKUPS_AT_HOME_ARTICLE = [
     type: 'paragraph',
     parts: [
       'Sexual health testing demands speed, clinical accuracy, and complete discretion. ',
-      { link: 'STD testing at home', to: '/services/std-test-at-home' },
+      { link: 'STD testing at home', to: '/std-test-at-home-dubai/' },
       ' removes the awkwardness of public waiting rooms while following strict DHA patient confidentiality mandates.',
     ],
   },

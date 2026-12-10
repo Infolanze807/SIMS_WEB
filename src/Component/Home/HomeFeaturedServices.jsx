@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { FaArrowRight, FaCertificate, FaCheckCircle } from 'react-icons/fa';
 import AnimateInView, { fadeUp } from '../Services/AnimateInView';
 import { getServiceBySlug } from '../../data/servicesCatalog';
+import { serviceHref } from '../../data/servicePaths';
 
 const IV_SERVICE = getServiceBySlug('iv-therapies');
 const LAB_SERVICE = getServiceBySlug('lab-test-at-home');
@@ -157,7 +158,7 @@ const ServicePanel = ({
                   {items.map((item, i) => (
                     <li key={`${item.slug}-${item.label}`}>
                       <Link
-                        to={`/services/${item.slug}`}
+                        to={serviceHref(item.slug)}
                         className="group flex items-center gap-3 rounded-xl border border-slate-100 bg-[#FAFBFD] px-3 py-2.5 transition-all duration-200 hover:border-[#25b8a7]/35 hover:bg-white hover:shadow-sm"
                       >
                         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white text-[9px] font-bold text-[#25b8a7] shadow-sm ring-1 ring-slate-100">

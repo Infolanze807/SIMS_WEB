@@ -5,7 +5,6 @@ import ServiceHero from '../Component/Services/ServiceHero';
 import ServicesGrid from '../Component/Services/ServicesGrid';
 import ServiceWellnessBanner from '../Component/Services/ServiceWellnessBanner';
 import ServiceEmergencyBooking from '../Component/Services/ServiceEmergencyBooking';
-import GoogleReviews from '../Component/GoogleReviews';
 import ServiceFAQs from '../Component/Services/ServiceFAQs';
 import ServiceContactCTA from '../Component/Services/ServiceContactCTA';
 
@@ -27,7 +26,6 @@ const Service = () => {
       <ServicesGrid />
       <ServiceWellnessBanner />
       <ServiceEmergencyBooking />
-      <GoogleReviews />
       <ServiceFAQs />
       {/* <div className="pb-28">
         <ServiceContactCTA />

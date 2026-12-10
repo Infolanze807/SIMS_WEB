@@ -11,6 +11,7 @@ import {
 import simsLogo from '../assets/sims-logo.webp';
 import { NavLink, useNavigate, useLocation } from 'react-router-dom';
 import { HEADER_NAV_SERVICES } from '../data/headerNavServices';
+import { serviceHref } from '../data/servicePaths';
 
 const navLinkClass = ({ isActive }) =>
   `font-medium transition ${isActive ? 'text-[#0f766e]' : 'text-brand-dark hover:text-[#0f766e]'}`;
@@ -49,7 +50,7 @@ const Header = () => {
   const goToService = (slug) => {
     closeServicesMenu();
     closeMobileMenu();
-    navigate(`/services/${slug}`);
+    navigate(serviceHref(slug));
   };
 
   useEffect(() => {

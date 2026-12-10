@@ -16,8 +16,27 @@ import acidityStomachPainImage from '../assets/blog/acidity-stomach-pain-doctor-
 import hotelDoctorIvLabImage from '../assets/blog/doctor-iv-lab-tests-dubai-hotels.webp';
 import stdTestAtHomeDubaiImage from '../assets/blog/std-test-at-home-dubai.webp';
 import mensHealthHomeCareImage from '../assets/blog/mens-health-home-care-dubai.webp';
+import physiotherapyAtHomeDubaiImage from '../assets/blog/physiotherapy-at-home-dubai.webp';
 
 export const BLOG_POSTS = [
+  {
+    slug: 'physiotherapy-at-home-dubai-overcoming-recovery-challenges',
+    title: 'Physiotherapy at Home in Dubai: Overcoming Recovery Challenges with Focused Care',
+    metaTitle: 'Physiotherapy at Home in Dubai: Focused Recovery | SIMS',
+    blogNumber: '12',
+    author: 'Mamoona Fatima, Senior Physiotherapist',
+    date: 'December 10, 2026',
+    day: '10',
+    month: 'Dec',
+    category: 'Physiotherapy',
+    comments: 'No Comments',
+    commentCount: 0,
+    excerpt:
+      'A DHA-licensed physiotherapist brings post-surgery rehab, joint care, and guided exercise to your home in Dubai, without the strain of a clinic commute.',
+    metaDescription:
+      'Learn how DHA-licensed physiotherapy at home in Dubai removes travel strain, supports post-surgery rehab, and delivers personalized recovery in your space.',
+    image: physiotherapyAtHomeDubaiImage,
+  },
   {
     slug: 'doctor-on-call-iv-therapy-lab-tests-dubai-hotels',
     title:

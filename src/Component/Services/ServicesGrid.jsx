@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaArrowRight } from 'react-icons/fa';
 import { SERVICES_CATALOG } from '../../data/servicesCatalog';
+import { serviceHref } from '../../data/servicePaths';
 import AnimateInView, { fadeUp, staggerContainer } from './AnimateInView';
 
 const ServicesGrid = () => {
@@ -37,7 +38,7 @@ const ServicesGrid = () => {
               transition={{ type: 'spring', stiffness: 300, damping: 22 }}
               className="group"
             >
-              <Link to={`/services/${service.slug}`} className="block">
+              <Link to={serviceHref(service.slug)} className="block">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] bg-gradient-to-b from-slate-100 to-white shadow-[0_14px_45px_rgba(0,61,77,0.1)] transition-all duration-500 group-hover:shadow-[0_22px_55px_rgba(0,61,77,0.16)]">
                   <img
                     src={service.image}

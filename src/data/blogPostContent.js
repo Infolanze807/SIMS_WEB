@@ -24,10 +24,26 @@ import {
   HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_ARTICLE,
   HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_FAQS,
 } from './hotelDoctorIvLabTestsDubaiArticle';
+import {
+  PHYSIOTHERAPY_AT_HOME_DUBAI_ARTICLE,
+  PHYSIOTHERAPY_AT_HOME_DUBAI_FAQS,
+} from './physiotherapyAtHomeDubaiArticle';
 
 export const BLOG_POST_CONTENT = {
-  'doctor-on-call-iv-therapy-lab-tests-dubai-hotels': {
+  'physiotherapy-at-home-dubai-overcoming-recovery-challenges': {
     previousSlug: null,
+    nextSlug: 'doctor-on-call-iv-therapy-lab-tests-dubai-hotels',
+    cta: {
+      title: 'Book Physiotherapy at Home in Dubai',
+      description:
+        'To schedule a home physiotherapy assessment in Dubai, call or WhatsApp SIMS Home Healthcare at +971 52 523 1028 with your location, contact details, and a brief note on your condition.',
+      buttonText: 'Call +971 52 523 1028',
+    },
+    sections: PHYSIOTHERAPY_AT_HOME_DUBAI_ARTICLE,
+    faqs: PHYSIOTHERAPY_AT_HOME_DUBAI_FAQS,
+  },
+  'doctor-on-call-iv-therapy-lab-tests-dubai-hotels': {
+    previousSlug: 'physiotherapy-at-home-dubai-overcoming-recovery-challenges',
     nextSlug: 'std-test-dubai',
     cta: {
       title: 'Book a Doctor at Your Dubai Hotel',

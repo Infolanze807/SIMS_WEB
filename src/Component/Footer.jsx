@@ -21,6 +21,7 @@ import dhaLogo from '../assets/DHALOGO.webp';
 import dhaHealthBadge from '../assets/logoo.webp';
 import { GoogleRatingBadge } from './GoogleRatingBadge';
 import { HEADER_NAV_SERVICES } from '../data/headerNavServices';
+import { serviceHref } from '../data/servicePaths';
 import { LEGAL_LINKS } from '../data/legalContent';
 import { IconX } from './BrandIcons';
 import { SiOpenai, SiClaude, SiPerplexity, SiGooglepay } from 'react-icons/si';
@@ -203,7 +204,7 @@ const Footer = () => {
                 {serviceTags.map((tag) => (
                   <Link
                     key={tag.slug}
-                    to={`/services/${tag.slug}`}
+                    to={serviceHref(tag.slug)}
                     className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wide text-white/70 transition hover:border-brand-accent/40 hover:bg-brand-accent/10 hover:text-brand-accent-light"
                   >
                     {tag.label}
@@ -256,7 +257,7 @@ const Footer = () => {
                 {featuredServices.map((service) => (
                   <li key={service.slug}>
                     <Link
-                      to={`/services/${service.slug}`}
+                      to={serviceHref(service.slug)}
                       className="group flex items-center gap-2 text-sm text-white/80 transition hover:text-brand-accent-light"
                     >
                       <FaChevronRight className="text-[10px] text-brand-accent-light transition group-hover:translate-x-0.5" />

@@ -12,6 +12,7 @@ import {
   FaWhatsapp,
 } from 'react-icons/fa';
 import { HEADER_NAV_SERVICES } from '../../data/headerNavServices';
+import { serviceHref } from '../../data/servicePaths';
 
 // Flat list of every service (parent services + their sub-services)
 const CHAT_SERVICE_LINKS = HEADER_NAV_SERVICES.flatMap((service) => [
@@ -171,7 +172,7 @@ const ChatBot = () => {
                   {CHAT_SERVICE_LINKS.map((service) => (
                     <Link
                       key={service.slug}
-                      to={`/services/${service.slug}`}
+                      to={serviceHref(service.slug)}
                       className={`group/item flex w-full items-center justify-between gap-2 rounded-lg text-left text-sm font-semibold text-brand-dark transition hover:bg-slate-50 hover:text-brand-accent ${
                         service.child ? 'py-2 pl-8 pr-3 text-[13px]' : 'px-3 py-2.5'
                       }`}

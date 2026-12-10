@@ -1126,7 +1126,7 @@ export const DETAIL_OVERRIDES = {
       },
       {
         "title": "Fast and Secure Digital Results",
-        "description": "All samples are processed in DHA-approved laboratories, with confidential results delivered securely by WhatsApp or email within 12 to 24 hours."
+        "description": "Samples are processed in DHA-approved laboratories. Express blood panels are typically ready in 4-6 hours, and advanced PCR panels take 48-72 hours. A doctor reviews the report before it is sent privately by WhatsApp or email."
       },
       {
         "title": "Full Range of STD Tests",
@@ -1154,8 +1154,8 @@ export const DETAIL_OVERRIDES = {
         "points": []
       },
       {
-        "title": "Receive Receive accurate and confidential",
-        "description": "results digitally via WhatsApp or email within 12-24 hours. Follow-up consultations available if needed.",
+        "title": "Receive accurate, confidential results",
+        "description": "A doctor reviews the report, then it arrives by WhatsApp or email. Express blood panels are typically ready in 4-6 hours, and advanced PCR panels take 48-72 hours. A follow-up consultation is available if you want one.",
         "points": []
       }
     ],

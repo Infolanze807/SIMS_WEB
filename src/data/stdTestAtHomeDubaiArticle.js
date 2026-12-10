@@ -26,7 +26,7 @@ export const STD_TEST_AT_HOME_DUBAI_ARTICLE = [
     type: 'paragraph',
     parts: [
       'Whether you live in Dubai full-time or are visiting on a business trip or holiday, looking after your sexual health—including timely HIV and STI screening—should not mean sitting in crowded hospital waiting rooms or worrying about privacy. At SIMS Home Healthcare (DHA License No. 6394609), our mobile medical team provides judgment-free, fully confidential ',
-      { link: 'STD testing at home', to: '/services/std-test-at-home' },
+      { link: 'STD testing at home', to: '/std-test-at-home-dubai/' },
       ' across all Dubai residential and hotel communities, 7 days a week.',
     ],
   },

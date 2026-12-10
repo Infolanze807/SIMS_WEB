@@ -4,6 +4,12 @@ export const DHA_LICENSE_NO = '6394609';
 export const HOME_TITLE = 'Doctor on Call in Dubai: Fast, 24/7 Care at Your Door';
 export const HOME_DESCRIPTION =
   'Need a doctor at home in Dubai? Our DHA-licensed team provides fast, 24/7 on-call healthcare to your door. Book a visit in minutes.';
+export const BLOG_TITLE = 'Home Healthcare Blog Dubai | Doctor on Call Guides | SIMS';
+export const BLOG_DESCRIPTION =
+  'Read SIMS Home Healthcare guides on Doctor on Call visits, IV therapy, lab tests, and private screening at home in Dubai.';
+export const BLOG_H1 = 'Home Healthcare Blog – Dubai';
+export const ROBOTS_META = 'index, follow, max-snippet:-1, max-image-preview:large';
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/hero-doctor.webp`;
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const BUSINESS_ID = `${SITE_URL}/#localbusiness`;
@@ -122,9 +128,9 @@ const serviceProvider = () => ({
   sameAs: SAME_AS,
 });
 
-export const serviceNode = ({ name, description, path, serviceType }) => ({
+export const serviceNode = ({ name, description, path, serviceType, idSuffix = 'service', offer }) => ({
   '@type': 'Service',
-  '@id': `${absoluteUrl(path)}#service`,
+  '@id': `${absoluteUrl(path)}#${idSuffix}`,
   name,
   serviceType: serviceType || name,
   description,
@@ -146,6 +152,18 @@ export const serviceNode = ({ name, description, path, serviceType }) => ({
     availableLanguage: ['English', 'Arabic', 'Hindi', 'Urdu', 'Tagalog'],
   },
   sameAs: SAME_AS,
+  ...(offer
+    ? {
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'AED',
+          price: offer.price,
+          availability: 'https://schema.org/InStock',
+          url: absoluteUrl(path),
+          ...(offer.description ? { description: offer.description } : {}),
+        },
+      }
+    : {}),
 });
 
 export const homepageJsonLd = () => ({
@@ -207,6 +225,61 @@ export const servicePageJsonLd = ({ name, description, path, faqs = [] }) => {
       })),
     });
   }
+
+  return { '@context': 'https://schema.org', '@graph': graph };
+};
+
+export const breadcrumbNode = (items = []) => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map((item, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: item.name,
+    item: absoluteUrl(item.path),
+  })),
+});
+
+const faqPageNode = (faqs = []) => {
+  const questions = faqs.filter((item) => item?.question && item?.answer);
+  if (!questions.length) return null;
+  return {
+    '@type': 'FAQPage',
+    mainEntity: questions.map((item) => ({
+      '@type': 'Question',
+      name: String(item.question).replace(/^\d+\.\s*/, ''),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
+};
+
+export const stdTestPageJsonLd = ({ path, faqs = [], packages = [] }) => {
+  const graph = [
+    organizationNode(),
+    localBusinessNode(),
+    breadcrumbNode([
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+      { name: 'STD Test at Home in Dubai', path },
+    ]),
+    ...packages.map((pkg) =>
+      serviceNode({
+        name: pkg.name,
+        description: pkg.description,
+        path,
+        serviceType: 'STD test at home',
+        idSuffix: `service-${pkg.id}`,
+        offer: pkg.price
+          ? { price: pkg.price, description: pkg.priceLabel || `From AED ${pkg.price}` }
+          : undefined,
+      }),
+    ),
+  ];
+
+  const faq = faqPageNode(faqs);
+  if (faq) graph.push(faq);
 
   return { '@context': 'https://schema.org', '@graph': graph };
 };

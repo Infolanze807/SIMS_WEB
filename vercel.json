@@ -1,5 +1,34 @@
 {
-    "rewrites":[
-        {"source": "/(.*)", "destination" : "/"}
+    "redirects": [
+        {
+            "source": "/services/std-test-at-home",
+            "destination": "/std-test-at-home-dubai/",
+            "permanent": true
+        },
+        {
+            "source": "/services/std-test-at-home/",
+            "destination": "/std-test-at-home-dubai/",
+            "permanent": true
+        },
+        {
+            "source": "/blog/iv-drips-at-home-dubai",
+            "destination": "/blog/iv-drip-at-home-dubai",
+            "permanent": true
+        },
+        {
+            "source": "/blog/home-doctor-visit-dubai-guide",
+            "destination": "/blog/home-doctor-visit-dubai-step-by-step-guide",
+            "permanent": true
+        },
+        {
+            "source": "/blog/common-health-problems-treated-at-home-dubai",
+            "destination": "/blog/conditions-treated-doctor-at-home-dubai",
+            "permanent": true
+        },
+        {
+            "source": "/blog/fell-sick-at-hotel-dubai-medical-help",
+            "destination": "/blog/doctor-at-hotel-dubai-for-tourists",
+            "permanent": true
+        }
     ]
 }

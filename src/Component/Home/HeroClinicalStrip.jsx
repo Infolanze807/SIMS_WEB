@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { serviceHref } from '../../data/servicePaths';
 import { FaArrowRight } from 'react-icons/fa';
 import doctorOnCallImage from '../../assets/DoctorOnCall04.webp';
 import ivTherapiesImage from '../../assets/IVTherapies001.webp';
@@ -22,7 +23,7 @@ const HeroClinicalStrip = () => (
     {HERO_SERVICES.map((service) => (
       <div key={service.slug} className="min-w-0">
         <Link
-          to={`/services/${service.slug}`}
+          to={serviceHref(service.slug)}
           className="group flex h-full flex-col overflow-hidden rounded-xl border border-white/10 bg-[#002833] duration-300 hover:border-[#25b8a7]/40"
         >
           <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#002833]">
