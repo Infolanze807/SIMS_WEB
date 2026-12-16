@@ -4,7 +4,7 @@ import {
   DHA_LICENSE_NO,
   LEGAL_NAME,
   SITE_NAME,
-} from '../seo/site';
+} from '../seo/site.js';
 
 export const CONTACT_TITLE = 'Contact SIMS Home Healthcare Dubai: Call or WhatsApp 24/7';
 export const CONTACT_META =

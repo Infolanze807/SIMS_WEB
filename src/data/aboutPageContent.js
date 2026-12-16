@@ -1,4 +1,4 @@
-import { DHA_LICENSE_NO } from '../seo/site';
+import { DHA_LICENSE_NO } from '../seo/site.js';
 
 export const ABOUT_TITLE = 'About SIMS Home Healthcare: DHA-Licensed Home Care in Dubai';
 export const ABOUT_META =
