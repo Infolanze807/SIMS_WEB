@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.simshomehealthcare.ae/blog</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -144,13 +144,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.simshomehealthcare.ae/services/home-visit-doctor</loc>
+    <loc>https://www.simshomehealthcare.ae/services/doctor-at-home</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.simshomehealthcare.ae/services/doctor-at-home</loc>
+    <loc>https://www.simshomehealthcare.ae/services/pediatrician-at-home</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -253,6 +253,12 @@
   </url>
 
   <!-- Blog posts -->
+  <url>
+    <loc>https://www.simshomehealthcare.ae/blog/how-often-can-you-get-iv-drip-dubai</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://www.simshomehealthcare.ae/blog/physiotherapy-at-home-dubai-overcoming-recovery-challenges</loc>
     <lastmod>2026-12-10</lastmod>

@@ -1,5 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import { FaArrowRight } from 'react-icons/fa';
 import AnimateInView, { fadeUp, staggerContainer } from '../AnimateInView';
 
 const ACCENTS = [
@@ -8,7 +10,7 @@ const ACCENTS = [
   'from-brand-dark-mid to-brand-accent',
 ];
 
-const ServiceDetailSteps = ({ title, subtitle, steps = [] }) => {
+const ServiceDetailSteps = ({ title, subtitle, steps = [], links = [] }) => {
   if (!steps.length) return null;
 
   return (
@@ -94,6 +96,32 @@ const ServiceDetailSteps = ({ title, subtitle, steps = [] }) => {
             );
           })}
         </motion.div>
+
+        {links.length > 0 && (
+          <div className={`grid gap-4 ${links.length > 1 ? 'md:grid-cols-2' : ''}`}>
+            {links.map((item) => (
+              <div
+                key={item.to}
+                className="flex items-center justify-between gap-5 rounded-[28px] border border-slate-100 bg-[#FAFBFD] p-5 sm:p-6"
+              >
+                <p className="text-sm leading-relaxed text-slate-600">
+                  {item.before}
+                  <Link to={item.to} className="font-black text-brand-dark underline decoration-brand-accent/40 underline-offset-4 transition-colors hover:text-brand-accent">
+                    {item.label}
+                  </Link>
+                  {item.after}
+                </p>
+                <Link
+                  to={item.to}
+                  aria-label={item.label}
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-brand-dark text-white transition-colors hover:bg-brand-accent"
+                >
+                  <FaArrowRight className="text-xs" />
+                </Link>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

@@ -1,20 +1,20 @@
 import React from 'react'
 import Seo from '../Component/Seo'
-import { pageJsonLd, SITE_NAME } from '../seo/site'
 import SimsHealthcarePage from '../Component/Contact/SimsHealthcarePage'
+import { CONTACT_H1, CONTACT_META, CONTACT_TITLE } from '../data/contactPageContent'
+import { pageJsonLd } from '../seo/site'
 
 const Contact = () => {
   return (
     <div>
         <Seo
-          title={`Contact ${SITE_NAME} | Book a Home Visit in Dubai`}
-          description="Call or WhatsApp SIMS Home Healthcare on +971 52 523 1028. We visit homes and hotels across Dubai 24/7 from AB Center, Sheikh Zayed Rd, Al Barsha."
+          title={CONTACT_TITLE}
+          description={CONTACT_META}
           path="/contact"
           jsonLd={pageJsonLd({
             path: '/contact',
-            name: `Contact ${SITE_NAME}`,
-            description:
-              'Call or WhatsApp SIMS Home Healthcare on +971 52 523 1028. We visit homes and hotels across Dubai 24/7 from AB Center, Sheikh Zayed Rd, Al Barsha.',
+            name: CONTACT_H1,
+            description: CONTACT_META,
             type: 'ContactPage',
           })}
         />

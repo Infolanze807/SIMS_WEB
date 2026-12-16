@@ -68,7 +68,7 @@ const BlogPost = () => {
         <BlogPostBody sections={content.sections} />
       </div>
       {content.faqs?.length > 0 && (
-        <ServiceDetailFAQs title="Frequently Asked Questions" faqs={content.faqs} />
+        <ServiceDetailFAQs title={content.faqTitle || 'Frequently Asked Questions'} faqs={content.faqs} />
       )}
       {content.cta && (
         <div className="bg-[#FAFBFD] pb-20">

@@ -108,7 +108,7 @@ const ContentSection = () => {
 
             <div className="rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm leading-relaxed text-amber-950">
               <p>
-                <span className="font-bold">Emergency Disclaimer:</span> In a life-threatening medical emergency, call the Dubai Ambulance immediately at <strong>998</strong> or go to the nearest hospital.
+                <span className="font-bold">Emergency Disclaimer:</span> In a life-threatening medical emergency, call the Dubai Ambulance immediately at <a href="tel:998" className="font-black underline underline-offset-4">998</a> or go to the nearest hospital.
               </p>
             </div>
 
@@ -203,8 +203,8 @@ const ContentSection = () => {
 
             <div className="relative w-full aspect-[4/3] sm:aspect-[4/3] md:aspect-[1.4] lg:aspect-[1.1] rounded-[32px] overflow-hidden shadow-[0_25px_60px_rgba(0,61,77,0.12)] border border-slate-100 z-10 group bg-white">
               <img
-                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=800"
-                alt="Smiling Professional Doctors"
+                src="/hero-doctor.webp"
+                alt="Home doctor visit arranged by SIMS Home Healthcare"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-out brightness-[0.98] contrast-[1.01]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/30 via-transparent to-transparent"></div>

@@ -1,7 +1,20 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { NavLink } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import AnimateInView, { fadeUp, slideFromLeft, staggerContainer } from '../AnimateInView';
+
+const renderParagraph = (paragraph) => {
+  if (typeof paragraph === 'string') return paragraph;
+  return (paragraph.parts || []).map((part, index) =>
+    part.to ? (
+      <Link key={index} to={part.to} className="font-bold text-brand-accent hover:underline">
+        {part.text}
+      </Link>
+    ) : (
+      <span key={index}>{part.text}</span>
+    ),
+  );
+};
 
 const ServiceDetailIntro = ({ eyebrow = 'About This Service', title, paragraphs = [] }) => {
   return (
@@ -21,7 +34,7 @@ const ServiceDetailIntro = ({ eyebrow = 'About This Service', title, paragraphs 
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.08 }}
               >
-                {p}
+                {renderParagraph(p)}
               </motion.p>
             ))}
           </div>

@@ -10,6 +10,7 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 
 const DoctorsShowcase = ({
+  sectionId,
   eyebrow = 'Expert Medical Team',
   title = (
     <>
@@ -87,6 +88,7 @@ const DoctorsShowcase = ({
 
   return (
     <section
+      id={sectionId}
       ref={sectionRef}
       className="relative w-full overflow-hidden bg-[#FAFBFD] px-6 py-24 font-sans antialiased text-brand-dark lg:px-10 lg:py-28"
     >

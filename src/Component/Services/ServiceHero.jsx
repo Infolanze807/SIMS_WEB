@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaPhoneAlt } from 'react-icons/fa';
 import Service from '../../assets/Service01.webp';
+import { Link } from 'react-router-dom';
 
 
 const bullets = [
@@ -47,6 +48,9 @@ const ServiceHero = () => {
               Home Healthcare Services in Dubai
               <span className="block text-[#4fc3c0]">Certified by DHA</span>
             </motion.h1>
+            <Link to="/services/doctor-at-home" className="inline-block text-sm font-bold text-[#4fc3c0] underline">
+              doctor at home in Dubai
+            </Link>
           </div>
 
           <motion.div

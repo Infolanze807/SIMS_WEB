@@ -13,8 +13,17 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/hero-doctor.webp`;
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const BUSINESS_ID = `${SITE_URL}/#localbusiness`;
+export const LEGAL_NAME = 'Sims Home Health Care Center L.L.C';
+export const GBP_NAME = 'Sims Home Healthcare | 24/7 Doctor on call Dubai';
+export const BUSINESS_PHONE_DISPLAY = '+971 52 523 1028';
+export const BUSINESS_PHONE_TEL = '+971525231028';
+export const BUSINESS_ADDRESS_LINE =
+  'AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai';
+export const GOOGLE_BUSINESS_PROFILE_URL =
+  'https://www.google.com/maps?cid=17407437960497757157&hl=en';
 
 const SAME_AS = [
+  GOOGLE_BUSINESS_PROFILE_URL,
   'https://www.facebook.com/SIMSHomeHealthcare',
   'https://www.instagram.com/simshomehealthcare/',
   'https://www.linkedin.com/company/sims-home-healthcare/',
@@ -24,7 +33,7 @@ const SAME_AS = [
 
 const ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: 'AB Center, 207 Sheikh Zayed Rd, Al Barsha First',
+  streetAddress: 'AB Center - 207 Sheikh Zayed Rd - Al Barsha First',
   addressLocality: 'Al Barsha',
   addressRegion: 'Dubai',
   addressCountry: 'AE',
@@ -82,9 +91,11 @@ export const organizationNode = () => ({
   '@type': 'Organization',
   '@id': ORG_ID,
   name: SITE_NAME,
+  legalName: LEGAL_NAME,
+  alternateName: GBP_NAME,
   url: `${SITE_URL}/`,
   email: 'connect@simshomehealthcare.ae',
-  telephone: '+971525231028',
+  telephone: BUSINESS_PHONE_TEL,
   address: ADDRESS,
   hasCredential: DHA_CREDENTIAL,
   areaServed: AREA_SERVED,
@@ -95,8 +106,10 @@ export const localBusinessNode = () => ({
   '@type': ['LocalBusiness', 'MedicalBusiness'],
   '@id': BUSINESS_ID,
   name: SITE_NAME,
+  legalName: LEGAL_NAME,
+  alternateName: GBP_NAME,
   url: `${SITE_URL}/`,
-  telephone: '+971525231028',
+  telephone: BUSINESS_PHONE_TEL,
   email: 'connect@simshomehealthcare.ae',
   address: ADDRESS,
   hasCredential: DHA_CREDENTIAL,
@@ -193,6 +206,7 @@ export const pageJsonLd = ({ path, name, description, type = 'WebPage' }) => ({
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': BUSINESS_ID },
       publisher: { '@id': ORG_ID },
+      ...(type === 'ContactPage' ? { mainEntity: { '@id': ORG_ID } } : {}),
     },
     {
       '@type': 'WebSite',
@@ -358,7 +372,17 @@ export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs =
       author: {
         '@type': 'Person',
         name: post.author || 'SIMS Home Healthcare',
+        ...(post.authorCredential ? { jobTitle: post.authorCredential } : {}),
       },
+      ...(post.reviewer
+        ? {
+            reviewedBy: {
+              '@type': 'Person',
+              name: post.reviewer,
+              ...(post.reviewerCredential ? { jobTitle: post.reviewerCredential } : {}),
+            },
+          }
+        : {}),
       publisher: { '@id': ORG_ID },
       mainEntityOfPage: absoluteUrl(path),
       url: absoluteUrl(path),

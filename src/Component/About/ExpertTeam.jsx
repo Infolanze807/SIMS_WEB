@@ -3,16 +3,17 @@ import DoctorsShowcase from '../DoctorsShowcase';
 
 const ExpertTeam = () => (
   <DoctorsShowcase
-    eyebrow="Our Clinical Team"
+    sectionId="clinical-team"
+    eyebrow="Clinician Qualifications & Profile"
     title={
       <>
-        Meet Our Team Of DHA-Licensed{' '}
+        Clinician Qualifications{' '}
         <span className="bg-gradient-to-r from-brand-accent to-brand-dark-mid bg-clip-text text-transparent">
-          Experts
+          & Profile
         </span>
       </>
     }
-    description="Our team is composed of general practitioners, emergency care physicians, pediatricians, nurses, and wellness professionals, all registered with the Dubai Health Authority (DHA)."
+    description="Each profile lists the clinician’s role, DHA professional licence number, and clinical focus."
   />
 );
 

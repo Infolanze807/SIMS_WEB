@@ -122,15 +122,15 @@ export const SERVICES_CATALOG = [
     category: 'nursing',
     relatedSlugs: ['nursing-care-at-home', 'iv-therapies', 'medication-management'],
   },
-  // {
-  //   slug: 'pediatrician-at-home',
-  //   title: 'Pediatrician at Home',
-  //   description:
-  //     'SIMS Home Healthcare provides pediatrician at home services, ensuring expert, safe, and convenient healthcare for your child.',
-  //   image: pediatricianAtHomeImage,
-  //   category: 'doctor',
-  //   relatedSlugs: ['pediatrician-at-hotel', 'doctor-on-call', 'doctor-at-home'],
-  // },
+  {
+    slug: 'pediatrician-at-home',
+    title: 'Pediatrician at Home',
+    description:
+      'SIMS Home Healthcare provides pediatrician at home services, ensuring expert, safe, and convenient healthcare for your child.',
+    image: pediatricianAtHomeImage,
+    category: 'doctor',
+    relatedSlugs: ['doctor-on-call', 'doctor-at-home'],
+  },
   {
     slug: 'home-visit-doctor',
     title: 'Home Visit Doctor',

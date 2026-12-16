@@ -43,7 +43,10 @@ const BlogPostHero = ({ post }) => {
             >
               <div className="flex items-center gap-1.5">
                 <FaUser className="text-[10px] text-brand-accent-light" />
-                <span>{post.author}</span>
+                <span>
+                  {post.author}
+                  {post.authorCredential ? `, ${post.authorCredential}` : ''}
+                </span>
               </div>
               <span>•</span>
               <div className="flex items-center gap-1.5">
@@ -61,6 +64,13 @@ const BlogPostHero = ({ post }) => {
                 <span>{post.commentCount ?? 0}</span>
               </div>
             </motion.div>
+
+            {post.reviewer ? (
+              <p className="text-[11px] font-black uppercase tracking-wider text-white/70">
+                Reviewed by {post.reviewer}
+                {post.reviewerCredential ? `, ${post.reviewerCredential}` : ''}
+              </p>
+            ) : null}
 
             <motion.h1
               className="text-3xl font-black uppercase leading-tight tracking-tight sm:text-4xl lg:text-4xl"

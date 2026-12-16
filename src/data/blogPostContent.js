@@ -28,10 +28,27 @@ import {
   PHYSIOTHERAPY_AT_HOME_DUBAI_ARTICLE,
   PHYSIOTHERAPY_AT_HOME_DUBAI_FAQS,
 } from './physiotherapyAtHomeDubaiArticle';
+import {
+  IV_DRIP_FREQUENCY_DUBAI_ARTICLE,
+  IV_DRIP_FREQUENCY_DUBAI_FAQS,
+} from './ivDripFrequencyDubaiArticle';
 
 export const BLOG_POST_CONTENT = {
-  'physiotherapy-at-home-dubai-overcoming-recovery-challenges': {
+  'how-often-can-you-get-iv-drip-dubai': {
     previousSlug: null,
+    nextSlug: 'physiotherapy-at-home-dubai-overcoming-recovery-challenges',
+    faqTitle: 'FAQs: How Often Can You Get an IV Drip?',
+    cta: {
+      title: 'Book IV therapy at home in Dubai — with a safe schedule',
+      description:
+        'Whether you need one hydration drip after travel or a reviewed wellness plan, SIMS Home Healthcare can advise on the right formula and spacing after assessment. Call or WhatsApp +971 52 523 1028.',
+      buttonText: 'Call +971 52 523 1028',
+    },
+    sections: IV_DRIP_FREQUENCY_DUBAI_ARTICLE,
+    faqs: IV_DRIP_FREQUENCY_DUBAI_FAQS,
+  },
+  'physiotherapy-at-home-dubai-overcoming-recovery-challenges': {
+    previousSlug: 'how-often-can-you-get-iv-drip-dubai',
     nextSlug: 'doctor-on-call-iv-therapy-lab-tests-dubai-hotels',
     cta: {
       title: 'Book Physiotherapy at Home in Dubai',
@@ -1892,6 +1909,14 @@ export const BLOG_POST_CONTENT = {
         ],
       },
       {
+        type: 'paragraph',
+        parts: [
+          'If you are deciding how often to repeat a session, read ',
+          { link: 'how often can you get an IV drip', to: '/blog/how-often-can-you-get-iv-drip-dubai' },
+          ' before you book the next one.',
+        ],
+      },
+      {
         type: 'heading',
         level: 2,
         text: 'Ready to Book Your IV Drip at Home?',
@@ -3092,7 +3117,7 @@ export const BLOG_POST_CONTENT = {
         type: 'paragraph',
         parts: [
           'In today’s fast-paced life, medical emergencies or sudden illnesses can strike anyone at any time. Traveling to a hospital or clinic may not always be convenient or safe, especially during urgent situations. This is where ',
-          { bold: 'SIMS Home Healthcare’s doctor on call service in Dubai' },
+          { link: 'SIMS Home Healthcare’s doctor on call service in Dubai', to: '/services/doctor-on-call' },
           ' becomes invaluable. By bringing professional medical care directly to your home, hotel, or office, they ensure that patients receive timely, effective, and personalized attention without the stress of commuting or waiting in lines.',
         ],
       },

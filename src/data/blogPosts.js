@@ -17,8 +17,30 @@ import hotelDoctorIvLabImage from '../assets/blog/doctor-iv-lab-tests-dubai-hote
 import stdTestAtHomeDubaiImage from '../assets/blog/std-test-at-home-dubai.webp';
 import mensHealthHomeCareImage from '../assets/blog/mens-health-home-care-dubai.webp';
 import physiotherapyAtHomeDubaiImage from '../assets/blog/physiotherapy-at-home-dubai.webp';
+import ivDripFrequencyImage from '../assets/blog/iv-drip-frequency-guide.jpg';
 
 export const BLOG_POSTS = [
+  {
+    slug: 'how-often-can-you-get-iv-drip-dubai',
+    title: 'How Often Can You Safely Get an IV Drip? A Dubai Guide by Goal',
+    metaTitle: 'How Often Can You Get an IV Drip in Dubai? Safe Frequency Guide | SIMS',
+    blogNumber: '13',
+    author: 'Dr. Syeda Marsha Noor',
+    authorCredential: 'General Practitioner, DHA License 20210786-004',
+    reviewer: 'Shraddha Chandegara',
+    reviewerCredential: 'Medical Director, DHA Professional License 68816393-002',
+    date: 'December 16, 2026',
+    day: '16',
+    month: 'Dec',
+    category: 'IV Therapy',
+    comments: 'No Comments',
+    commentCount: 0,
+    excerpt:
+      'How often you can get an IV drip in Dubai depends on the formula, your health, and your goal. Hydration drips are usually as needed. Glutathione and NAD+ should be spaced and reviewed.',
+    metaDescription:
+      'How often can you get an IV drip in Dubai? Learn safe IV therapy frequency for hydration, hangover, immunity, glutathione and NAD+ drips, warning signs of overuse, and when to check lab tests first.',
+    image: ivDripFrequencyImage,
+  },
   {
     slug: 'physiotherapy-at-home-dubai-overcoming-recovery-challenges',
     title: 'Physiotherapy at Home in Dubai: Overcoming Recovery Challenges with Focused Care',

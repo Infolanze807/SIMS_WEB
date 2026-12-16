@@ -25,7 +25,7 @@ const ServiceDetail = () => {
   const [notFound, setNotFound] = useState(false);
 
   useEffect(() => {
-    if (slug === 'std-test-at-home') return undefined;
+    if (slug === 'std-test-at-home' || slug === 'home-visit-doctor') return undefined;
     let active = true;
     setLoading(true);
     setNotFound(false);
@@ -49,6 +49,10 @@ const ServiceDetail = () => {
     return <Navigate to="/std-test-at-home-dubai/" replace />;
   }
 
+  if (slug === 'home-visit-doctor') {
+    return <Navigate to="/services/doctor-at-home" replace />;
+  }
+
   if (loading) {
     return <PageLoader label="Loading service…" />;
   }
@@ -58,14 +62,16 @@ const ServiceDetail = () => {
   }
 
   const related = getRelatedServices(detail.relatedSlugs);
+  const introText = detail.intro?.paragraphs?.find((paragraph) => typeof paragraph === 'string');
   const description = clipText(
-    detail.metaDescription || detail.intro?.paragraphs?.[0] || detail.hero?.subheadline || detail.title,
+    detail.metaDescription || introText || detail.hero?.subheadline || detail.title,
   );
+  const pageTitle = detail.seoTitle || `${detail.title} | ${SITE_NAME}`;
 
   return (
     <div key={detail.slug} className="font-sans antialiased">
       <Seo
-        title={`${detail.title} | ${SITE_NAME}`}
+        title={pageTitle}
         description={description}
         path={`/services/${detail.slug}`}
         jsonLd={servicePageJsonLd({
@@ -83,7 +89,12 @@ const ServiceDetail = () => {
         reasons={detail.reasons}
         eyebrow={detail.reasonsEyebrow}
       />
-      <ServiceDetailSteps title={detail.stepsTitle} subtitle={detail.stepsSubtitle} steps={detail.steps} />
+      <ServiceDetailSteps
+        title={detail.stepsTitle}
+        subtitle={detail.stepsSubtitle}
+        steps={detail.steps}
+        links={[...(detail.stepsLinks || []), ...(detail.afterSteps || [])]}
+      />
       {detail.visitExpect && <ServiceDetailVisitExpect {...detail.visitExpect} />}
       <ServiceDetailCoverage
         title={detail.coverageTitle}

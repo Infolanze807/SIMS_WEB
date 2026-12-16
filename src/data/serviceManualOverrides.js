@@ -1,24 +1,32 @@
 // Hand-curated overrides for key hub services
 export const MANUAL_OVERRIDES = {
   'doctor-on-call': {
-    title: '24/7 Doctor on Call in Dubai: Expert Care at Your Door',
+    title: 'Doctor on Call Dubai: 24/7 Urgent Home Visits - SIMS',
+    seoTitle: 'Doctor on Call Dubai: 24/7 Urgent Home Visits - SIMS',
     metaDescription:
-      'Get a licensed doctor at your door in Dubai, day or night. Fast 24/7 home, hotel and office visits, no waiting rooms. Book by call or WhatsApp today',
+      'Need a doctor tonight? SIMS sends a DHA-licensed doctor on call to your Dubai home, hotel or office, 24/7. Call or WhatsApp now.',
     hero: {
-      eyebrow: 'Available 24/7 Support',
-      headline: '24/7 Doctor on Call in Dubai: Expert Care at Your Door',
-      subheadline: 'Trusted 24/7 Doctor on Call Service in Dubai for Home, Hotel & Office Visits',
+      eyebrow: '24/7 Available Day or Night',
+      headline: 'Doctor on Call in Dubai: 24/7 Urgent Non-Emergency Visits',
+      subheadline:
+        'Same-day and after-hours visits when you are unwell tonight, at the weekend, or on a public holiday. Call or WhatsApp +971 52 523 1028.',
       bullets: [
-        'Get professional medical care at home, hotel, or office—fast, safe, and 24/7.',
-        'DHA-certified doctors arrive at your location in just 30–45 minutes',
-        'Avoid hospital waits. Our on-call doctors treat you where you feel most comfortable.',
+        'Urgent, same-day and after-hours visits — nights, weekends and public holidays.',
+        'A DHA-licensed doctor at your home, hotel or office, usually within 30–45 minutes.',
+        'Non-emergency illness only. Chest pain, severe breathing difficulty or loss of consciousness: call 998.',
       ],
     },
     intro: {
-      title: 'Trusted 24/7 Doctor on Call Service in Dubai for Home, Hotel & Office Visits',
+      title: 'Urgent, same-day and after-hours doctor visits',
       paragraphs: [
-        'Looking for a reliable Doctor on Call in Dubai? Our around-the-clock home visit service ensures that you receive prompt medical attention wherever you are—be it your home, hotel, or workplace. With DHA-licensed physicians and advanced diagnostic tools, we provide immediate care for everything from fevers and infections to minor injuries and chronic conditions—without the stress of travel or long wait times.',
-        'Whether it\'s the middle of the night or during a busy workday, our Doctor on Call service is designed for convenience, comfort, and peace of mind. We respond within 30 to 45 minutes, offering comprehensive, personalized care in the comfort of your environment. Choose hassle-free healthcare that puts your well-being first—anytime you need it.',
+        'If you or a family member is unwell at night, at the weekend or on a public holiday, SIMS can send a DHA-licensed doctor to your home, hotel or office in Dubai. Call or WhatsApp +971 52 523 1028. Doctor on call visits are for non-emergency illness; for chest pain, severe breathing difficulty or loss of consciousness call 998.',
+        {
+          parts: [
+            { text: 'Doctor on call is the urgent service: same day, after hours, and when you need a doctor tonight. A planned or routine visit is our ' },
+            { text: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+            { text: ' service.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Doctor on Call Dubai',
@@ -48,6 +56,22 @@ export const MANUAL_OVERRIDES = {
     stepsTitle: 'Docter On Call in 3 Easy Steps',
     stepsSubtitle:
       'Book in minutes. Our DHA-certified doctor arrives at your home, hotel, or office across Dubai — fast, private, and professional.',
+    stepsLinks: [
+      {
+        before: 'Read ',
+        label: 'how doctor on call works in Dubai',
+        to: '/blog/doctor-on-call-in-dubai-fast-reliable-healthcare-at-your-doorstep',
+        after: '.',
+      },
+    ],
+    afterSteps: [
+      {
+        before: 'If the visit needs samples, the doctor can arrange ',
+        label: 'home blood tests',
+        to: '/services/lab-test-at-home',
+        after: ' at the same address.',
+      },
+    ],
     steps: [
       {
         title: 'Reach Out Anytime',
@@ -147,10 +171,11 @@ export const MANUAL_OVERRIDES = {
       },
     ],
     cta: {
-      title: 'DHA-Certified Docter on Call —24/7, 365 Days, Even on Public Holidays!',
+      title: 'Need a doctor on call in Dubai tonight?',
       description:
-        'SIMS Home Healthcare provides 24/7 Doctor on Call service at your doorstep, available at home, office, or even in your hotel. Whether it\'s a sudden illness, routine health check, or urgent medical need, our DHA-certified doctors deliver expert care with compassion and professionalism. Accessible anytime—day or night, weekends or public holidays—we ensure you receive trusted medical attention wherever you are.',
-      buttonText: 'Your Wellness Is Just A Call Away',
+        'SIMS sends a DHA-licensed doctor for urgent, non-emergency illness at your home, hotel or office — nights, weekends and public holidays. For chest pain, severe breathing difficulty or loss of consciousness, call 998.',
+      buttonText: 'call or WhatsApp us',
+      buttonTo: '/contact',
     },
     faqsTitle: 'Docter On Call Frequently Asked Questions',
     faqs: [
@@ -173,7 +198,17 @@ export const MANUAL_OVERRIDES = {
         question: '4. Is doctor on call available at night?',
         answer:
           "Yes, SIMS Home Healthcare's doctor on call service operates 24 hours a day, including nights, weekends, and public holidays, across Dubai.",
-      }
+      },
+      {
+        question: '5. Can a doctor on call visit my hotel?',
+        answer:
+          'Yes. The same urgent visit comes to your hotel room. If you are staying in Dubai and want care arranged for the hotel, book a doctor at hotel.',
+        answerParts: [
+          { text: 'Yes. The same urgent visit comes to your hotel room. If you are staying in Dubai and want care arranged for the hotel, book a ' },
+          { text: 'doctor at hotel', to: '/services/doctor-at-hotel' },
+          { text: '.' },
+        ],
+      },
     ],
   },
   'lab-test-at-home': {
@@ -4066,6 +4101,13 @@ export const MANUAL_OVERRIDES = {
         'Looking for “IV therapy at home in Dubai”, “IV therapy near me”, or “IV drip Dubai 24/7”? You’re in the right place.',
         'Our IV Therapy at Home service is designed for anyone seeking rapid hydration, energy boost, or wellness support—without visiting a clinic. Whether you’re recovering from jet lag, fighting fatigue, boosting immunity, or treating a hangover, our licensed medical professionals bring hospital-grade care straight to your location.',
         'We serve all of Dubai—24/7, including holidays and late nights. Each IV drip session is administered by DHA-certified nurses, using sterile equipment and personalized formulas prepared under physician guidance. Your comfort, privacy, and recovery are always our top priority.',
+        {
+          parts: [
+            { text: 'Wondering ' },
+            { text: 'how often can you get an IV drip', to: '/blog/how-often-can-you-get-iv-drip-dubai' },
+            { text: ' before booking a repeat session? The frequency depends on the formula, your health, and your goal.' },
+          ],
+        },
       ],
     },
     reasonsEyebrow: '',
@@ -4376,7 +4418,8 @@ export const MANUAL_OVERRIDES = {
         'From health checks to diagnosis and prescriptions, you’ll receive professional care in a private, stress-free setting. Our mission is to deliver fast, reliable, and compassionate healthcare that fits your lifestyle.',
       ],
     },
-    reasonsTitle: 'Why Choose SIMS for a Doctor at Home in Dubai',
+    reasonsTitle: 'Our doctors and DHA licence',
+    reasonsEyebrow: 'DHA licence',
     reasonsSubtitle: '',
     reasons: [
       {
@@ -4398,7 +4441,6 @@ export const MANUAL_OVERRIDES = {
           'Consultation, lab tests, and IV therapy arranged in the same visit.',
       },
     ],
-    stepsTitle: 'How It Works – Doctor at Home in 3 Simple Steps',
     stepsSubtitle:
       'Book in minutes. Our DHA-certified doctor arrives at your location across Dubai — fast, private, and professional.',
     steps: [
@@ -4435,7 +4477,6 @@ export const MANUAL_OVERRIDES = {
         ],
       },
     ],
-    coverageTitle: 'What Our At- Home Doctors Treat',
     coverageIntro: 'We provide full-spectrum non-emergency medical care at your location:',
     coverage: [
       'Fever, flu, cold, and infections',
@@ -4458,6 +4499,12 @@ export const MANUAL_OVERRIDES = {
     ],
     exploreTitle: 'Explore more of our home health offerings:',
     exploreServices: [
+      {
+        title: 'Doctor on Call',
+        description:
+          'Need a doctor tonight, at the weekend, or on a public holiday? Book an urgent, same-day doctor on call visit in Dubai.',
+        slug: 'doctor-on-call',
+      },
       {
         title: 'IV Therapy at Home',
         description:
@@ -4537,7 +4584,6 @@ export const MANUAL_OVERRIDES = {
         'At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
-    faqsTitle: 'Doctor at Home - Frequently Asked Questions',
     faqs: [
       {
         question: '1. How fast can a doctor reach me?',
@@ -4581,191 +4627,191 @@ export const MANUAL_OVERRIDES = {
       }
     ],
   },
-  // 'pediatrician-at-home': {
-  //   hero: {
-  //     eyebrow: 'Available 24/7 Support',
-  //     headline: 'Pediatrician at Home in Dubai – 24/7 DHA-Certified Care for Your Child',
-  //     subheadline:
-  //       'Gentle, Professional Care from Pediatricians in Dubai – Delivered to Your Home',
-  //     bullets: [
-  //       'DHA-certified pediatricians across Dubai—book for home, hotel, or short-term stays',
-  //       'Expert care for fever, flu, infections, and routine check-ups—right in your child’s comfort zone',
-  //       'On-demand pediatric visits within 60 minutes—gentle, stress-free, and child-focused',
-  //     ],
-  //   },
-  //   intro: {
-  //     eyebrow: 'About Our Pediatrician at Home Services in Dubai',
-  //     title:
-  //       'Gentle, Professional Care from Pediatricians in Dubai – Delivered to Your Home',
-  //     paragraphs: [
-  //       'Looking for “Pediatrician at Home,” “Pediatric Doctor at Home,” or “Pediatric Doctor in Dubai”? You’ve found a trusted solution.',
-  //       'Our home-visit pediatric care service connects you with DHA-licensed pediatric doctors for prompt, private, and personalized care—anytime, anywhere in Dubai. Whether your child has a fever, rash, or infection—or you need a general check-up—you’ll receive expert medical attention without clinic stress.',
-  //     ],
-  //   },
-  //   reasonsTitle: 'Why Choose Our At - Home Pediatric Doctor Service in Dubai?',
-  //   reasonsSubtitle:
-  //     'Trusted, Prompt & Child- Centered Healthcare in a Familiar Environment',
-  //   reasons: [
-  //     {
-  //       title: '24/7 Pediatrician at Home Across Dubai',
-  //       description: 'Book day or night, including weekends and holidays',
-  //     },
-  //     {
-  //       title: 'DHA-Licensed Pediatric Doctors Only',
-  //       description:
-  //         'Verified, child-specialized physicians using MOH-approved care protocols',
-  //     },
-  //     {
-  //       title: 'Home, Hotel, or Temporary Stays',
-  //       description: 'Ideal for residents, tourists, and short-term visitors needing care',
-  //     },
-  //     {
-  //       title: 'Private, Comfortable Setting for Your Child',
-  //       description: 'Skip the waiting room and reduce stress during illness',
-  //     },
-  //   ],
-  //   stepsTitle: 'How It Works – Pediatric Doctor at Home in 3 Easy Steps',
-  //   stepsSubtitle:
-  //     'Book in minutes. A DHA-certified pediatrician arrives at your home, hotel, or Airbnb across Dubai — gentle, private, and child-focused.',
-  //   steps: [
-  //     {
-  //       title: 'Book Anytime – 24/7',
-  //       description:
-  //         'Call or WhatsApp us with your location, child’s symptoms, and preferred time',
-  //       points: ['Same-day appointments'],
-  //     },
-  //     {
-  //       title: 'We Come to You',
-  //       description:
-  //         'Our DHA-licensed pediatrician arrives within 30–45 minutes at your home, hotel, or Airbnb',
-  //       points: ['Sterile equipment'],
-  //     },
-  //     {
-  //       title: 'Receive Expert Pediatric Care',
-  //       description:
-  //         'A gentle and thorough exam, treatment, and recommendations—all in the comfort of home',
-  //       points: ['Child-friendly approach'],
-  //     },
-  //   ],
-  //   coverageTitle: 'Conditions Our Pediatric Conditions Our Pediatric',
-  //   coverageIntro: 'We care for a wide range of child health concerns, including:',
-  //   coverage: [
-  //     'Fever, cold, and flu',
-  //     'Vomiting, diarrhea, or dehydration',
-  //     'Skin rashes, allergies, or eczema',
-  //     'Sore throat, ear infections, or cough',
-  //     'Asthma or respiratory concerns',
-  //     'Routine well-child check-ups and vaccinations',
-  //     'Newborn and infant consultations',
-  //   ],
-  //   idealFor: [
-  //     'New parents',
-  //     'Families with toddlers or school-age children',
-  //     'Travelers and tourists in Dubai',
-  //     'Children with anxiety in medical settings',
-  //     'Post-hospital follow-ups',
-  //   ],
-  //   exploreTitle: 'All Pediatric Home Services We Offer',
-  //   exploreServices: [
-  //     {
-  //       title: 'Vaccination consultations',
-  //       description:
-  //         'SIMS Home Healthcare provides vaccination consultations at home with expert guidance, safety, and trusted pediatric care.',
-  //     },
-  //     {
-  //       title: 'Pediatric illness diagnosis & treatment',
-  //       description:
-  //         'SIMS Home Healthcare offers pediatric illness diagnosis & treatment at home with expert, safe, and reliable care.',
-  //     },
-  //     {
-  //       title: 'Nebulization for asthma or wheezing',
-  //       description:
-  //         'SIMS Home Healthcare offers nebulization for asthma or wheezing at home, ensuring safe, quick, and effective relief.',
-  //     },
-  //     {
-  //       title: 'Growth & development assessments',
-  //       description:
-  //         'SIMS Home Healthcare provides growth & development assessments at home, ensuring expert tracking of your child’s health.',
-  //     },
-  //     {
-  //       title: 'Feeding & sleep guidance',
-  //       description:
-  //         'SIMS Home Healthcare offers expert feeding & sleep guidance at home to support healthy growth and comfort for children.',
-  //     },
-  //     {
-  //       title: 'Follow-up after hospital discharge',
-  //       description:
-  //         'SIMS Home Healthcare provides follow-up after hospital discharge at home, ensuring safe recovery and continuous care.',
-  //     },
-  //     {
-  //       title: 'Travel health checks for kids',
-  //       description:
-  //         'SIMS Home Healthcare offers travel health checks for kids, ensuring safe journeys with expert medical care and guidance.',
-  //     },
-  //   ],
-  //   testimonials: [
-  //     {
-  //       name: 'Sarah M.',
-  //       initials: 'SM',
-  //       role: 'Patient',
-  //       location: 'Business Bay',
-  //       text: 'I was worried about my baby’s rash. The doctor visited us at home and gave clear treatment and advice. Wonderful bedside manner and timely service.',
-  //     },
-  //     {
-  //       name: 'Imran T.',
-  //       initials: 'IT',
-  //       role: 'Patient',
-  //       location: 'Al Nahda',
-  //       text: 'Our toddler had a high fever and we didn’t want to go out. The home visit saved us! The pediatrician was calm, knowledgeable, and great with kids.',
-  //     },
-  //     {
-  //       name: 'Leena F.',
-  //       initials: 'LF',
-  //       role: 'Patient',
-  //       location: 'Dubai Silicon Oasis',
-  //       text: 'During the flu season, having a pediatrician come my home made a huge difference. The doctor was very friendly with our little one and timely service.',
-  //     },
-  //   ],
-  //   cta: {
-  //     title:
-  //       'Access DHA Certified Pediatrician at Home Anytime 24/7, 365 Days a Year, Including Public Holidays! –',
-  //     description:
-  //       'Book a pediatrician home visit within 30 minutes for expert child care. At SIMS, our DHA-certified pediatricians provide safe, compassionate, and professional medical attention for infants, toddlers, and children in the comfort of your home. From checkups and vaccinations to illness care and growth assessments, we ensure your child’s health is in trusted hands. Choose SIMS for reliable, family-focused pediatric care without the stress of hospital visits.',
-  //     buttonText: 'Your Wellness Is Just A Call Away',
-  //   },
-  //   faqsTitle: 'Pediatrician at Home Frequently Asked Questions',
-  //   faqs: [
-  //     {
-  //       question: '1. What is a Pediatric Doctor at Home service?',
-  //       answer:
-  //         'It’s a mobile healthcare service in Dubai that sends licensed pediatricians to your location to treat your child comfortably at home or hotel.',
-  //     },
-  //     {
-  //       question: '2. What age groups do you treat?',
-  //       answer: 'Newborns to teenagers (0–16 years).',
-  //     },
-  //     {
-  //       question: '3. Is it safe?',
-  //       answer:
-  //         'Yes—our pediatricians are DHA-licensed and follow strict hygiene protocols.',
-  //     },
-  //     {
-  //       question: '4. What if my child needs emergency care?',
-  //       answer:
-  //         'We treat non-critical issues. In case of emergencies, we will advise immediate hospital transfer.',
-  //     },
-  //     {
-  //       question: '5. How soon can a doctor arrive?',
-  //       answer:
-  //         'Usually within 30 to 45 minutes, depending on your location in Dubai.',
-  //     },
-  //     {
-  //       question: '6. Do you serve tourists or short-term visitors?',
-  //       answer:
-  //         'Yes. We often help families staying in hotels or Airbnb in Dubai.',
-  //     },
-  //   ],
-  // },
+  'pediatrician-at-home': {
+    hero: {
+      eyebrow: 'Available 24/7 Support',
+      headline: 'Pediatrician at Home in Dubai – 24/7 DHA-Certified Care for Your Child',
+      subheadline:
+        'Gentle, Professional Care from Pediatricians in Dubai – Delivered to Your Home',
+      bullets: [
+        'DHA-certified pediatricians across Dubai—book for home, hotel, or short-term stays',
+        'Expert care for fever, flu, infections, and routine check-ups—right in your child’s comfort zone',
+        'On-demand pediatric visits within 60 minutes—gentle, stress-free, and child-focused',
+      ],
+    },
+    intro: {
+      eyebrow: 'About Our Pediatrician at Home Services in Dubai',
+      title:
+        'Gentle, Professional Care from Pediatricians in Dubai – Delivered to Your Home',
+      paragraphs: [
+        'Looking for “Pediatrician at Home,” “Pediatric Doctor at Home,” or “Pediatric Doctor in Dubai”? You’ve found a trusted solution.',
+        'Our home-visit pediatric care service connects you with DHA-licensed pediatric doctors for prompt, private, and personalized care—anytime, anywhere in Dubai. Whether your child has a fever, rash, or infection—or you need a general check-up—you’ll receive expert medical attention without clinic stress.',
+      ],
+    },
+    reasonsTitle: 'Why Choose Our At - Home Pediatric Doctor Service in Dubai?',
+    reasonsSubtitle:
+      'Trusted, Prompt & Child- Centered Healthcare in a Familiar Environment',
+    reasons: [
+      {
+        title: '24/7 Pediatrician at Home Across Dubai',
+        description: 'Book day or night, including weekends and holidays',
+      },
+      {
+        title: 'DHA-Licensed Pediatric Doctors Only',
+        description:
+          'Verified, child-specialized physicians using MOH-approved care protocols',
+      },
+      {
+        title: 'Home, Hotel, or Temporary Stays',
+        description: 'Ideal for residents, tourists, and short-term visitors needing care',
+      },
+      {
+        title: 'Private, Comfortable Setting for Your Child',
+        description: 'Skip the waiting room and reduce stress during illness',
+      },
+    ],
+    stepsTitle: 'How It Works – Pediatric Doctor at Home in 3 Easy Steps',
+    stepsSubtitle:
+      'Book in minutes. A DHA-certified pediatrician arrives at your home, hotel, or Airbnb across Dubai — gentle, private, and child-focused.',
+    steps: [
+      {
+        title: 'Book Anytime – 24/7',
+        description:
+          'Call or WhatsApp us with your location, child’s symptoms, and preferred time',
+        points: ['Same-day appointments'],
+      },
+      {
+        title: 'We Come to You',
+        description:
+          'Our DHA-licensed pediatrician arrives within 30–45 minutes at your home, hotel, or Airbnb',
+        points: ['Sterile equipment'],
+      },
+      {
+        title: 'Receive Expert Pediatric Care',
+        description:
+          'A gentle and thorough exam, treatment, and recommendations—all in the comfort of home',
+        points: ['Child-friendly approach'],
+      },
+    ],
+    coverageTitle: 'Conditions Our Pediatric Conditions Our Pediatric',
+    coverageIntro: 'We care for a wide range of child health concerns, including:',
+    coverage: [
+      'Fever, cold, and flu',
+      'Vomiting, diarrhea, or dehydration',
+      'Skin rashes, allergies, or eczema',
+      'Sore throat, ear infections, or cough',
+      'Asthma or respiratory concerns',
+      'Routine well-child check-ups and vaccinations',
+      'Newborn and infant consultations',
+    ],
+    idealFor: [
+      'New parents',
+      'Families with toddlers or school-age children',
+      'Travelers and tourists in Dubai',
+      'Children with anxiety in medical settings',
+      'Post-hospital follow-ups',
+    ],
+    exploreTitle: 'All Pediatric Home Services We Offer',
+    exploreServices: [
+      {
+        title: 'Vaccination consultations',
+        description:
+          'SIMS Home Healthcare provides vaccination consultations at home with expert guidance, safety, and trusted pediatric care.',
+      },
+      {
+        title: 'Pediatric illness diagnosis & treatment',
+        description:
+          'SIMS Home Healthcare offers pediatric illness diagnosis & treatment at home with expert, safe, and reliable care.',
+      },
+      {
+        title: 'Nebulization for asthma or wheezing',
+        description:
+          'SIMS Home Healthcare offers nebulization for asthma or wheezing at home, ensuring safe, quick, and effective relief.',
+      },
+      {
+        title: 'Growth & development assessments',
+        description:
+          'SIMS Home Healthcare provides growth & development assessments at home, ensuring expert tracking of your child’s health.',
+      },
+      {
+        title: 'Feeding & sleep guidance',
+        description:
+          'SIMS Home Healthcare offers expert feeding & sleep guidance at home to support healthy growth and comfort for children.',
+      },
+      {
+        title: 'Follow-up after hospital discharge',
+        description:
+          'SIMS Home Healthcare provides follow-up after hospital discharge at home, ensuring safe recovery and continuous care.',
+      },
+      {
+        title: 'Travel health checks for kids',
+        description:
+          'SIMS Home Healthcare offers travel health checks for kids, ensuring safe journeys with expert medical care and guidance.',
+      },
+    ],
+    testimonials: [
+      {
+        name: 'Sarah M.',
+        initials: 'SM',
+        role: 'Patient',
+        location: 'Business Bay',
+        text: 'I was worried about my baby’s rash. The doctor visited us at home and gave clear treatment and advice. Wonderful bedside manner and timely service.',
+      },
+      {
+        name: 'Imran T.',
+        initials: 'IT',
+        role: 'Patient',
+        location: 'Al Nahda',
+        text: 'Our toddler had a high fever and we didn’t want to go out. The home visit saved us! The pediatrician was calm, knowledgeable, and great with kids.',
+      },
+      {
+        name: 'Leena F.',
+        initials: 'LF',
+        role: 'Patient',
+        location: 'Dubai Silicon Oasis',
+        text: 'During the flu season, having a pediatrician come my home made a huge difference. The doctor was very friendly with our little one and timely service.',
+      },
+    ],
+    cta: {
+      title:
+        'Access DHA Certified Pediatrician at Home Anytime 24/7, 365 Days a Year, Including Public Holidays! –',
+      description:
+        'Book a pediatrician home visit within 30 minutes for expert child care. At SIMS, our DHA-certified pediatricians provide safe, compassionate, and professional medical attention for infants, toddlers, and children in the comfort of your home. From checkups and vaccinations to illness care and growth assessments, we ensure your child’s health is in trusted hands. Choose SIMS for reliable, family-focused pediatric care without the stress of hospital visits.',
+      buttonText: 'Your Wellness Is Just A Call Away',
+    },
+    faqsTitle: 'Pediatrician at Home Frequently Asked Questions',
+    faqs: [
+      {
+        question: '1. What is a Pediatric Doctor at Home service?',
+        answer:
+          'It’s a mobile healthcare service in Dubai that sends licensed pediatricians to your location to treat your child comfortably at home or hotel.',
+      },
+      {
+        question: '2. What age groups do you treat?',
+        answer: 'Newborns to teenagers (0–16 years).',
+      },
+      {
+        question: '3. Is it safe?',
+        answer:
+          'Yes—our pediatricians are DHA-licensed and follow strict hygiene protocols.',
+      },
+      {
+        question: '4. What if my child needs emergency care?',
+        answer:
+          'We treat non-critical issues. In case of emergencies, we will advise immediate hospital transfer.',
+      },
+      {
+        question: '5. How soon can a doctor arrive?',
+        answer:
+          'Usually within 30 to 45 minutes, depending on your location in Dubai.',
+      },
+      {
+        question: '6. Do you serve tourists or short-term visitors?',
+        answer:
+          'Yes. We often help families staying in hotels or Airbnb in Dubai.',
+      },
+    ],
+  },
   // 'pediatrician-on-call': {
   //   hero: {
   //     eyebrow: 'Available 24/7 Support',
@@ -5098,6 +5144,12 @@ export const MANUAL_OVERRIDES = {
     },
     exploreTitle: 'Explore more of our home health offerings:',
     exploreServices: [
+      {
+        title: 'Doctor on Call',
+        description:
+          'Need a doctor tonight, at the weekend, or on a public holiday? Book an urgent, same-day doctor on call visit in Dubai.',
+        slug: 'doctor-on-call',
+      },
       {
         title: 'IV Therapy at Home',
         description:

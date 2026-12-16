@@ -1,9 +1,10 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaPhoneAlt } from 'react-icons/fa';
 import AnimateInView, { scaleIn } from '../AnimateInView';
 
-const ServiceDetailCTA = ({ title, description, buttonText }) => {
+const ServiceDetailCTA = ({ title, description, buttonText, buttonTo }) => {
   return (
     <section className="w-full px-6 py-20 font-sans antialiased lg:px-10">
       <AnimateInView animateOnMount variants={scaleIn} className="mx-auto max-w-7xl">
@@ -16,15 +17,27 @@ const ServiceDetailCTA = ({ title, description, buttonText }) => {
           <div className="relative z-10 max-w-3xl space-y-6">
             <h2 className="text-2xl font-black leading-tight tracking-tight sm:text-3xl">{title}</h2>
             <p className="text-sm leading-relaxed text-white/80 sm:text-base">{description}</p>
-            <motion.a
-              href="tel:+971525231028"
-              className="inline-flex items-center gap-3 rounded-2xl bg-white px-8 py-4 text-sm font-black text-brand-dark shadow-lg"
-              whileHover={{ y: -3, scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-            >
-              <FaPhoneAlt />
-              {buttonText || 'Call +971 52 523 1028'}
-            </motion.a>
+            {buttonTo ? (
+              <motion.div whileHover={{ y: -3, scale: 1.02 }} whileTap={{ scale: 0.98 }} className="inline-block">
+                <Link
+                  to={buttonTo}
+                  className="inline-flex items-center gap-3 rounded-2xl bg-white px-8 py-4 text-sm font-black text-brand-dark shadow-lg"
+                >
+                  <FaPhoneAlt />
+                  {buttonText || 'call or WhatsApp us'}
+                </Link>
+              </motion.div>
+            ) : (
+              <motion.a
+                href="tel:+971525231028"
+                className="inline-flex items-center gap-3 rounded-2xl bg-white px-8 py-4 text-sm font-black text-brand-dark shadow-lg"
+                whileHover={{ y: -3, scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+              >
+                <FaPhoneAlt />
+                {buttonText || 'Call +971 52 523 1028'}
+              </motion.a>
+            )}
           </div>
         </div>
       </AnimateInView>

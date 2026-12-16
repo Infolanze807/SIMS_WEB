@@ -31,9 +31,12 @@ const sendEmail = async (type, data) => {
 
       templateParams = {
         name: data.name,
-        email: data.email,
+        email: data.email || 'Not provided',
         phone: data.phone,
         message: data.message,
+        area: data.area || '',
+        service: data.service || '',
+        preferred_time: data.preferredTime || '',
       };
     }
 

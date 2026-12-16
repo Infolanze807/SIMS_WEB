@@ -1,13 +1,14 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import AnimateInView, { fadeUp } from '../AnimateInView';
 
-const ServiceDetailFAQs = ({ title, faqs = [] }) => {
+const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section className="bg-[#FAFBFD] px-6 py-24 font-sans antialiased lg:px-10">
+    <section id={id} className="bg-[#FAFBFD] px-6 py-24 font-sans antialiased lg:px-10">
       <div className="mx-auto max-w-4xl">
         <AnimateInView animateOnMount className="mb-12 space-y-3 text-center">
           <h2 className="text-3xl font-black text-brand-dark sm:text-4xl">{title}</h2>
@@ -62,7 +63,32 @@ const ServiceDetailFAQs = ({ title, faqs = [] }) => {
                       className="overflow-hidden"
                     >
                       <p className="whitespace-pre-line px-6 pb-6 text-sm leading-relaxed text-slate-500">
-                        {item.answer}
+                        {item.answerParts
+                          ? item.answerParts.map((part, partIndex) =>
+                              part.to ? (
+                                <Link
+                                  key={partIndex}
+                                  to={part.to}
+                                  className="font-bold text-brand-accent hover:underline"
+                                >
+                                  {part.text}
+                                </Link>
+                              ) : part.href ? (
+                                <a
+                                  key={partIndex}
+                                  href={part.href}
+                                  className="font-bold text-brand-accent hover:underline"
+                                  {...(part.href.startsWith('http')
+                                    ? { target: '_blank', rel: 'noopener noreferrer' }
+                                    : {})}
+                                >
+                                  {part.text}
+                                </a>
+                              ) : (
+                                <span key={partIndex}>{part.text}</span>
+                              ),
+                            )
+                          : item.answer}
                       </p>
                     </motion.div>
                   )}

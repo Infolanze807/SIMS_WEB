@@ -11,7 +11,11 @@ import {
   clipText,
   DEFAULT_OG_IMAGE,
   HOME_DESCRIPTION,
+  BUSINESS_ADDRESS_LINE,
+  BUSINESS_PHONE_DISPLAY,
   HOME_TITLE,
+  LEGAL_NAME,
+  pageJsonLd,
   ROBOTS_META,
   sectionsToPlainText,
   SITE_NAME,
@@ -20,6 +24,37 @@ import {
 import { serviceHref } from '../src/data/servicePaths.js';
 import { STD_TEST_PAGE } from '../src/data/stdTestAtHomePage.js';
 import { LEGAL_PAGES } from '../src/data/legalContent.js';
+import {
+  ABOUT_DIRECTOR_HEADING,
+  ABOUT_DIRECTOR_LICENSE,
+  ABOUT_DIRECTOR_NAME,
+  ABOUT_DIRECTOR_PARAGRAPHS,
+  ABOUT_DIRECTOR_ROLE,
+  ABOUT_EMERGENCY_NOTE,
+  ABOUT_CLINICIANS,
+  ABOUT_EXECUTIVE_SUMMARY,
+  ABOUT_H1,
+  ABOUT_META,
+  ABOUT_REVIEW_TEXT,
+  ABOUT_REVIEW_TITLE,
+  ABOUT_TITLE,
+  ABOUT_FAQ_TITLE,
+  ABOUT_FAQS,
+  ABOUT_GOVERNANCE_INTRO,
+  ABOUT_GOVERNANCE_STANDARDS,
+  ABOUT_GOVERNANCE_TITLE,
+} from '../src/data/aboutPageContent.js';
+import {
+  CONTACT_AREAS,
+  CONTACT_EMERGENCY,
+  CONTACT_H1,
+  CONTACT_HOURS,
+  CONTACT_IDENTITY,
+  CONTACT_INTRO,
+  CONTACT_META,
+  CONTACT_TITLE,
+  CONTACT_VISIT_INTRO,
+} from '../src/data/contactPageContent.js';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dist = path.join(root, 'dist');
@@ -57,7 +92,7 @@ const services = blocks('servicesCatalog.js', 'category:').map((block) => ({
   slug: field(block, 'slug'),
   title: field(block, 'title'),
   description: field(block, 'description'),
-})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home');
+})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home' && service.slug !== 'home-visit-doctor');
 
 const areas = blocks('doctorOnCallAreas.js', 'metaTitle:').map((block) => ({
   slug: field(block, 'slug'),
@@ -94,15 +129,38 @@ const pageHtml = (shell, page) => {
   html = replaceTag(html, /<meta\s+[^>]*name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(page.title)}" />`);
   html = replaceTag(html, /<meta\s+[^>]*name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`);
   html = replaceTag(html, /<meta\s+[^>]*name="twitter:image"[^>]*>/, `<meta name="twitter:image" content="${DEFAULT_OG_IMAGE}" />`);
+  const jsonLd = page.jsonLd
+    ? page.jsonLd
+    : page.faqs?.length
+    ? {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': page.schemaType || 'WebPage',
+            name: page.h1,
+            description: page.description,
+            url,
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: page.faqs.map((item) => ({
+              '@type': 'Question',
+              name: item.question,
+              acceptedAnswer: { '@type': 'Answer', text: item.answer },
+            })),
+          },
+        ],
+      }
+    : {
+        '@context': 'https://schema.org',
+        '@type': page.schemaType || 'WebPage',
+        name: page.h1,
+        description: page.description,
+        url,
+      };
   html = html.replace(
     /<script type="application\/ld\+json" id="sims-jsonld">[\s\S]*?<\/script>/,
-    `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': page.schemaType || 'WebPage',
-      name: page.h1,
-      description: page.description,
-      url,
-    })}</script>`,
+    `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify(jsonLd)}</script>`,
   );
   html = html.replace('<div id="root"></div>', `<div id="root">${page.body}</div>`);
   html = html.replace(/<noscript><h1>[^<]*<\/h1><\/noscript>/, '');
@@ -121,15 +179,24 @@ const shell = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const staticPages = [
   {
     path: '/about',
-    title: `About ${SITE_NAME} | DHA-Licensed Care in Dubai`,
-    description: 'SIMS Home Healthcare brings DHA-approved doctors, nurses, and physiotherapists to your home, hotel, or office across Dubai, 24 hours a day.',
-    h1: `About ${SITE_NAME}`,
+    title: ABOUT_TITLE,
+    description: ABOUT_META,
+    h1: ABOUT_H1,
+    faqs: ABOUT_FAQS,
+    body: `<main><h1>${esc(ABOUT_H1)}</h1><p>${esc(ABOUT_EXECUTIVE_SUMMARY)}</p><p><a href="/services/doctor-at-home">doctor at home</a> <a href="/services/doctor-on-call">doctor on call</a> <a href="/services">all our services</a> <a href="/contact">contact</a> <a href="/legal/patient-rights">patient rights</a> <a href="/legal/privacy-policy">privacy policy</a> <a href="/legal/terms-and-conditions">terms and conditions</a></p><p>${esc(ABOUT_EMERGENCY_NOTE)}</p><h2>Named clinicians</h2><ul>${ABOUT_CLINICIANS.map((person) => `<li>${esc(person.name)}, ${esc(person.role)}, DHA ${esc(person.license)}</li>`).join('')}</ul><h2>${esc(ABOUT_REVIEW_TITLE)}</h2><p>${esc(ABOUT_REVIEW_TEXT)}</p><p>Legal name: ${esc(LEGAL_NAME)}. Address: ${esc(BUSINESS_ADDRESS_LINE)}. Phone: ${esc(BUSINESS_PHONE_DISPLAY)}. Email: connect@simshomehealthcare.ae</p><h2>${esc(ABOUT_GOVERNANCE_TITLE)}</h2><p>${esc(ABOUT_GOVERNANCE_INTRO)}</p><ol>${ABOUT_GOVERNANCE_STANDARDS.map((item) => `<li><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></li>`).join('')}</ol><h2>${esc(ABOUT_DIRECTOR_HEADING)}</h2>${ABOUT_DIRECTOR_PARAGRAPHS.map((paragraph) => `<p>${esc(paragraph)}</p>`).join('')}<p>${esc(ABOUT_DIRECTOR_NAME)}, ${esc(ABOUT_DIRECTOR_ROLE)}. ${esc(ABOUT_DIRECTOR_LICENSE)}</p><h2>${esc(ABOUT_FAQ_TITLE)}</h2>${ABOUT_FAQS.map((item) => `<h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p>`).join('')}</main>`,
   },
   {
     path: '/contact',
-    title: `Contact ${SITE_NAME} | Book a Home Visit in Dubai`,
-    description: 'Call or WhatsApp SIMS Home Healthcare on +971 52 523 1028. We visit homes and hotels across Dubai 24/7 from AB Center, Sheikh Zayed Rd, Al Barsha.',
-    h1: `Contact ${SITE_NAME}`,
+    title: CONTACT_TITLE,
+    description: CONTACT_META,
+    h1: CONTACT_H1,
+    jsonLd: pageJsonLd({
+      path: '/contact',
+      name: CONTACT_H1,
+      description: CONTACT_META,
+      type: 'ContactPage',
+    }),
+    body: `<main><h1>${esc(CONTACT_H1)}</h1><p>${esc(CONTACT_INTRO)}</p><p>Trading name: ${esc(CONTACT_IDENTITY.tradingName)}. Legal name: ${esc(CONTACT_IDENTITY.legalName)}. Address: ${esc(CONTACT_IDENTITY.address)}. Phone: ${esc(CONTACT_IDENTITY.phone)}. ${esc(CONTACT_HOURS)}</p><h2>Where we visit</h2><p>${esc(CONTACT_VISIT_INTRO)}</p><ul>${CONTACT_AREAS.map((area) => `<li>${esc(area)}</li>`).join('')}</ul><h2>Emergency notice</h2><p>${esc(CONTACT_EMERGENCY)}</p></main>`,
   },
   {
     path: '/services',
@@ -205,6 +272,28 @@ const routes = [
     body: crawl(page.title, clipText(sectionsToPlainText(page.sections) || page.title)),
   })),
 ];
+
+const doctorOnCallPage = routes.find((page) => page.path === '/services/doctor-on-call');
+if (doctorOnCallPage) {
+  doctorOnCallPage.title = 'Doctor on Call Dubai: 24/7 Urgent Home Visits - SIMS';
+  doctorOnCallPage.description =
+    'Need a doctor tonight? SIMS sends a DHA-licensed doctor on call to your Dubai home, hotel or office, 24/7. Call or WhatsApp now.';
+  doctorOnCallPage.h1 = 'Doctor on Call in Dubai: 24/7 Urgent Non-Emergency Visits';
+  doctorOnCallPage.body = crawl(
+    doctorOnCallPage.h1,
+    'If you or a family member is unwell at night, at the weekend or on a public holiday, SIMS can send a DHA-licensed doctor to your home, hotel or office in Dubai. Call or WhatsApp +971 52 523 1028. Doctor on call visits are for non-emergency illness; for chest pain, severe breathing difficulty or loss of consciousness call 998.',
+    [
+      { href: '/services/doctor-at-home', title: 'doctor at home in Dubai' },
+      { href: '/services/doctor-at-hotel', title: 'doctor at hotel' },
+      { href: '/services/lab-test-at-home', title: 'home blood tests' },
+      {
+        href: '/blog/doctor-on-call-in-dubai-fast-reliable-healthcare-at-your-doorstep',
+        title: 'how doctor on call works in Dubai',
+      },
+      { href: '/contact', title: 'call or WhatsApp us' },
+    ],
+  );
+}
 
 routes.forEach((page) => {
   if (!page.body) page.body = crawl(page.h1, page.description);

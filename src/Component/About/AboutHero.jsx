@@ -1,7 +1,11 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { FaPhoneAlt, FaCheckCircle } from 'react-icons/fa';
+import { FaPhoneAlt } from 'react-icons/fa';
 import aboutHeroImage from '../../assets/AboutHeroImage01.webp';
+import { ABOUT_EMERGENCY_NOTE, ABOUT_EXECUTIVE_SUMMARY, ABOUT_H1 } from '../../data/aboutPageContent';
+
+const linkClass = 'font-semibold text-white underline decoration-white/40 underline-offset-4';
 
 const AboutHero = () => {
   const bullets = [
@@ -51,13 +55,30 @@ const AboutHero = () => {
               Premium Healthcare Excellence
             </motion.span>
             <motion.h1
-              className="text-4xl font-black uppercase leading-[1.1] tracking-tight text-white lg:text-[2.5rem]"
+              className="text-4xl font-black leading-[1.1] tracking-tight text-white lg:text-5xl"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.25, duration: 0.7 }}
             >
-              SIMS Home Healthcare – <span className="text-[#4fc3c0]"><span className="whitespace-nowrap">DHA-Licensed</span> Healthcare</span> at Home, Hotels & Offices in Dubai
+              {ABOUT_H1}
             </motion.h1>
+            <div className="space-y-3 text-sm font-light leading-relaxed text-white/90 sm:text-base">
+              <p>{ABOUT_EXECUTIVE_SUMMARY}</p>
+              <p>
+                Book a <Link to="/services/doctor-at-home" className={linkClass}>doctor at home</Link> or a{' '}
+                <Link to="/services/doctor-on-call" className={linkClass}>doctor on call</Link>, or see{' '}
+                <Link to="/services" className={linkClass}>all our services</Link>. To arrange a visit,{' '}
+                <Link to="/contact" className={linkClass}>contact</Link> us. Read our{' '}
+                <Link to="/legal/patient-rights" className={linkClass}>patient rights</Link>,{' '}
+                <Link to="/legal/privacy-policy" className={linkClass}>privacy policy</Link>, and{' '}
+                <Link to="/legal/terms-and-conditions" className={linkClass}>terms and conditions</Link>.
+              </p>
+              <p className="font-semibold text-white">
+                {ABOUT_EMERGENCY_NOTE.split('998')[0]}
+                <a href="tel:998" className={linkClass}>998</a>
+                {ABOUT_EMERGENCY_NOTE.split('998')[1]}
+              </p>
+            </div>
           </div>
 
           <motion.div

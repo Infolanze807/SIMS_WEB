@@ -17,7 +17,7 @@ SIMS brings DHA-approved medical care directly to patients across Dubai. Service
 - [Doctor On Call](https://www.simshomehealthcare.ae/services/doctor-on-call): 24/7 DHA-certified doctor visits at home, hotel, or office
 - [Doctor at Home](https://www.simshomehealthcare.ae/services/doctor-at-home): Personalized medical care at your doorstep
 - [Doctor at Hotel](https://www.simshomehealthcare.ae/services/doctor-at-hotel): Discreet medical care for hotel guests in Dubai
-- [Home Visit Doctor](https://www.simshomehealthcare.ae/services/home-visit-doctor): On-demand physician home visits across Dubai
+- [Home Visit Doctor](https://www.simshomehealthcare.ae/services/doctor-at-home): On-demand physician home visits across Dubai
 
 ## Lab tests at home
 

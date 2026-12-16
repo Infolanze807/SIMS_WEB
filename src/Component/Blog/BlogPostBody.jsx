@@ -142,8 +142,8 @@ const BlogPostBody = ({ sections = [] }) => {
         if (section.type === 'table') {
           return (
             <AnimatedSection key={index} index={index}>
-              <div className="overflow-hidden rounded-[28px] border border-slate-100">
-                <table className="w-full text-left text-sm">
+              <div className="overflow-x-auto rounded-[28px] border border-slate-100">
+                <table className="w-full min-w-[640px] text-left text-sm">
                   <thead className="bg-brand-dark text-white">
                     <tr>
                       {section.headers.map((header) => (
