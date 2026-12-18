@@ -92,7 +92,7 @@ const services = blocks('servicesCatalog.js', 'category:').map((block) => ({
   slug: field(block, 'slug'),
   title: field(block, 'title'),
   description: field(block, 'description'),
-})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home' && service.slug !== 'home-visit-doctor');
+})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home');
 
 const areas = blocks('doctorOnCallAreas.js', 'metaTitle:').map((block) => ({
   slug: field(block, 'slug'),

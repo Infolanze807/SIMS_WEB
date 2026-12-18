@@ -52,8 +52,6 @@
         { "source": "/flu-vaccination-at-home/", "destination": "/services/flu-vaccination-at-home-in-dubai", "statusCode": 301 },
         { "source": "/pediatrician-at-home", "destination": "/services/pediatrician-at-home", "statusCode": 301 },
         { "source": "/pediatrician-at-home/", "destination": "/services/pediatrician-at-home", "statusCode": 301 },
-        { "source": "/services/home-visit-doctor", "destination": "/services/doctor-at-home", "statusCode": 301 },
-        { "source": "/services/home-visit-doctor/", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/Home", "destination": "/", "statusCode": 301 },
         { "source": "/Home/", "destination": "/", "statusCode": 301 },
         { "source": "/services/", "destination": "/services", "statusCode": 301 },
