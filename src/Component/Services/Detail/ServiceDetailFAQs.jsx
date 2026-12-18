@@ -1,8 +1,11 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import AnimateInView, { fadeUp } from '../AnimateInView';
+
+// Questions are shown without their "1." numbering so the visible text matches the FAQPage schema.
+const faqQuestionText = (question) => String(question).replace(/^\d+\.\s*/, '');
 
 const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -39,12 +42,13 @@ const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
                 <button
                   type="button"
                   onClick={() => setActiveIndex(isOpen ? null : index)}
+                  aria-expanded={isOpen}
                   className="flex w-full items-center justify-between gap-4 p-6 text-left"
                 >
                   <span
                     className={`text-sm font-black text-brand-dark sm:text-base ${isOpen ? 'text-brand-accent' : ''}`}
                   >
-                    {item.question}
+                    {faqQuestionText(item.question)}
                   </span>
                   <div
                     className={`shrink-0 rounded-full p-2 ${isOpen ? 'bg-brand-accent text-white' : 'bg-slate-100 text-slate-400'}`}
@@ -53,15 +57,13 @@ const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
                   </div>
                 </button>
 
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                      className="overflow-hidden"
-                    >
+                {/* Every answer stays in the HTML (the FAQPage schema mirrors them); closed ones are collapsed with CSS. */}
+                <div
+                  className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                    isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                  }`}
+                >
+                    <div className="overflow-hidden">
                       <p className="whitespace-pre-line px-6 pb-6 text-sm leading-relaxed text-slate-500">
                         {item.answerParts
                           ? item.answerParts.map((part, partIndex) =>
@@ -90,9 +92,8 @@ const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
                             )
                           : item.answer}
                       </p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                    </div>
+                </div>
               </motion.div>
             );
           })}

@@ -517,7 +517,7 @@ export const MANUAL_OVERRIDES = {
   'nipt-test-at-home': {
     hero: {
       eyebrow: 'Available 24/7 Support',
-      headline: 'Book Your NIPT Test Near Me – Fast, Private & DHA-Certified',
+      headline: 'NIPT Test at Home in Dubai – Fast, Private & DHA-Certified',
       subheadline: 'Non-Invasive Prenatal Testing with Comfort, Accuracy & Privacy',
       bullets: [
         'Book your NIPT test from home, hotel, or office with results delivered securely.',
@@ -1335,7 +1335,7 @@ export const MANUAL_OVERRIDES = {
   'hormones-lab-test': {
     hero: {
       eyebrow: 'Available 24/7 Support',
-      headline: 'Hormonal Blood Test Near You – Accurate & Convenient',
+      headline: 'Hormone Blood Test at Home in Dubai – Accurate & Convenient',
       subheadline: 'Hormone Testing Made Easy, Private, and Accessible',
       bullets: [
         'Convenient hormone testing at your home, office, or hotel—get digital results within 24–48 hours.',
@@ -3577,7 +3577,7 @@ export const MANUAL_OVERRIDES = {
   'dressing-care-at-home': {
     hero: {
       eyebrow: 'Available 24/7 Support',
-      headline: 'Expert At-Home Wound Dressing Services Near You',
+      headline: 'Wound Dressing Care at Home in Dubai by DHA-Licensed Nurses',
       subheadline: 'Safe, Sterile & Convenient Care Without Leaving Your Home',
       bullets: [
         'Book DHA-certified nurses for sterile dressing care at home—available 24/7 in Dubai.',
@@ -3766,7 +3766,7 @@ export const MANUAL_OVERRIDES = {
   'urine-catheter-management': {
     hero: {
       eyebrow: 'Available 24/7 Support',
-      headline: 'DHA-Certified Nurses for Catheter Services Near You',
+      headline: 'Urine Catheter Care at Home in Dubai by DHA-Certified Nurses',
       subheadline: 'Professional & Private Catheter Support Without Clinic Visits',
       bullets: [
         'Book licensed nurses for catheter insertion and maintenance—24/7 in Dubai',
@@ -3960,7 +3960,7 @@ export const MANUAL_OVERRIDES = {
   'medication-management': {
     hero: {
       eyebrow: 'Available 24/7 Support',
-      headline: '24/7 At-Home Medication Assistance Near You',
+      headline: 'Medication Management at Home in Dubai – 24/7 Nurse Support',
       subheadline: 'Helping You Stay on Track With Medications—Safely at Home',
       bullets: [
         'Get expert help with medication schedules, dosage, and reminders at home',

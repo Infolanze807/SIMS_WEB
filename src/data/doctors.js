@@ -15,8 +15,6 @@ export const DOCTORS = [
     clinicalFocus:
       'Clinical governance, DHA regulatory compliance, quality assurance, patient safety standards, and mobile care protocols.',
     dhaLicense: '68816393-002',
-    rating: '5.0',
-    reviewsCount: 188,
   },
   {
     id: 'sayeda-marsha',
@@ -28,8 +26,6 @@ export const DOCTORS = [
     clinicalFocus:
       'Acute adult and pediatric medical consultations, fever and infection management, chronic disease monitoring, and urgent non-emergency home/hotel visits.',
     dhaLicense: '20210786-004',
-    rating: '4.9',
-    reviewsCount: 96,
   },
   {
     id: 'dr-mamoona-fatima',
@@ -41,8 +37,6 @@ export const DOCTORS = [
     clinicalFocus:
       'Post-operative rehabilitation, musculoskeletal pain therapy, sports injury recovery, physical therapy protocols, and active aging mobility care.',
     dhaLicense: '11035623-003',
-    rating: '4.9',
-    reviewsCount: 142,
   },
   {
     id: 'rina-rathod',
@@ -54,8 +48,6 @@ export const DOCTORS = [
     clinicalFocus:
       'Post-surgical wound dressing and nursing, IV therapy administration, vital monitoring, and long-term elderly patient support.',
     dhaLicense: '38268146-004',
-    rating: '4.8',
-    reviewsCount: 215,
   },
   {
     id: 'vivek-nayi',
@@ -67,8 +59,6 @@ export const DOCTORS = [
     clinicalFocus:
       'Mobile blood and laboratory diagnostic sample collection, prescribed injections, IV therapy administration, cold-chain transport integrity, and acute home nursing.',
     dhaLicense: '13794332-003',
-    rating: '4.9',
-    reviewsCount: 110,
   },
 ];
 

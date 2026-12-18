@@ -52,4 +52,15 @@ export const FACTS = {
   },
 };
 
+// Which confirmed starting price belongs to which service page. Services not listed here have
+// no confirmed public price: their pages say "price on enquiry" and their schema has no Offer.
+const SERVICE_PRICE_KEYS = {
+  'doctor-on-call': 'doctorVisitFrom',
+  'physiotherapy-at-home': 'physioBasic',
+  'std-test-at-home': 'stdTestFrom',
+  'iv-therapies': 'ivDripFrom',
+};
+
+export const servicePriceFrom = (slug) => FACTS.prices[SERVICE_PRICE_KEYS[slug]] ?? null;
+
 export const aed = (amount) => `AED ${amount.toLocaleString('en-US')}`;

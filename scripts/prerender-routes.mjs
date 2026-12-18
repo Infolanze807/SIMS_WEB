@@ -290,26 +290,6 @@ const routes = [
   })),
 ];
 
-const doctorOnCallPage = routes.find((page) => page.path === '/services/doctor-on-call');
-if (doctorOnCallPage) {
-  doctorOnCallPage.title = 'Doctor on Call Dubai: 24/7 Urgent Home Visits - SIMS';
-  doctorOnCallPage.description =
-    'Need a doctor tonight? SIMS sends a DHA-licensed doctor on call to your Dubai home, hotel or office, 24/7. Call or WhatsApp now.';
-  doctorOnCallPage.h1 = 'Doctor on Call in Dubai: 24/7 Urgent Non-Emergency Visits';
-  doctorOnCallPage.body = crawl(
-    doctorOnCallPage.h1,
-    'If you or a family member is unwell at night, at the weekend or on a public holiday, SIMS can send a DHA-licensed doctor to your home, hotel or office in Dubai. Call or WhatsApp +971 52 523 1028. Doctor on call visits are for non-emergency illness; for chest pain, severe breathing difficulty or loss of consciousness call 998.',
-    [
-      { href: '/services/doctor-at-hotel', title: 'doctor at hotel' },
-      { href: '/services/lab-test-at-home', title: 'home blood tests' },
-      {
-        href: '/blog/doctor-on-call-in-dubai-fast-reliable-healthcare-at-your-doorstep',
-        title: 'how doctor on call works in Dubai',
-      },
-      { href: '/contact', title: 'call or WhatsApp us' },
-    ],
-  );
-}
 
 // Render each route with the real app. The values <Seo> reported win over the defaults above,
 // so the <head> always matches the page's own title, description and schema.
@@ -392,6 +372,47 @@ const thinPages = [homePage, ...routes].filter((page) => page.wordCount < 150 ||
 thinPages.forEach((page) => console.error(`thin page: ${page.path} (${page.wordCount} words, ${page.linkCount} links)`));
 checks.push([thinPages.length === 0, `pages with full content and links (${thinPages.length} thin)`]);
 const wordCounts = [homePage, ...routes].map((page) => page.wordCount).sort((a, b) => a - b);
+
+// Structured data must match what the page shows.
+const decode = (text) =>
+  text
+    .replace(/&amp;/g, '&')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ');
+const normalize = (text) => decode(String(text)).replace(/\s+/g, ' ').trim();
+const visibleText = (html) => normalize(html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' '));
+const schemaProblems = [];
+for (const page of [homePage, ...routes]) {
+  const nodes = page.jsonLd?.['@graph'] || (page.jsonLd ? [page.jsonLd] : []);
+  const text = visibleText(page.body);
+  const textNoSpace = text.replace(/\s/g, '');
+  for (const node of nodes) {
+    if (node['@type'] === 'FAQPage') {
+      for (const item of node.mainEntity) {
+        // Compare without spaces: the HTML splits answers into linked parts.
+        for (const value of [item.name, item.acceptedAnswer.text]) {
+          if (!textNoSpace.includes(normalize(value).replace(/\s/g, ''))) {
+            schemaProblems.push(`${page.path}: FAQ text not visible: "${normalize(value).slice(0, 70)}"`);
+          }
+        }
+      }
+    }
+    const price = node.offers?.price;
+    if (node['@type'] === 'Service' && price && !text.includes(`AED ${Number(price).toLocaleString('en-US')}`)) {
+      schemaProblems.push(`${page.path}: Offer price AED ${price} is not shown on the page`);
+    }
+  }
+}
+const seenTitles = new Map();
+for (const page of [homePage, ...routes]) {
+  if (seenTitles.has(page.title)) schemaProblems.push(`duplicate title "${page.title}" on ${seenTitles.get(page.title)} and ${page.path}`);
+  seenTitles.set(page.title, page.path);
+}
+schemaProblems.forEach((problem) => console.error(`schema: ${problem}`));
+checks.push([schemaProblems.length === 0, `schema matches page (${schemaProblems.length} problems)`]);
 
 const failed = checks.filter(([ok]) => !ok).map(([, label]) => label);
 if (failed.length) {

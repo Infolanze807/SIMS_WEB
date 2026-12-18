@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Navigate } from 'react-router-dom';
 import { getServiceDetail } from '../data/serviceDetailContent';
-import { getRelatedServices } from '../data/servicesCatalog';
+import { getRelatedServices, getServiceBySlug } from '../data/servicesCatalog';
 import PageLoader from '../Component/PageLoader';
 import ServiceDetailHero from '../Component/Services/Detail/ServiceDetailHero';
 import ServiceDetailIntro from '../Component/Services/Detail/ServiceDetailIntro';
@@ -17,7 +17,8 @@ import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
 import { useSsrData } from '../ssr/SsrContext';
-import { clipText, servicePageJsonLd, SITE_NAME } from '../seo/site';
+import { clipText, servicePageJsonLd, serviceSeoTitle } from '../seo/site';
+import { servicePriceFrom } from '../seo/facts';
 
 const ServiceDetail = () => {
   const { slug } = useParams();
@@ -71,7 +72,10 @@ const ServiceDetail = () => {
   const description = clipText(
     detail.metaDescription || introText || detail.hero?.subheadline || detail.title,
   );
-  const pageTitle = detail.seoTitle || `${detail.title} | ${SITE_NAME}`;
+  // Short catalogue name ("Doctor On Call") for the title pattern, schema and breadcrumbs.
+  const serviceName = getServiceBySlug(detail.slug)?.title || detail.title;
+  const priceFrom = servicePriceFrom(detail.slug);
+  const pageTitle = serviceSeoTitle(serviceName, priceFrom);
 
   return (
     <div key={detail.slug} className="font-sans antialiased">
@@ -80,10 +84,11 @@ const ServiceDetail = () => {
         description={description}
         path={`/services/${detail.slug}`}
         jsonLd={servicePageJsonLd({
-          name: detail.title,
+          name: serviceName,
           description,
           path: `/services/${detail.slug}`,
           faqs: detail.faqs,
+          priceFrom,
         })}
       />
       <ServiceDetailHero {...detail.hero} title={detail.title} image={detail.image} />

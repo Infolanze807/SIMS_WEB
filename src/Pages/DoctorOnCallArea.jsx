@@ -43,7 +43,8 @@ const Faq = ({ item, open, onToggle }) => (
         {open ? <FaMinus size={12} /> : <FaPlus size={12} />}
       </span>
     </button>
-    {open && <p className="px-6 pb-6 text-sm leading-relaxed text-slate-600">{item.answer}</p>}
+    {/* Every answer stays in the HTML (the FAQPage schema mirrors them); closed ones are hidden with CSS. */}
+    <p className={`px-6 pb-6 text-sm leading-relaxed text-slate-600 ${open ? '' : 'hidden'}`}>{item.answer}</p>
   </div>
 );
 
@@ -61,7 +62,17 @@ const DoctorOnCallArea = ({ slug }) => {
         title={area.metaTitle}
         description={area.metaDescription}
         path={path}
-        jsonLd={servicePageJsonLd({ name: area.heading, description: area.metaDescription, path, faqs: area.faqs })}
+        jsonLd={servicePageJsonLd({
+          name: area.heading,
+          description: area.metaDescription,
+          path,
+          faqs: area.faqs,
+          breadcrumbs: [
+            { name: 'Home', path: '/' },
+            { name: 'Doctor on Call', path: '/services/doctor-on-call' },
+            { name: area.heading, path },
+          ],
+        })}
       />
 
       {/* HERO */}

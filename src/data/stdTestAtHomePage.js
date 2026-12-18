@@ -1,7 +1,7 @@
 import { FACTS, aed } from '../seo/facts.js';
 export const STD_TEST_PAGE = {
   path: '/std-test-at-home-dubai',
-  title: 'STD Test at Home Dubai | Confidential Screening | SIMS',
+  title: `STD Test at Home in Dubai | 24/7 DHA-Licensed, from ${aed(FACTS.prices.stdTestFrom)} | SIMS`,
   description:
     `Confidential STD test at home in Dubai. A DHA-licensed nurse collects your sample at home, hotel or office. Doctor-reviewed results. From ${aed(FACTS.prices.stdTestFrom)}.`,
   h1: 'STD Test at Home in Dubai: Confidential, Doctor-Reviewed Screening',

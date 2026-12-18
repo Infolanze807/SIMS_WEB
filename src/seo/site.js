@@ -73,6 +73,14 @@ const OPENING_HOURS = {
   closes: '23:59',
 };
 
+// Service page <title>: "[Service] in Dubai | 24/7 DHA-Licensed, from AED X | SIMS".
+// Without a confirmed price the differentiator is "Home Care" instead of a price.
+export const serviceSeoTitle = (name, priceFrom) => {
+  const service = String(name).replace(/\s+in Dubai$/i, '').trim();
+  const differentiator = priceFrom ? `24/7 DHA-Licensed, from AED ${priceFrom}` : '24/7 DHA-Licensed Home Care';
+  return `${service} in Dubai | ${differentiator} | SIMS`;
+};
+
 export const absoluteUrl = (path = '/') => {
   if (!path || path === '/') return `${SITE_URL}/`;
   const normalized = path.startsWith('/') ? path : `/${path}`;
@@ -225,11 +233,26 @@ export const pageJsonLd = ({ path, name, description, type = 'WebPage' }) => ({
   ],
 });
 
-export const servicePageJsonLd = ({ name, description, path, faqs = [] }) => {
+// Service (or area) page: Service + Offer (only with a confirmed price) + BreadcrumbList + FAQPage.
+// The Service's provider is the homepage LocalBusiness/MedicalBusiness, with the DHA licence.
+export const servicePageJsonLd = ({ name, description, path, faqs = [], priceFrom = null, breadcrumbs }) => {
   const graph = [
     organizationNode(),
     localBusinessNode(),
-    serviceNode({ name, description, path, serviceType: name }),
+    serviceNode({
+      name,
+      description,
+      path,
+      serviceType: name,
+      offer: priceFrom ? { price: priceFrom, description: `From AED ${priceFrom}` } : undefined,
+    }),
+    breadcrumbNode(
+      breadcrumbs || [
+        { name: 'Home', path: '/' },
+        { name: 'Services', path: '/services' },
+        { name, path },
+      ],
+    ),
   ];
 
   const questions = faqs.filter((item) => item?.question && item?.answer);
