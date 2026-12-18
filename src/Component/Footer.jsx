@@ -66,6 +66,7 @@ const AI_ASSIST_LINKS = [
 const quickLinks = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
+  { label: 'Our Team', to: '/team' },
   { label: 'Our Services', to: '/services' },
   { label: 'Contact Us', to: '/contact' },
   { label: 'Blog', to: '/blog' },
@@ -435,6 +436,9 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className="relative border-t border-white/10">
           <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-5 text-center text-xs text-white/50 sm:flex-row lg:px-10">
+            <p className="mb-2 text-xs font-bold text-red-300">
+              For medical emergencies, call 998. SIMS home visits are for non-emergency care.
+            </p>
             <p>
               © 2026 SIMS Home Healthcare | Licensed by Dubai Health Authority (DHA), License No. {DHA_LICENSE_NO} | All Rights
               Reserved

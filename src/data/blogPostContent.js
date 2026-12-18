@@ -2379,7 +2379,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Our 24/7 doctor service in Dubai means you can call a doctor in Dubai the same day and have someone with you within 30 minutes, any day of the week.',
+          'Our 24/7 doctor service in Dubai means you can call a doctor in Dubai the same day and have someone with you within 30–45 minutes, any day of the week.',
         ],
       },
       { type: 'heading', level: 2, text: '3. Dehydration' },
@@ -2574,7 +2574,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Our doctors aim to reach you within 30 minutes of your call, fully equipped to diagnose, treat, and prescribe on the spot.',
+          'Our doctors aim to reach you within 30–45 minutes of your call, fully equipped to diagnose, treat, and prescribe on the spot.',
         ],
       },
     ],
@@ -2597,7 +2597,7 @@ export const BLOG_POST_CONTENT = {
       {
         question: 'How quickly can a doctor reach my home in Dubai?',
         answer:
-          'SIMS doctors aim to arrive within 30 minutes anywhere in Dubai. Our 24/7 doctor service operates every day of the year, including public holidays and weekends.',
+          'SIMS doctors aim to arrive within 30–45 minutes anywhere in Dubai. Our 24/7 doctor service operates every day of the year, including public holidays and weekends.',
       },
     ],
   },

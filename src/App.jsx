@@ -15,6 +15,8 @@ const DoctorOnCallArea = lazy(() => import('./Pages/DoctorOnCallArea'));
 const StdTestAtHomeDubai = lazy(() => import('./Pages/StdTestAtHomeDubai'));
 const Blog = lazy(() => import('./Pages/Blog'));
 const BlogPost = lazy(() => import('./Pages/BlogPost'));
+const Team = lazy(() => import('./Pages/Team'));
+const TeamMember = lazy(() => import('./Pages/TeamMember'));
 const Legal = lazy(() => import('./Pages/Legal'));
 const Footer = lazy(() => import('./Component/Footer'));
 const ChatBot = lazy(() => import('./Component/ChatBot/ChatBot'));
@@ -85,6 +87,8 @@ export const AppLayout = () => {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
+              <Route path="/team" element={<Team />} />
+              <Route path="/team/:id" element={<TeamMember />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/services" element={<Service />} />
               <Route path="/services/:slug" element={<ServiceDetail />} />

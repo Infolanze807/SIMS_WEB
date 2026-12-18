@@ -23,7 +23,7 @@ Doctor arrival:  ${FACTS.doctorArrival}
 
 Stats (pending verification)
   Medical staff:  ${FACTS.stats.medicalStaff}
-  Years in UAE:   ${FACTS.stats.yearsInUAE}
+  Experience:     ${FACTS.stats.staffExperience}
   Patients:       ${FACTS.stats.patientsServed}
 
 Prices

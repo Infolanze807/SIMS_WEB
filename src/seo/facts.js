@@ -32,12 +32,12 @@ export const FACTS = {
   // Typical doctor arrival time after booking
   doctorArrival: '30–45 minutes',
 
-  // Company stats shown on every service page.
-  // PENDING VERIFICATION: the doctoroncall subdomain claims 13K+ patients and 11+ years,
-  // which conflicts with these. Confirm the real figures with the client before launch.
+  // Company stats shown on every service page. Client confirmed (sheet, 18 Dec 2026): no
+  // years figure; show "DHA Certified Staff Experienced in Home Healthcare" instead.
+  // PENDING VERIFICATION: medicalStaff and patientsServed.
   stats: {
     medicalStaff: '30+',
-    yearsInUAE: '10+',
+    staffExperience: 'DHA Certified Staff Experienced in Home Healthcare',
     patientsServed: '1K+',
   },
 

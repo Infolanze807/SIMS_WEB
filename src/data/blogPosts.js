@@ -46,7 +46,7 @@ export const BLOG_POSTS = [
     title: 'Physiotherapy at Home in Dubai: Overcoming Recovery Challenges with Focused Care',
     metaTitle: 'Physiotherapy at Home in Dubai: Focused Recovery | SIMS',
     blogNumber: '12',
-    author: 'Mamoona Fatima, Senior Physiotherapist',
+    author: 'Dr. Mamoona Fatima',
     date: 'December 10, 2026',
     day: '10',
     month: 'Dec',
@@ -63,7 +63,7 @@ export const BLOG_POSTS = [
     slug: 'doctor-on-call-iv-therapy-lab-tests-dubai-hotels',
     title:
       '24/7 Doctor on Call, IV Drip Therapy & At-Home Lab Tests for Dubai Hotel Guests',
-    metaTitle: 'Hotel Doctor, IV Therapy & Lab Tests Dubai | SIMS Healthcare',
+    metaTitle: 'Hotel Doctor, IV Therapy & Lab Tests Dubai | SIMS Home Healthcare',
     blogNumber: '11',
     author: 'Dr. Syeda Marsha Noor',
     date: 'December 2, 2026',

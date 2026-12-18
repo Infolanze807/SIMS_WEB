@@ -1,3 +1,4 @@
+import { getDoctorByLicense, teamPath } from '../../data/doctors';
 import { Link } from 'react-router-dom';
 import {
   ABOUT_CLINICIANS,
@@ -58,16 +59,18 @@ const AboutTrust = () => (
           {ABOUT_CLINICIANS.map((person) => (
             <li key={person.license} className="flex flex-col gap-0.5 border-b border-slate-100 pb-3 last:border-0 last:pb-0 sm:flex-row sm:items-baseline sm:justify-between">
               <span>
-                <span className="font-bold text-brand-dark">{person.name}</span>
+                <Link to={teamPath(getDoctorByLicense(person.license)?.id || '')} className="font-bold text-brand-dark hover:text-brand-accent">
+                  {person.name}
+                </Link>
                 <span className="text-slate-500"> — {person.role}</span>
               </span>
               <span className="text-xs font-semibold tracking-wide text-slate-500">DHA {person.license}</span>
             </li>
           ))}
         </ul>
-        <a href="#clinical-team" className="mt-4 inline-flex text-sm font-bold text-brand-dark underline decoration-brand-accent underline-offset-4">
+        <Link to="/team" className="mt-4 inline-flex text-sm font-bold text-brand-dark underline decoration-brand-accent underline-offset-4">
           Clinician profiles
-        </a>
+        </Link>
       </article>
 
       <article className="rounded-[28px] border border-slate-200 bg-white p-6 shadow-[0_14px_40px_rgba(0,61,77,0.04)]">

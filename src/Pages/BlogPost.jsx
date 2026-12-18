@@ -9,8 +9,13 @@ import BlogPostNav from '../Component/Blog/BlogPostNav';
 import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
+import { getDoctorByName, MEDICAL_REVIEWER, teamPath } from '../data/doctors';
 import { useSsrData } from '../ssr/SsrContext';
 import { blogPostingJsonLd, clipText, sectionsToPlainText, SITE_NAME } from '../seo/site';
+
+// The profile details the BlogPosting schema needs for an author or reviewer.
+const clinicianRef = (doctor) =>
+  doctor ? { name: doctor.name, specialty: doctor.specialty, dhaLicense: doctor.dhaLicense, path: teamPath(doctor.id) } : undefined;
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -68,6 +73,8 @@ const BlogPost = () => {
           articleBody,
           description,
           faqs: content.faqs,
+          author: clinicianRef(getDoctorByName(post.author)),
+          reviewer: clinicianRef(MEDICAL_REVIEWER),
         })}
       />
       <BlogPostHero post={post} />

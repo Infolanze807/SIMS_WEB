@@ -5,6 +5,7 @@ import {
   FaParking, FaCheck, FaExclamationTriangle, FaPlus, FaMinus, FaArrowRight, FaMapMarkerAlt, FaChevronRight, FaHome, FaMapMarkedAlt, FaTimes,
 } from 'react-icons/fa';
 import Seo from '../Component/Seo';
+import MedicalReview from '../Component/MedicalReview';
 import AnimateInView from '../Component/Services/AnimateInView';
 import {
   getAreaBySlug, doctorOnCallAreas, areaPath, TREATS,
@@ -287,6 +288,7 @@ const DoctorOnCallArea = ({ slug }) => {
           </address>
         </div>
       </section>
+      <MedicalReview serviceSlug="doctor-on-call" className="py-10" />
     </div>
   );
 };

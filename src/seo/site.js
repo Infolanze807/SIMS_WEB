@@ -273,6 +273,49 @@ export const servicePageJsonLd = ({ name, description, path, faqs = [], priceFro
   return { '@context': 'https://schema.org', '@graph': graph };
 };
 
+// Clinician profile (Task 13): a Person with their DHA professional licence, working for SIMS.
+// Doctors (named "Dr.") are also typed Physician.
+export const clinicianNode = (doctor, path) => ({
+  '@type': /^Dr\.\s/.test(doctor.name) ? ['Person', 'Physician'] : 'Person',
+  '@id': `${absoluteUrl(path)}#person`,
+  name: doctor.name,
+  jobTitle: doctor.specialty,
+  url: absoluteUrl(path),
+  ...(doctor.image ? { image: absoluteUrl(doctor.image) } : {}),
+  knowsLanguage: doctor.languages,
+  description: doctor.clinicalFocus,
+  hasCredential: {
+    '@type': 'EducationalOccupationalCredential',
+    credentialCategory: 'license',
+    name: `DHA Professional License No. ${doctor.dhaLicense}`,
+    identifier: doctor.dhaLicense,
+    recognizedBy: { '@type': 'GovernmentOrganization', name: 'Dubai Health Authority', url: 'https://www.dha.gov.ae/' },
+  },
+  worksFor: { '@id': BUSINESS_ID },
+});
+
+export const teamPageJsonLd = ({ path, name, description, doctors, teamPathFor }) => {
+  const page = pageJsonLd({ path, name, description, type: 'AboutPage' });
+  page['@graph'].push(...doctors.map((doctor) => clinicianNode(doctor, teamPathFor(doctor.id))));
+  page['@graph'].push(breadcrumbNode([{ name: 'Home', path: '/' }, { name: 'Our Team', path: '/team' }]));
+  return page;
+};
+
+export const clinicianPageJsonLd = ({ doctor, path, description }) => {
+  const page = pageJsonLd({ path, name: doctor.name, description, type: 'ProfilePage' });
+  const person = clinicianNode(doctor, path);
+  page['@graph'][2].mainEntity = { '@id': person['@id'] };
+  page['@graph'].push(person);
+  page['@graph'].push(
+    breadcrumbNode([
+      { name: 'Home', path: '/' },
+      { name: 'Our Team', path: '/team' },
+      { name: doctor.name, path },
+    ]),
+  );
+  return page;
+};
+
 export const breadcrumbNode = (items = []) => ({
   '@type': 'BreadcrumbList',
   itemListElement: items.map((item, index) => ({
@@ -383,7 +426,8 @@ export const blogIndexJsonLd = (posts = []) => {
   return page;
 };
 
-export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs = [] }) => {
+// author / reviewer: { name, specialty, dhaLicense, path } of the clinician profiles, when known.
+export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs = [], author, reviewer }) => {
   const published = post.date ? new Date(post.date) : null;
   const datePublished =
     published && !Number.isNaN(published.getTime()) ? published.toISOString() : undefined;
@@ -399,17 +443,20 @@ export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs =
       description,
       articleBody,
       datePublished,
-      author: {
-        '@type': 'Person',
-        name: post.author || 'SIMS Home Healthcare',
-        ...(post.authorCredential ? { jobTitle: post.authorCredential } : {}),
-      },
-      ...(post.reviewer
+      // No separate edit date is recorded, so the post is last modified when published.
+      dateModified: datePublished,
+      author: author
+        ? { '@id': `${absoluteUrl(author.path)}#person`, '@type': 'Person', name: author.name, jobTitle: author.specialty, url: absoluteUrl(author.path) }
+        : { '@type': 'Person', name: post.author || 'SIMS Home Healthcare' },
+      ...(reviewer
         ? {
             reviewedBy: {
+              '@id': `${absoluteUrl(reviewer.path)}#person`,
               '@type': 'Person',
-              name: post.reviewer,
-              ...(post.reviewerCredential ? { jobTitle: post.reviewerCredential } : {}),
+              name: reviewer.name,
+              jobTitle: reviewer.specialty,
+              url: absoluteUrl(reviewer.path),
+              identifier: reviewer.dhaLicense,
             },
           }
         : {}),

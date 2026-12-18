@@ -18,6 +18,7 @@ import ServiceDetailRelated from '../Component/Services/Detail/ServiceDetailRela
 import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
+import MedicalReview from '../Component/MedicalReview';
 import { useSsrData } from '../ssr/SsrContext';
 import { clipText, servicePageJsonLd, serviceSeoTitle } from '../seo/site';
 import { servicePriceFrom } from '../seo/facts';
@@ -124,6 +125,7 @@ const ServiceDetail = () => {
         />
         {detail.slug === 'doctor-on-call' && <DoctorOnCallAreasSection />}
       <ServiceDetailFAQs title={detail.faqsTitle} faqs={detail.faqs} />
+      <MedicalReview serviceSlug={detail.slug} className="py-10" />
       {detail.cta && (
         <div className="pb-20">
           <ServiceDetailCTA {...detail.cta} />

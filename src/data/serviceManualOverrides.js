@@ -1718,7 +1718,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access DHA Certified Allergy & Food Intolerance Testing Anytime 24/7, 365 Days a Year, Including Public Holidays!',
       description:
-        'Book hassle-free allergy and food intolerance testing at home within 30 minutes. At SIMS, our DHA-certified professionals ensure safe sample collection, hygienic procedures, and complete privacy. From food allergen panels to intolerance screening, we deliver reliable reports directly to you—trusted, convenient, and stress-free.',
+        'Book hassle-free allergy and food intolerance testing at home within 30–45 minutes. At SIMS, our DHA-certified professionals ensure safe sample collection, hygienic procedures, and complete privacy. From food allergen panels to intolerance screening, we deliver reliable reports directly to you—trusted, convenient, and stress-free.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Allergy & Food Intolerance Test at Home – Frequently Asked Questions',
@@ -4152,7 +4152,7 @@ export const MANUAL_OVERRIDES = {
   'iv-therapies': {
     title: 'IV Therapy at Home in Dubai: 24/7 Fast Hydration & Wellness',
     metaDescription:
-      'Book 24/7 IV therapy at home in Dubai. DHA-licensed nurses deliver fast hydration, immunity & energy vitamin drips to your home or hotel in 30 mins.',
+      'Book 24/7 IV therapy at home in Dubai. DHA-licensed nurses deliver fast hydration, immunity & energy vitamin drips to your home or hotel in 30–45 mins.',
     hero: {
       eyebrow: 'Available 24/7 Support',
       headline: 'IV Therapy at Home in Dubai: 24/7 Fast Hydration & Wellness',
@@ -4847,7 +4847,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access DHA Certified Pediatrician at Home Anytime 24/7, 365 Days a Year, Including Public Holidays! –',
       description:
-        'Book a pediatrician home visit within 30 minutes for expert child care. At SIMS, our DHA-certified pediatricians provide safe, compassionate, and professional medical attention for infants, toddlers, and children in the comfort of your home. From checkups and vaccinations to illness care and growth assessments, we ensure your child’s health is in trusted hands. Choose SIMS for reliable, family-focused pediatric care without the stress of hospital visits.',
+        'Book a pediatrician home visit within 30–45 minutes for expert child care. At SIMS, our DHA-certified pediatricians provide safe, compassionate, and professional medical attention for infants, toddlers, and children in the comfort of your home. From checkups and vaccinations to illness care and growth assessments, we ensure your child’s health is in trusted hands. Choose SIMS for reliable, family-focused pediatric care without the stress of hospital visits.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Pediatrician at Home Frequently Asked Questions',
@@ -5638,7 +5638,7 @@ export const MANUAL_OVERRIDES = {
     cta: {
       title: 'Get Covid PCR Tests at Home—Fast, Accurate & Available 24/7, Even on Holidays!',
       description:
-        'Book now and get tested at home within 30 minutes—because your health can’t wait. At SIMS, we ensure fast, reliable, and DHA-approved Covid PCR testing at your doorstep—anytime you need it. Whether you’re traveling, feeling unwell, or need clearance for work, our licensed nurses come equipped to collect your sample safely and efficiently. No queues, no exposure—just trusted results delivered on time, in the comfort of your home.',
+        'Book now and get tested at home within 30–45 minutes—because your health can’t wait. At SIMS, we ensure fast, reliable, and DHA-approved Covid PCR testing at your doorstep—anytime you need it. Whether you’re traveling, feeling unwell, or need clearance for work, our licensed nurses come equipped to collect your sample safely and efficiently. No queues, no exposure—just trusted results delivered on time, in the comfort of your home.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Covid PCR Test at Home Frequently Asked Questions',
@@ -5788,7 +5788,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access DHA Certified Flu Vaccination Anytime 24/7, 365 Days a Year, Including Public Holidays!',
       description:
-        'Book now and get a flu shot at home within 30 minutes—because your protection shouldn’t wait. At SIMS, we believe prevention is the first step to wellness. Our DHA-certified nurses are available across Dubai to deliver safe, hygienic flu vaccinations right to your doorstep. Whether it’s for your kids, parents, or the entire family, trust SIMS for fast, expert care in the comfort of your home.',
+        'Book now and get a flu shot at home within 30–45 minutes—because your protection shouldn’t wait. At SIMS, we believe prevention is the first step to wellness. Our DHA-certified nurses are available across Dubai to deliver safe, hygienic flu vaccinations right to your doorstep. Whether it’s for your kids, parents, or the entire family, trust SIMS for fast, expert care in the comfort of your home.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Flu Vaccination at Home Frequently Asked Questions',
@@ -5937,7 +5937,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access DHA Certified Health Checkups Anytime 24/7, 365 Days a Year, Including Public Holidays!',
       description:
-        'Book your complete health checkup at home within 30 minutes for fast, reliable care. At SIMS, we bring expert lab testing, doctor consultations, and wellness screenings right to your doorstep. Our DHA-certified team ensures safe, hygienic, and accurate health checkups tailored for you and your family. Whether routine monitoring or preventive care, trust SIMS for convenience, privacy, and expert medical support at home.',
+        'Book your complete health checkup at home within 30–45 minutes for fast, reliable care. At SIMS, we bring expert lab testing, doctor consultations, and wellness screenings right to your doorstep. Our DHA-certified team ensures safe, hygienic, and accurate health checkups tailored for you and your family. Whether routine monitoring or preventive care, trust SIMS for convenience, privacy, and expert medical support at home.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Health Checkup at Home Frequently Asked Questions',
@@ -6084,7 +6084,7 @@ export const MANUAL_OVERRIDES = {
     cta: {
       title: 'Get Injection Services at Home—Safe, Professional & Available 24/7, Even on Holidays!',
       description:
-        'Book now and receive your injection at home within 30 minutes—because your health shouldn’t be on hold. At SIMS, we deliver fast, reliable, and DHA-approved injection services right to your doorstep—whenever you need them. Whether it’s antibiotics, insulin, vitamins, or doctor-prescribed treatments, our licensed nurses ensure safe, hygienic, and professional care at home. No clinic visits, no waiting—just expert care in the comfort of your home.',
+        'Book now and receive your injection at home within 30–45 minutes—because your health shouldn’t be on hold. At SIMS, we deliver fast, reliable, and DHA-approved injection services right to your doorstep—whenever you need them. Whether it’s antibiotics, insulin, vitamins, or doctor-prescribed treatments, our licensed nurses ensure safe, hygienic, and professional care at home. No clinic visits, no waiting—just expert care in the comfort of your home.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Injection Service Frequently Asked Questions',

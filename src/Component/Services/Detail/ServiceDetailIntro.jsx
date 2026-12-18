@@ -55,7 +55,7 @@ const ServiceDetailIntro = ({ eyebrow = 'About This Service', title, paragraphs 
         >
           {[
             { label: 'Medical Staff', value: FACTS.stats.medicalStaff },
-            { label: 'UAE Experience', value: `${FACTS.stats.yearsInUAE} Yrs` },
+            { label: 'Experienced in Home Healthcare', value: 'DHA Certified Staff' },
             { label: 'Patients Covered', value: FACTS.stats.patientsServed },
           ].map((stat) => (
             <motion.div

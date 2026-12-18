@@ -1,5 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { FaCertificate, FaUserMd } from 'react-icons/fa';
+import { teamPath } from '../data/doctors';
 
 const getInitials = (name = '') =>
   name
@@ -78,7 +80,7 @@ const DoctorCard = ({ doctor }) => (
             {doctor.specialty}
           </span>
           <h3 className="text-xl font-bold tracking-tight text-brand-dark transition-colors duration-300 group-hover:text-brand-accent">
-            {doctor.name}
+            <Link to={teamPath(doctor.id)}>{doctor.name}</Link>
           </h3>
         </div>
         <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-accent/8 text-brand-accent shadow-sm transition-all duration-500 group-hover:bg-brand-accent group-hover:text-white">

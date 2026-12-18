@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { FaChevronRight, FaPhoneAlt, FaWhatsapp, FaShieldAlt, FaUserMd, FaMapMarkerAlt, FaClock, FaStar } from 'react-icons/fa';
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
 import Seo from '../Component/Seo';
+import MedicalReview from '../Component/MedicalReview';
 import { useSsrData } from '../ssr/SsrContext';
 import StdTestGuide from '../Component/StdTest/StdTestGuide';
 import { getServiceDetail } from '../data/serviceDetailContent';
@@ -326,6 +327,7 @@ const StdTestAtHomeDubai = () => {
       </section>
 
       <StdTestGuide whatsapp={WHATSAPP} phoneTel={PHONE_TEL} />
+      <MedicalReview serviceSlug="lab-test-at-home" className="py-10" />
     </div>
   );
 };

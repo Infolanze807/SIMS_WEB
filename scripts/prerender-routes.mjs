@@ -106,6 +106,12 @@ const areas = blocks('doctorOnCallAreas.js', 'metaTitle:').map((block) => ({
   heading: field(block, 'heading'),
 })).filter((area) => area.slug && area.metaTitle);
 
+// Clinician profiles (/team/:id); <Seo> on each page supplies the real title and schema.
+const clinicians = blocks('doctors.js', 'dhaLicense:').map((block) => ({
+  id: field(block, 'id'),
+  name: field(block, 'name'),
+})).filter((doctor) => doctor.id && doctor.name);
+
 const crawl = (h1, intro, items = []) => {
   const list = items
     .map(
@@ -280,6 +286,14 @@ const routes = [
     description: area.metaDescription,
     h1: area.heading || area.metaTitle,
     body: crawl(area.heading || area.metaTitle, area.metaDescription),
+  })),
+  { path: '/team', title: `Our Team | ${SITE_NAME}`, description: 'Our DHA-licensed clinicians.', h1: 'Our Team', body: '' },
+  ...clinicians.map((doctor) => ({
+    path: `/team/${doctor.id}`,
+    title: `${doctor.name} | ${SITE_NAME}`,
+    description: doctor.name,
+    h1: doctor.name,
+    body: '',
   })),
   ...Object.entries(LEGAL_PAGES).map(([slug, page]) => ({
     path: `/legal/${slug}`,

@@ -162,7 +162,7 @@ const HomeVisitDoctors = () => {
                 <p className="text-[10px] font-bold uppercase tracking-wider text-slate-300">
                   Average response
                 </p>
-                <p className="text-sm font-black text-[#003d4d]">Within 30 minutes</p>
+                <p className="text-sm font-black text-[#003d4d]">Within 30–45 minutes</p>
               </div>
             </div> */}
           </div>

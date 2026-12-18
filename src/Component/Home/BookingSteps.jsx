@@ -17,7 +17,7 @@ const STEPS_DATA = [
   {
     stepNumber: "02",
     title: "Medical Experts at Your Door",
-    description: "A licensed DHA-certified doctor or nurse will arrive at your home, hotel, or office within 30 minutes—ready to assess and assist.",
+    description: "A licensed DHA-certified doctor or nurse will arrive at your home, hotel, or office within 30–45 minutes—ready to assess and assist.",
     icon: <FaUserMd className="text-2xl text-[#25b8a7] group-hover:text-white transition-colors duration-300" />,
     accent: "from-[#25b8a7] to-[#4fc3c0]",
     bgImage: nursingAtHomeImage

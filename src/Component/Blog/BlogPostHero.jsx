@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaUser, FaFolderOpen, FaCalendarAlt, FaComment, FaArrowLeft } from 'react-icons/fa';
+import { MEDICAL_REVIEWER, getDoctorByName, teamPath } from '../../data/doctors';
 
 const BlogPostHero = ({ post }) => {
   return (
@@ -44,7 +45,11 @@ const BlogPostHero = ({ post }) => {
               <div className="flex items-center gap-1.5">
                 <FaUser className="text-[10px] text-brand-accent-light" />
                 <span>
-                  {post.author}
+                  {getDoctorByName(post.author) ? (
+                    <Link to={teamPath(getDoctorByName(post.author).id)} className="hover:text-white">{post.author}</Link>
+                  ) : (
+                    post.author
+                  )}
                   {post.authorCredential ? `, ${post.authorCredential}` : ''}
                 </span>
               </div>
@@ -65,12 +70,12 @@ const BlogPostHero = ({ post }) => {
               </div>
             </motion.div>
 
-            {post.reviewer ? (
-              <p className="text-[11px] font-black uppercase tracking-wider text-white/70">
-                Reviewed by {post.reviewer}
-                {post.reviewerCredential ? `, ${post.reviewerCredential}` : ''}
-              </p>
-            ) : null}
+            {/* Every post is reviewed by the Medical Director before publication (medical review policy). */}
+            <p className="text-[11px] font-black uppercase tracking-wider text-white/70">
+              Medically reviewed by{' '}
+              <Link to={teamPath(MEDICAL_REVIEWER.id)} className="text-white hover:underline">{MEDICAL_REVIEWER.name}</Link>
+              , {MEDICAL_REVIEWER.specialty}, DHA licence {MEDICAL_REVIEWER.dhaLicense} · {post.date}
+            </p>
 
             <motion.h1
               className="text-3xl font-black uppercase leading-tight tracking-tight sm:text-4xl lg:text-4xl"

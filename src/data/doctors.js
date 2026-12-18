@@ -7,6 +7,9 @@ import staff05 from '../assets/Staff05.webp';
 export const DOCTORS = [
   {
     id: 'shraddha-chandegara',
+    // Services this clinician provides (from their clinical focus below); shown on their profile
+    // and used to list them on those service pages.
+    services: [],
     name: 'Shraddha Chandegara',
     specialty: 'Medical Director',
     experience: '10+ Years',
@@ -18,6 +21,9 @@ export const DOCTORS = [
   },
   {
     id: 'sayeda-marsha',
+    // Services this clinician provides (from their clinical focus below); shown on their profile
+    // and used to list them on those service pages.
+    services: ['doctor-on-call', 'doctor-at-hotel'],
     name: 'Dr. Syeda Marsha Noor',
     specialty: 'General Practitioner',
     experience: '8+ Years',
@@ -29,6 +35,9 @@ export const DOCTORS = [
   },
   {
     id: 'dr-mamoona-fatima',
+    // Services this clinician provides (from their clinical focus below); shown on their profile
+    // and used to list them on those service pages.
+    services: ['physiotherapy-at-home'],
     name: 'Dr. Mamoona Fatima',
     specialty: 'Physiotherapist',
     experience: '12+ Years',
@@ -40,6 +49,9 @@ export const DOCTORS = [
   },
   {
     id: 'rina-rathod',
+    // Services this clinician provides (from their clinical focus below); shown on their profile
+    // and used to list them on those service pages.
+    services: ['nursing-care-at-home', 'iv-therapies', 'wound-care', 'post-surgical-care'],
     name: 'Rina Rathod',
     specialty: 'DHA-Licensed Registered Nurse',
     experience: '15+ Years',
@@ -51,6 +63,9 @@ export const DOCTORS = [
   },
   {
     id: 'vivek-nayi',
+    // Services this clinician provides (from their clinical focus below); shown on their profile
+    // and used to list them on those service pages.
+    services: ['lab-test-at-home', 'injection-service-at-home', 'iv-therapies', 'nursing-care-at-home'],
     name: 'Vivek Nayi',
     specialty: 'DHA-Licensed Registered Nurse',
     experience: '9+ Years',
@@ -63,3 +78,19 @@ export const DOCTORS = [
 ];
 
 export const getDoctorById = (id) => DOCTORS.find((doctor) => doctor.id === id);
+
+export const teamPath = (id) => `/team/${id}`;
+
+export const getDoctorsForService = (slug) => DOCTORS.filter((doctor) => doctor.services.includes(slug));
+
+export const getDoctorByLicense = (license) => DOCTORS.find((doctor) => doctor.dhaLicense === license);
+
+// Clinical content is reviewed by the Medical Director before publication
+// (published policy: ABOUT_REVIEW_TEXT in aboutPageContent.js).
+export const MEDICAL_REVIEWER = getDoctorById('shraddha-chandegara');
+
+// Blog bylines use the author's name as written on the post; map it to their profile.
+export const getDoctorByName = (name = '') => {
+  const clean = (value) => value.toLowerCase().replace(/^(dr|ms|mr)\.\s*/, '').split(',')[0].trim();
+  return DOCTORS.find((doctor) => clean(doctor.name) === clean(name));
+};
