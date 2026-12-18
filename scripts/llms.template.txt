@@ -12,7 +12,12 @@ SIMS brings DHA-approved medical care directly to patients across Dubai. Service
 - Typical doctor arrival: {{doctorArrival}} after booking
 - Hours: {{hours}}
 - DHA licence: {{dhaLicense}}
-- Prices: doctor home visit from {{doctorVisitFrom}}; physiotherapy {{physioBasic}} (basic) or {{physioAdvanced}} (advanced) per session; STD test packages {{stdTestFrom}} to {{stdTestTo}}; IV drips {{ivDripFrom}}
+- Booking: call or WhatsApp {{phoneDisplay}}, 24/7
+- Not for emergencies: for a medical emergency in Dubai, call 998
+
+## Prices
+
+{{pricingList}}
 
 ## Main pages
 
@@ -20,6 +25,8 @@ SIMS brings DHA-approved medical care directly to patients across Dubai. Service
 - [About Us](https://www.simshomehealthcare.ae/about): Company background, mission, and DHA licensing
 - [Our Services](https://www.simshomehealthcare.ae/services): Full catalog of home healthcare services
 - [Contact Us](https://www.simshomehealthcare.ae/contact): Phone, email, WhatsApp, and location details
+- [Pricing](https://www.simshomehealthcare.ae/pricing): Confirmed starting prices for all services in one table
+- [Our Team](https://www.simshomehealthcare.ae/team): DHA-licensed clinicians with licence numbers
 - [Blog](https://www.simshomehealthcare.ae/blog): Health guides and tips for patients in Dubai
 
 ## Doctor services
@@ -60,15 +67,21 @@ SIMS brings DHA-approved medical care directly to patients across Dubai. Service
 - [Health Checkup at Home](https://www.simshomehealthcare.ae/services/health-checkup-at-home): Comprehensive health screening packages at your doorstep
 - [Flu Vaccination at Home](https://www.simshomehealthcare.ae/services/flu-vaccination-at-home-in-dubai): Seasonal flu vaccines administered at home in Dubai
 
+## Doctor on call by area
+
+{{areasList}}
+
+## Clinicians
+
+{{cliniciansList}}
+
+## Answers to common questions
+
+{{moneyFaqs}}
+
 ## Blog
 
-- [IV Drips at Home in Dubai](https://www.simshomehealthcare.ae/blog/iv-drip-at-home-dubai): Benefits, types, safety, and what to expect from IV therapy
-- [Home Doctor Visit Guide](https://www.simshomehealthcare.ae/blog/home-doctor-visit-dubai-step-by-step-guide): Step-by-step guide to booking a doctor home visit in Dubai
-- [Conditions Treated at Home](https://www.simshomehealthcare.ae/blog/conditions-treated-doctor-at-home-dubai): Common health problems treatable by a visiting doctor
-- [Doctor at Hotel for Tourists](https://www.simshomehealthcare.ae/blog/doctor-at-hotel-dubai-for-tourists): Fast medical help for hotel guests falling sick in Dubai
-- [Post-Surgery Rehabilitation Care](https://www.simshomehealthcare.ae/blog/post-surgery-rehabilitation-care-dubai-heal-comfortably-at-home): Recovering after surgery with at-home rehab care
-- [Lab Tests at Home Dubai](https://www.simshomehealthcare.ae/blog/lab-tests-at-home-dubai-fast-accurate-convenient): How home lab testing works in Dubai
-- [Doctor on Call in Dubai](https://www.simshomehealthcare.ae/blog/doctor-on-call-in-dubai-fast-reliable-healthcare-at-your-doorstep): Overview of doctor-on-call services at SIMS
+{{blogList}}
 
 ## Optional
 

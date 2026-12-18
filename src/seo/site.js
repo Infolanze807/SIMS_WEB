@@ -273,6 +273,20 @@ export const servicePageJsonLd = ({ name, description, path, faqs = [], priceFro
   return { '@context': 'https://schema.org', '@graph': graph };
 };
 
+// Pricing hub (Task 21): WebPage + one Service/Offer per confirmed price + BreadcrumbList + FAQPage.
+export const pricingPageJsonLd = ({ path, name, description, offers = [], faqs = [] }) => {
+  const page = pageJsonLd({ path, name, description });
+  page['@graph'].push(
+    ...offers.map((offer) =>
+      serviceNode({ name: offer.name, description: `${offer.name} in Dubai`, path: offer.path, offer: { price: offer.price, description: `From AED ${offer.price}` } }),
+    ),
+    breadcrumbNode([{ name: 'Home', path: '/' }, { name: 'Pricing', path }]),
+  );
+  const faq = faqPageNode(faqs);
+  if (faq) page['@graph'].push(faq);
+  return page;
+};
+
 // Clinician profile (Task 13): a Person with their DHA professional licence, working for SIMS.
 // Doctors (named "Dr.") are also typed Physician.
 export const clinicianNode = (doctor, path) => ({

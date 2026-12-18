@@ -1,6 +1,25 @@
 User-agent: *
 Allow: /
 
+# AI search bots: explicitly allowed to crawl every page, services and blog included
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 Sitemap: https://www.simshomehealthcare.ae/sitemap_index.xml
 
 # Agentic Resource Discovery

@@ -78,7 +78,7 @@ const DoctorOnCallArea = ({ slug }) => {
 
       {/* HERO */}
       <section className="relative isolate min-h-[640px] overflow-hidden bg-brand-dark">
-        <img src={area.image} alt={`${area.name}, Dubai skyline`} className="absolute inset-0 -z-10 h-full w-full object-cover" fetchPriority="high" />
+        <img src={area.image} alt={area.imageAlt || `${area.name}, Dubai skyline`} className="absolute inset-0 -z-10 h-full w-full object-cover" fetchPriority="high" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-dark via-brand-dark/85 to-brand-dark/20" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-brand-dark to-transparent" />
 

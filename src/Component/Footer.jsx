@@ -67,6 +67,7 @@ const quickLinks = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Our Team', to: '/team' },
+  { label: 'Pricing', to: '/pricing' },
   { label: 'Our Services', to: '/services' },
   { label: 'Contact Us', to: '/contact' },
   { label: 'Blog', to: '/blog' },

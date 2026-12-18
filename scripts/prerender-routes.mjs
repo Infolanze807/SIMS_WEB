@@ -287,6 +287,7 @@ const routes = [
     h1: area.heading || area.metaTitle,
     body: crawl(area.heading || area.metaTitle, area.metaDescription),
   })),
+  { path: '/pricing', title: `Pricing | ${SITE_NAME}`, description: 'SIMS Home Healthcare prices in Dubai.', h1: 'Home Healthcare Prices in Dubai', body: '' },
   { path: '/team', title: `Our Team | ${SITE_NAME}`, description: 'Our DHA-licensed clinicians.', h1: 'Our Team', body: '' },
   ...clinicians.map((doctor) => ({
     path: `/team/${doctor.id}`,

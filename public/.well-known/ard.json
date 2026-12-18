@@ -13,7 +13,12 @@
         "LabTestAtHome",
         "NursingCareAtHome"
       ],
-      "tags": ["healthcare", "dubai", "doctor-on-call", "home-visit"],
+      "tags": [
+        "healthcare",
+        "dubai",
+        "doctor-on-call",
+        "home-visit"
+      ],
       "representativeQueries": [
         "book a doctor home visit in Dubai",
         "doctor on call Dubai tonight",
@@ -49,7 +54,10 @@
       "displayName": "SIMS Home Healthcare Services Catalog",
       "type": "application/agent-skills+json",
       "description": "Catalog of SIMS Home Healthcare services available across Dubai.",
-      "capabilities": ["ListServices", "ServiceDetails"],
+      "capabilities": [
+        "ListServices",
+        "ServiceDetails"
+      ],
       "representativeQueries": [
         "what home healthcare services does SIMS offer",
         "physiotherapy at home Dubai price",
