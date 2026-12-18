@@ -1,0 +1,55 @@
+// Single source of truth for public business facts.
+// The website, JSON-LD schema and llms.txt all read from this file.
+// Google Business Profile and directory listings are updated by hand:
+// run `npm run facts` to print a copy-paste sheet from these values.
+//
+// Change a fact here only, then rebuild. Do not type these numbers anywhere else.
+// Keep this file free of imports so Node build scripts can load it directly.
+
+export const FACTS = {
+  name: 'SIMS Home Healthcare',
+  legalName: 'Sims Home Health Care Center L.L.C',
+  dhaLicense: '6394609',
+
+  phoneDisplay: '+971 52 523 1028',
+  phoneTel: '+971525231028',
+  email: 'connect@simshomehealthcare.ae',
+  website: 'https://www.simshomehealthcare.ae',
+  address: {
+    street: 'AB Center - 207 Sheikh Zayed Rd - Al Barsha First',
+    locality: 'Al Barsha',
+    region: 'Dubai',
+    country: 'AE',
+    line: 'AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai',
+  },
+  hours: '24/7, including weekends and public holidays',
+
+  // Google reviews (from the Google Business Profile)
+  rating: 4.9,
+  reviewCount: 146,
+  googleProfileUrl: 'https://www.google.com/maps?cid=17407437960497757157&hl=en',
+
+  // Typical doctor arrival time after booking
+  doctorArrival: '30–45 minutes',
+
+  // Company stats shown on every service page.
+  // PENDING VERIFICATION: the doctoroncall subdomain claims 13K+ patients and 11+ years,
+  // which conflicts with these. Confirm the real figures with the client before launch.
+  stats: {
+    medicalStaff: '30+',
+    yearsInUAE: '10+',
+    patientsServed: '1K+',
+  },
+
+  // Starting prices in AED. null = no public price; pages say "price on enquiry".
+  prices: {
+    doctorVisitFrom: 199,
+    physioBasic: 249,
+    physioAdvanced: 299,
+    stdTestFrom: 379,
+    stdTestTo: 1799,
+    ivDripFrom: null,
+  },
+};
+
+export const aed = (amount) => `AED ${amount.toLocaleString('en-US')}`;

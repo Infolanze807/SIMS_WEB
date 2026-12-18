@@ -1,3 +1,4 @@
+import { FACTS } from '../seo/facts.js';
 import hotelDoctorImage from '../assets/blog/doctor-iv-lab-tests-dubai-hotels.webp';
 
 const heading = (level, text) => ({ type: 'heading', level, text });
@@ -211,7 +212,7 @@ export const HOTEL_DOCTOR_IV_LAB_TESTS_DUBAI_FAQS = [
   {
     question: 'How fast can a doctor reach my hotel in Dubai?',
     answer:
-      'An on-call doctor typically arrives at your Dubai hotel within 30 to 60 minutes of booking, depending on your neighborhood and current traffic conditions.',
+      `An on-call doctor typically arrives at your Dubai hotel within ${FACTS.doctorArrival} of booking, depending on your neighborhood and current traffic conditions.`,
   },
   {
     question: 'Can I get IV drip therapy and lab tests inside my hotel room?',

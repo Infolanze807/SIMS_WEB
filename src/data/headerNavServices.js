@@ -3,9 +3,7 @@ export const HEADER_NAV_SERVICES = [
     title: 'Doctor On Call',
     slug: 'doctor-on-call',
     children: [
-      { title: 'Doctor At Home', slug: 'doctor-at-home' },
       { title: 'Doctor at Hotel', slug: 'doctor-at-hotel' },
-      { title: 'Home Visit Doctor', slug: 'home-visit-doctor' },
     ],
   },
   {

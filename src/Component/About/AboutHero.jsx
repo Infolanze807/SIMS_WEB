@@ -65,8 +65,8 @@ const AboutHero = () => {
             <div className="space-y-3 text-sm font-light leading-relaxed text-white/90 sm:text-base">
               <p>{ABOUT_EXECUTIVE_SUMMARY}</p>
               <p>
-                Book a <Link to="/services/doctor-at-home" className={linkClass}>doctor at home</Link> or a{' '}
-                <Link to="/services/doctor-on-call" className={linkClass}>doctor on call</Link>, or see{' '}
+                Book a <Link to="/services/doctor-on-call" className={linkClass}>doctor at home or on call</Link> or a{' '}
+                <Link to="/services/doctor-at-hotel" className={linkClass}>doctor at your hotel</Link>, or see{' '}
                 <Link to="/services" className={linkClass}>all our services</Link>. To arrange a visit,{' '}
                 <Link to="/contact" className={linkClass}>contact</Link> us. Read our{' '}
                 <Link to="/legal/patient-rights" className={linkClass}>patient rights</Link>,{' '}

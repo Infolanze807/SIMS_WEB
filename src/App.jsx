@@ -83,7 +83,6 @@ const App = () => {
               <Route path="/services" element={<Service />} />
               <Route path="/services/:slug" element={<ServiceDetail />} />
               <Route path="/std-test-at-home-dubai" element={<StdTestAtHomeDubai />} />
-              <Route path="/std-test-at-home-dubai/" element={<StdTestAtHomeDubai />} />
               {doctorOnCallAreas.map((a) => (
                 <Route key={a.slug} path={areaPath(a.slug)} element={<DoctorOnCallArea slug={a.slug} />} />
               ))}

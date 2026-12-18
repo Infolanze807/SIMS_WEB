@@ -15,6 +15,7 @@ import {
   BUSINESS_PHONE_DISPLAY,
   HOME_TITLE,
   LEGAL_NAME,
+  homepageJsonLd,
   pageJsonLd,
   ROBOTS_META,
   sectionsToPlainText,
@@ -22,6 +23,7 @@ import {
   SITE_URL,
 } from '../src/seo/site.js';
 import { serviceHref } from '../src/data/servicePaths.js';
+import { FACTS } from '../src/seo/facts.js';
 import { STD_TEST_PAGE } from '../src/data/stdTestAtHomePage.js';
 import { LEGAL_PAGES } from '../src/data/legalContent.js';
 import {
@@ -92,7 +94,7 @@ const services = blocks('servicesCatalog.js', 'category:').map((block) => ({
   slug: field(block, 'slug'),
   title: field(block, 'title'),
   description: field(block, 'description'),
-})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home' && service.slug !== 'home-visit-doctor');
+})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home' && service.slug !== 'home-visit-doctor' && service.slug !== 'doctor-at-home');
 
 const areas = blocks('doctorOnCallAreas.js', 'metaTitle:').map((block) => ({
   slug: field(block, 'slug'),
@@ -174,7 +176,15 @@ const writeRoute = (shell, page) => {
   fs.writeFileSync(file, pageHtml(shell, page));
 };
 
-const shell = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
+// The home page keeps the built shell, but its JSON-LD is regenerated from site.js/facts.js
+// so the rating, phone and address there always match the rest of the site.
+const shell = fs
+  .readFileSync(path.join(dist, 'index.html'), 'utf8')
+  .replace(
+    /<script type="application\/ld\+json" id="sims-jsonld">[\s\S]*?<\/script>/,
+    () => `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify(homepageJsonLd())}</script>`,
+  );
+fs.writeFileSync(path.join(dist, 'index.html'), shell);
 
 const staticPages = [
   {
@@ -183,7 +193,7 @@ const staticPages = [
     description: ABOUT_META,
     h1: ABOUT_H1,
     faqs: ABOUT_FAQS,
-    body: `<main><h1>${esc(ABOUT_H1)}</h1><p>${esc(ABOUT_EXECUTIVE_SUMMARY)}</p><p><a href="/services/doctor-at-home">doctor at home</a> <a href="/services/doctor-on-call">doctor on call</a> <a href="/services">all our services</a> <a href="/contact">contact</a> <a href="/legal/patient-rights">patient rights</a> <a href="/legal/privacy-policy">privacy policy</a> <a href="/legal/terms-and-conditions">terms and conditions</a></p><p>${esc(ABOUT_EMERGENCY_NOTE)}</p><h2>Named clinicians</h2><ul>${ABOUT_CLINICIANS.map((person) => `<li>${esc(person.name)}, ${esc(person.role)}, DHA ${esc(person.license)}</li>`).join('')}</ul><h2>${esc(ABOUT_REVIEW_TITLE)}</h2><p>${esc(ABOUT_REVIEW_TEXT)}</p><p>Legal name: ${esc(LEGAL_NAME)}. Address: ${esc(BUSINESS_ADDRESS_LINE)}. Phone: ${esc(BUSINESS_PHONE_DISPLAY)}. Email: connect@simshomehealthcare.ae</p><h2>${esc(ABOUT_GOVERNANCE_TITLE)}</h2><p>${esc(ABOUT_GOVERNANCE_INTRO)}</p><ol>${ABOUT_GOVERNANCE_STANDARDS.map((item) => `<li><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></li>`).join('')}</ol><h2>${esc(ABOUT_DIRECTOR_HEADING)}</h2>${ABOUT_DIRECTOR_PARAGRAPHS.map((paragraph) => `<p>${esc(paragraph)}</p>`).join('')}<p>${esc(ABOUT_DIRECTOR_NAME)}, ${esc(ABOUT_DIRECTOR_ROLE)}. ${esc(ABOUT_DIRECTOR_LICENSE)}</p><h2>${esc(ABOUT_FAQ_TITLE)}</h2>${ABOUT_FAQS.map((item) => `<h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p>`).join('')}</main>`,
+    body: `<main><h1>${esc(ABOUT_H1)}</h1><p>${esc(ABOUT_EXECUTIVE_SUMMARY)}</p><p><a href="/services/doctor-on-call">doctor at home or on call</a> <a href="/services/doctor-at-hotel">doctor at your hotel</a> <a href="/services">all our services</a> <a href="/contact">contact</a> <a href="/legal/patient-rights">patient rights</a> <a href="/legal/privacy-policy">privacy policy</a> <a href="/legal/terms-and-conditions">terms and conditions</a></p><p>${esc(ABOUT_EMERGENCY_NOTE)}</p><h2>Named clinicians</h2><ul>${ABOUT_CLINICIANS.map((person) => `<li>${esc(person.name)}, ${esc(person.role)}, DHA ${esc(person.license)}</li>`).join('')}</ul><h2>${esc(ABOUT_REVIEW_TITLE)}</h2><p>${esc(ABOUT_REVIEW_TEXT)}</p><p>Legal name: ${esc(LEGAL_NAME)}. Address: ${esc(BUSINESS_ADDRESS_LINE)}. Phone: ${esc(BUSINESS_PHONE_DISPLAY)}. Email: ${esc(FACTS.email)}</p><h2>${esc(ABOUT_GOVERNANCE_TITLE)}</h2><p>${esc(ABOUT_GOVERNANCE_INTRO)}</p><ol>${ABOUT_GOVERNANCE_STANDARDS.map((item) => `<li><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></li>`).join('')}</ol><h2>${esc(ABOUT_DIRECTOR_HEADING)}</h2>${ABOUT_DIRECTOR_PARAGRAPHS.map((paragraph) => `<p>${esc(paragraph)}</p>`).join('')}<p>${esc(ABOUT_DIRECTOR_NAME)}, ${esc(ABOUT_DIRECTOR_ROLE)}. ${esc(ABOUT_DIRECTOR_LICENSE)}</p><h2>${esc(ABOUT_FAQ_TITLE)}</h2>${ABOUT_FAQS.map((item) => `<h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p>`).join('')}</main>`,
   },
   {
     path: '/contact',
@@ -283,7 +293,6 @@ if (doctorOnCallPage) {
     doctorOnCallPage.h1,
     'If you or a family member is unwell at night, at the weekend or on a public holiday, SIMS can send a DHA-licensed doctor to your home, hotel or office in Dubai. Call or WhatsApp +971 52 523 1028. Doctor on call visits are for non-emergency illness; for chest pain, severe breathing difficulty or loss of consciousness call 998.',
     [
-      { href: '/services/doctor-at-home', title: 'doctor at home in Dubai' },
       { href: '/services/doctor-at-hotel', title: 'doctor at hotel' },
       { href: '/services/lab-test-at-home', title: 'home blood tests' },
       {
@@ -335,10 +344,27 @@ const checks = [
   [BLOG_TITLE.length <= 60, 'blog title length'],
   [!blogFile.includes('Doctor on call'), 'blog capitalisation'],
 ];
+// Every sitemap URL must use the no-trailing-slash form and have a built page whose
+// canonical points at exactly that URL, so no page is reachable in two indexable forms.
+const sitemapLocs = [...fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(
+  (match) => match[1].trim(),
+);
+const sitemapProblems = sitemapLocs.flatMap((loc) => {
+  const pathname = new URL(loc).pathname;
+  if (pathname !== '/' && pathname.endsWith('/')) return [`${loc} has a trailing slash`];
+  const file = path.join(dist, pathname.replace(/^\/|\/$/g, ''), 'index.html');
+  if (!fs.existsSync(file)) return [`${loc} has no prerendered page`];
+  const canonical = fs.readFileSync(file, 'utf8').match(/<link\s+rel="canonical"\s+href="([^"]+)"/)?.[1];
+  return canonical === loc ? [] : [`${loc} canonical is ${canonical || 'missing'}`];
+});
+sitemapProblems.forEach((problem) => console.error(`sitemap: ${problem}`));
+checks.push([sitemapProblems.length === 0, `sitemap canonicals (${sitemapProblems.length} of ${sitemapLocs.length} wrong)`]);
+
 const failed = checks.filter(([ok]) => !ok).map(([, label]) => label);
 if (failed.length) {
   console.error(`prerender checks failed: ${failed.join(', ')}`);
   process.exit(1);
 }
 
+console.log(`sitemap: all ${sitemapLocs.length} URLs have a matching canonical`);
 console.log(`prerender: ${routes.length} routes + 404.html (home title stays ${HOME_TITLE}; home description ${HOME_DESCRIPTION.length} chars)`);

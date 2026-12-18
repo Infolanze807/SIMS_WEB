@@ -6,9 +6,12 @@
 //   { name: 'Reviewer Name', rating: 5, date: 'October 2026', text: 'Review text as posted…' }
 // Use \n inside text for a line break.
 
-export const GOOGLE_RATING = 4.9;
-export const GOOGLE_REVIEW_COUNT = 129;
-export const GOOGLE_PROFILE_URL = 'https://www.google.com/maps?cid=17407437960497757157&hl=en';
+// Rating, count and profile URL come from src/seo/facts.js: change them there.
+import { FACTS } from '../seo/facts.js';
+
+export const GOOGLE_RATING = FACTS.rating;
+export const GOOGLE_REVIEW_COUNT = FACTS.reviewCount;
+export const GOOGLE_PROFILE_URL = FACTS.googleProfileUrl;
 
 export const GOOGLE_REVIEWS = [
   {

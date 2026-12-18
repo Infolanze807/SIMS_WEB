@@ -20,7 +20,6 @@ const PARENT_SERVICE = getServiceBySlug('doctor-on-call');
 
 /** Exactly 4 cards for the home-visit doctors row */
 const FEATURED_DOCTOR_SLUGS = [
-  'doctor-at-home',
   'doctor-at-hotel',
   // 'pediatrician-at-home',
   'doctor-on-call',

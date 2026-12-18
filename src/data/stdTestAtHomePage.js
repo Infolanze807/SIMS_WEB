@@ -1,20 +1,21 @@
+import { FACTS, aed } from '../seo/facts.js';
 export const STD_TEST_PAGE = {
-  path: '/std-test-at-home-dubai/',
+  path: '/std-test-at-home-dubai',
   title: 'STD Test at Home Dubai | Confidential Screening | SIMS',
   description:
-    'Confidential STD test at home in Dubai. A DHA-licensed nurse collects your sample at home, hotel or office. Doctor-reviewed results. From AED 379.',
+    `Confidential STD test at home in Dubai. A DHA-licensed nurse collects your sample at home, hotel or office. Doctor-reviewed results. From ${aed(FACTS.prices.stdTestFrom)}.`,
   h1: 'STD Test at Home in Dubai: Confidential, Doctor-Reviewed Screening',
   intro:
     'A DHA-licensed nurse comes to your home, hotel or office anywhere in Dubai, collects a blood, urine or swab sample, and a licensed doctor reviews your report before it reaches you.',
   quickAnswer:
-    'Yes, you can take an STD test at home in Dubai with SIMS Home Healthcare. A DHA-licensed nurse collects your sample, a doctor reviews the report, and packages start from AED 379. Estimated turnaround runs from 4-6 hours for the express blood panel to 48-72 hours for advanced PCR panels, depending on the package.',
+    `Yes, you can take an STD test at home in Dubai with SIMS Home Healthcare. A DHA-licensed nurse collects your sample, a doctor reviews the report, and packages start from ${aed(FACTS.prices.stdTestFrom)}. Estimated turnaround runs from 4-6 hours for the express blood panel to 48-72 hours for advanced PCR panels, depending on the package.`,
 };
 
 export const STD_TEST_FAQS = [
   {
     question: 'How much does an STD test cost in Dubai?',
     answer:
-      "At SIMS Home Healthcare, packages run from AED 379 to AED 1,799 depending on the infections screened. Each price includes home sample collection and a doctor's report review.",
+      `At SIMS Home Healthcare, packages run from ${aed(FACTS.prices.stdTestFrom)} to ${aed(FACTS.prices.stdTestTo)} depending on the infections screened. Each price includes home sample collection and a doctor's report review.`,
   },
   {
     question: 'Can I take an STD test at home in Dubai?',
@@ -165,7 +166,7 @@ export const STD_TEST_PACKAGES = [
 }));
 
 export const STD_TEST_PRICE_NOTE =
-  'Prices are in AED and the home visit is included. Packages run from AED 379 to AED 1,799. Turnaround times are estimates counted from when the lab receives your sample and can vary.';
+  `Prices are in AED and the home visit is included. Packages run from ${aed(FACTS.prices.stdTestFrom)} to ${aed(FACTS.prices.stdTestTo)}. Turnaround times are estimates counted from when the lab receives your sample and can vary.`;
 
 export const STD_TEST_FIT_INTRO =
   'The right panel depends on what you want screened and when. These are general starting points, and a licensed professional can guide your final choice.';

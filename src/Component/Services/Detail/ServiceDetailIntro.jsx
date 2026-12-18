@@ -1,3 +1,4 @@
+import { FACTS } from '../../../seo/facts';
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link, NavLink } from 'react-router-dom';
@@ -53,9 +54,9 @@ const ServiceDetailIntro = ({ eyebrow = 'About This Service', title, paragraphs 
           animate="visible"
         >
           {[
-            { label: 'Medical Staff', value: '30+' },
-            { label: 'UAE Experience', value: '10+ Yrs' },
-            { label: 'Patients Covered', value: '1K+' },
+            { label: 'Medical Staff', value: FACTS.stats.medicalStaff },
+            { label: 'UAE Experience', value: `${FACTS.stats.yearsInUAE} Yrs` },
+            { label: 'Patients Covered', value: FACTS.stats.patientsServed },
           ].map((stat) => (
             <motion.div
               key={stat.label}

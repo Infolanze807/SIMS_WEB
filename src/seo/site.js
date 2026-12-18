@@ -1,6 +1,8 @@
-export const SITE_URL = 'https://www.simshomehealthcare.ae';
-export const SITE_NAME = 'SIMS Home Healthcare';
-export const DHA_LICENSE_NO = '6394609';
+import { FACTS } from './facts.js';
+
+export const SITE_URL = FACTS.website;
+export const SITE_NAME = FACTS.name;
+export const DHA_LICENSE_NO = FACTS.dhaLicense;
 export const HOME_TITLE = 'Doctor on Call in Dubai: Fast, 24/7 Care at Your Door';
 export const HOME_DESCRIPTION =
   'Need a doctor at home in Dubai? Our DHA-licensed team provides fast, 24/7 on-call healthcare to your door. Book a visit in minutes.';
@@ -13,14 +15,12 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/hero-doctor.webp`;
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const BUSINESS_ID = `${SITE_URL}/#localbusiness`;
-export const LEGAL_NAME = 'Sims Home Health Care Center L.L.C';
+export const LEGAL_NAME = FACTS.legalName;
 export const GBP_NAME = 'Sims Home Healthcare | 24/7 Doctor on call Dubai';
-export const BUSINESS_PHONE_DISPLAY = '+971 52 523 1028';
-export const BUSINESS_PHONE_TEL = '+971525231028';
-export const BUSINESS_ADDRESS_LINE =
-  'AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai';
-export const GOOGLE_BUSINESS_PROFILE_URL =
-  'https://www.google.com/maps?cid=17407437960497757157&hl=en';
+export const BUSINESS_PHONE_DISPLAY = FACTS.phoneDisplay;
+export const BUSINESS_PHONE_TEL = FACTS.phoneTel;
+export const BUSINESS_ADDRESS_LINE = FACTS.address.line;
+export const GOOGLE_BUSINESS_PROFILE_URL = FACTS.googleProfileUrl;
 
 const SAME_AS = [
   GOOGLE_BUSINESS_PROFILE_URL,
@@ -33,10 +33,10 @@ const SAME_AS = [
 
 const ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: 'AB Center - 207 Sheikh Zayed Rd - Al Barsha First',
-  addressLocality: 'Al Barsha',
-  addressRegion: 'Dubai',
-  addressCountry: 'AE',
+  streetAddress: FACTS.address.street,
+  addressLocality: FACTS.address.locality,
+  addressRegion: FACTS.address.region,
+  addressCountry: FACTS.address.country,
 };
 
 const AREA_SERVED = {
@@ -94,7 +94,7 @@ export const organizationNode = () => ({
   legalName: LEGAL_NAME,
   alternateName: GBP_NAME,
   url: `${SITE_URL}/`,
-  email: 'connect@simshomehealthcare.ae',
+  email: FACTS.email,
   telephone: BUSINESS_PHONE_TEL,
   address: ADDRESS,
   hasCredential: DHA_CREDENTIAL,
@@ -110,18 +110,25 @@ export const localBusinessNode = () => ({
   alternateName: GBP_NAME,
   url: `${SITE_URL}/`,
   telephone: BUSINESS_PHONE_TEL,
-  email: 'connect@simshomehealthcare.ae',
+  email: FACTS.email,
   address: ADDRESS,
   hasCredential: DHA_CREDENTIAL,
   areaServed: AREA_SERVED,
   openingHoursSpecification: OPENING_HOURS,
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: FACTS.rating,
+    reviewCount: FACTS.reviewCount,
+    bestRating: 5,
+    worstRating: 1,
+  },
   parentOrganization: { '@id': ORG_ID },
   sameAs: SAME_AS,
   description: HOME_DESCRIPTION,
 });
 
 const FEATURED_SERVICES = [
-  { name: 'Doctor at Home', path: '/services/doctor-at-home', serviceType: 'Home doctor visit' },
+  { name: 'Doctor on Call', path: '/services/doctor-on-call', serviceType: 'Home doctor visit' },
   { name: 'Doctor at Hotel', path: '/services/doctor-at-hotel', serviceType: 'Hotel doctor visit' },
   { name: 'IV Therapy at Home', path: '/services/iv-therapies', serviceType: 'IV therapy' },
   { name: 'Lab Test at Home', path: '/services/lab-test-at-home', serviceType: 'Home lab test' },
@@ -134,8 +141,8 @@ const serviceProvider = () => ({
   '@id': BUSINESS_ID,
   name: SITE_NAME,
   url: `${SITE_URL}/`,
-  telephone: '+971525231028',
-  email: 'connect@simshomehealthcare.ae',
+  telephone: BUSINESS_PHONE_TEL,
+  email: FACTS.email,
   address: ADDRESS,
   hasCredential: DHA_CREDENTIAL,
   sameAs: SAME_AS,
@@ -157,7 +164,7 @@ export const serviceNode = ({ name, description, path, serviceType, idSuffix = '
     serviceUrl: absoluteUrl(path),
     servicePhone: {
       '@type': 'ContactPoint',
-      telephone: '+971525231028',
+      telephone: BUSINESS_PHONE_TEL,
       contactType: 'customer service',
       availableLanguage: ['English', 'Arabic', 'Hindi', 'Urdu', 'Tagalog'],
       hoursAvailable: OPENING_HOURS,

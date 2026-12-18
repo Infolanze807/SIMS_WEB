@@ -1,3 +1,4 @@
+import { FACTS, aed } from '../seo/facts.js';
 import physiotherapyImage from '../assets/blog/physiotherapy-at-home-dubai.webp';
 
 const heading = (level, text) => ({ type: 'heading', level, text });
@@ -139,7 +140,7 @@ export const PHYSIOTHERAPY_AT_HOME_DUBAI_ARTICLE = [
     type: 'paragraph',
     parts: [
       'A physiotherapy plan can sit alongside other care at home. Book a ',
-      { link: 'doctor at home', to: '/services/doctor-at-home' },
+      { link: 'doctor at home', to: '/services/doctor-on-call' },
       ' if you need a medical review, ',
       { link: 'nursing care at home', to: '/services/nursing-care-at-home' },
       ' after surgery, or a ',
@@ -173,6 +174,6 @@ export const PHYSIOTHERAPY_AT_HOME_DUBAI_FAQS = [
   {
     question: 'How long does a home physiotherapy session last?',
     answer:
-      'A standard session lasts 60 minutes. The price starts from AED 249. Your physiotherapist confirms the plan after the assessment.',
+      `A standard session lasts 60 minutes. The price starts from ${aed(FACTS.prices.physioBasic)}. Your physiotherapist confirms the plan after the assessment.`,
   },
 ];

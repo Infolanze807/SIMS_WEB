@@ -8,9 +8,7 @@ import covidPCRTestAtHomeImage from '../assets/CovidPCRTestAtHome03.webp';
 import fluVaccinationAtHomeInDubaiImage from '../assets/FluVaccinationAtHomeInDubai03.webp';
 import healthCheckupAtHomeImage from '../assets/HealthCheckupAtHome03.webp';
 import injectionServiceAtHomeImage from '../assets/InjectionServiceAtHome03.webp';
-import doctorAtHomeImage from '../assets/DoctorAtHome02.webp';
 import doctorAtHotelImage from '../assets/DoctorAtHotel01.webp';
-import homeVisitDoctorImage from '../assets/HomeVisitDoctor01.webp';
 import pediatricianAtHomeImage from '../assets/PediatricianAtHome02.webp';
 import pediatricianAtHotelImage from '../assets/PediatricianAtHotel01.webp';
 import stdTestAtHomeImage from '../assets/STDTestAtHome001.webp';
@@ -37,7 +35,7 @@ export const SERVICES_CATALOG = [
       'Our DHA-certified doctors bring personalized medical care right to your doorstep, hotel room, or workplace anytime you need it.',
     image: doctorOnCallImage,
     category: 'doctor',
-    relatedSlugs: ['doctor-at-home', 'doctor-at-hotel', 'home-visit-doctor', 
+    relatedSlugs: ['doctor-at-hotel', 'lab-test-at-home', 'iv-therapies',
       // 'pediatrician-at-home', 'pediatrician-at-hotel'
     ],
   },
@@ -129,17 +127,7 @@ export const SERVICES_CATALOG = [
       'SIMS Home Healthcare provides pediatrician at home services, ensuring expert, safe, and convenient healthcare for your child.',
     image: pediatricianAtHomeImage,
     category: 'doctor',
-    relatedSlugs: ['doctor-on-call', 'doctor-at-home'],
-  },
-  {
-    slug: 'home-visit-doctor',
-    title: 'Home Visit Doctor',
-    description:
-      'SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–45 minutes.',
-    image: homeVisitDoctorImage,
-    category: 'doctor',
-    relatedSlugs: ['doctor-on-call', 'doctor-at-home', 'doctor-at-hotel', // 'pediatrician-at-home'
-    ],
+    relatedSlugs: ['doctor-on-call', 'doctor-at-hotel'],
   },
   // {
   //   slug: 'pediatrician-at-hotel',
@@ -151,25 +139,13 @@ export const SERVICES_CATALOG = [
   //   relatedSlugs: ['pediatrician-at-home', 'doctor-on-call', 'doctor-at-hotel', 'home-visit-doctor'],
   // },
   {
-    slug: 'doctor-at-home',
-    title: 'Doctor at Home',
-    description:
-      'SIMS Home Healthcare offers doctor at home services, providing safe, reliable, and personalized medical care at your doorstep.',
-    image: doctorAtHomeImage,
-    category: 'doctor',
-    relatedSlugs: ['doctor-on-call', 'doctor-at-hotel', // 'pediatrician-at-home'
-    ],
-  },
-  {
     slug: 'doctor-at-hotel',
     title: 'Doctor at Hotel',
     description:
       'SIMS Home Healthcare provides doctor at hotel services, offering convenient, professional, and timely medical care wherever you stay.',
     image: doctorAtHotelImage,
     category: 'doctor',
-    relatedSlugs: ['doctor-on-call', 'doctor-at-home', 
-      // 'pediatrician-at-hotel', 
-      'home-visit-doctor'],
+    relatedSlugs: ['doctor-on-call', 'lab-test-at-home', 'iv-therapies'],
   },
   {
     slug: 'beta-hcg-test-at-home',

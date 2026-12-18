@@ -48,7 +48,7 @@ const ServiceHero = () => {
               Home Healthcare Services in Dubai
               <span className="block text-[#4fc3c0]">Certified by DHA</span>
             </motion.h1>
-            <Link to="/services/doctor-at-home" className="inline-block text-sm font-bold text-[#4fc3c0] underline">
+            <Link to="/services/doctor-on-call" className="inline-block text-sm font-bold text-[#4fc3c0] underline">
               doctor at home in Dubai
             </Link>
           </div>

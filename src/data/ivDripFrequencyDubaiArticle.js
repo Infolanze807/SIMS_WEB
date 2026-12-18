@@ -143,7 +143,7 @@ export const IV_DRIP_FREQUENCY_DUBAI_ARTICLE = [
     'With SIMS Home Healthcare, you can combine clinician advice with ',
     { link: 'lab tests at home', to: '/services/lab-test-at-home' },
     ', a ',
-    { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+    { link: 'doctor at home in Dubai', to: '/services/doctor-on-call' },
     ', or follow-up ',
     { link: 'nurse at home', to: '/services/nursing-care-at-home' },
     ' care if monitoring or recovery support is needed.',

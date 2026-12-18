@@ -1,3 +1,4 @@
+import { FACTS, aed } from '../seo/facts.js';
 // Hand-curated overrides for key hub services
 export const MANUAL_OVERRIDES = {
   'doctor-on-call': {
@@ -22,13 +23,21 @@ export const MANUAL_OVERRIDES = {
         'If you or a family member is unwell at night, at the weekend or on a public holiday, SIMS can send a DHA-licensed doctor to your home, hotel or office in Dubai. Call or WhatsApp +971 52 523 1028. Doctor on call visits are for non-emergency illness; for chest pain, severe breathing difficulty or loss of consciousness call 998.',
         {
           parts: [
-            { text: 'Doctor on call is the urgent service: same day, after hours, and when you need a doctor tonight. A planned or routine visit is our ' },
-            { text: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+            { text: 'Doctor on call is the urgent service: same day, after hours, and when you need a doctor tonight. ' },
+            { text: 'The same team also handles planned doctor at home and home visit doctor appointments: routine checkups, chronic condition reviews, medical certificates and follow-ups, booked at a time that suits you. Staying in a hotel? See our ' },
+            { text: 'doctor at hotel', to: '/services/doctor-at-hotel' },
             { text: ' service.' },
           ],
         },
       ],
     },
+    idealFor: [
+      'Busy professionals',
+      'Elderly patients',
+      'Tourists and travelers',
+      'Families with children',
+      'Chronic illness management',
+    ],
     reasonsTitle: 'Doctor on Call Dubai',
     reasonsSubtitle: "4 Reasons It's the Smarter Healthcare Choice",
     reasons: [
@@ -123,16 +132,22 @@ export const MANUAL_OVERRIDES = {
     exploreTitle: 'All Services',
     exploreServices: [
       {
-        title: 'Doctor at Home',
-        description:
-          'Get expert medical consultation and treatment from licensed doctors in the comfort of your home, ensuring care, convenience, and complete peace of mind.',
-        slug: 'doctor-at-home',
-      },
-      {
         title: 'Doctor at Hotel',
         description:
           'Receive expert medical care and consultations directly in your hotel room, ensuring comfort, privacy, and quick recovery during your stay.',
         slug: 'doctor-at-hotel',
+      },
+      {
+        title: 'Lab Tests at Home',
+        description:
+          'Get lab tests done at home with ease and accuracy. Our certified team ensures safe sample collection, with quick, reliable reports delivered straight to you.',
+        slug: 'lab-test-at-home',
+      },
+      {
+        title: 'IV Therapy at Home',
+        description:
+          'Receive IV therapy in the comfort of your home. Our licensed professionals provide safe, effective treatments for hydration, recovery, and wellness.',
+        slug: 'iv-therapies',
       },
       // {
       //   title: 'Pediatrician on Call',
@@ -168,6 +183,20 @@ export const MANUAL_OVERRIDES = {
         role: 'Patient',
         location: 'Dubai',
         text: 'My elderly father needed urgent attention, and the doctor on call was not only punctual but also very respectful and caring. The service was top-notch.',
+      },
+      {
+        name: 'Fatima Al Mazrouei',
+        initials: 'FA',
+        role: 'Patient',
+        location: 'Dubai',
+        text: "The home visit service was a blessing when I couldn't move due to back pain. The doctor was very attentive and professional. SIMS Home Healthcare is truly reliable.",
+      },
+      {
+        name: 'Omar Khan',
+        initials: 'OK',
+        role: 'Patient',
+        location: 'Dubai',
+        text: 'I booked a doctor for my grandmother who was feeling unwell. The doctor came home within 45 minutes and provided excellent care. Thank you for the quick response.',
       },
     ],
     cta: {
@@ -208,6 +237,36 @@ export const MANUAL_OVERRIDES = {
           { text: 'doctor at hotel', to: '/services/doctor-at-hotel' },
           { text: '.' },
         ],
+      },
+      {
+        question: '6. How much does a doctor at home visit cost in Dubai?',
+        answer:
+          `Home doctor consultation in Dubai starts from ${aed(FACTS.prices.doctorVisitFrom)} with SIMS Home Healthcare. The final cost may vary depending on any additional medical tests, treatments, or procedures required during the visit.`,
+      },
+      {
+        question: '7. Can I book a planned home visit instead of an urgent one?',
+        answer:
+          'Yes. Besides urgent same-day visits, you can schedule a home visit doctor in advance for routine checkups, follow-ups, or ongoing management of conditions such as diabetes and hypertension, with regular monitoring and medication review.',
+      },
+      {
+        question: '8. Can the doctor prescribe medication or issue a medical certificate?',
+        answer:
+          'Yes. Our doctors can prescribe medication during the visit and arrange medicine delivery if required. They can also issue medical certificates, sick notes, and travel fitness certificates.',
+      },
+      {
+        question: '9. Do your doctors bring their own equipment?',
+        answer:
+          'Yes, our doctors travel with sterile, fully equipped medical kits for diagnosis and on-the-spot treatment.',
+      },
+      {
+        question: '10. What payment methods do you accept?',
+        answer:
+          'We accept cash, all major cards including Amex, Apple Pay, and payment links.',
+      },
+      {
+        question: '11. Can children or elderly patients be treated at home?',
+        answer:
+          'Yes. Our doctors see patients of all ages at home, including children and elderly family members who find travelling to a clinic difficult.',
       },
     ],
   },
@@ -447,6 +506,11 @@ export const MANUAL_OVERRIDES = {
         question: '8. Is the service safe and hygienic?',
         answer:
           'Yes. Our medical professionals follow strict hygiene protocols using sterilized equipment and PPE during every visit. Your safety, comfort, and privacy are our top priorities.',
+      },
+      {
+        question: '9. What payment methods are accepted?',
+        answer:
+          'We accept cash, credit and debit cards, and secure payment links.',
       },
     ],
   },
@@ -2278,7 +2342,7 @@ export const MANUAL_OVERRIDES = {
       {
         question: '1. How much does physiotherapy at home cost in Dubai?',
         answer:
-          'Sessions start from AED 249, depending on your condition and treatment plan. Call us for an exact quote.',
+          `Basic Physiotherapy is ${aed(FACTS.prices.physioBasic)} per session (45–60 minutes) and includes a full initial assessment, a one-on-one session with a DHA-licensed physiotherapist, and a tailored exercise and recovery plan. Advanced Physiotherapy is ${aed(FACTS.prices.physioAdvanced)} per session (60 minutes) and adds advanced manual therapy, specialised equipment, post-surgery, neuro and sports care, and progress tracking with follow-ups.`,
       },
       {
         question: '2. How long does each physiotherapy session take?',
@@ -2314,6 +2378,11 @@ export const MANUAL_OVERRIDES = {
         question: '8. What equipment does the physiotherapist bring?',
         answer:
           'Our physiotherapists arrive fully equipped for assessment and treatment, tailored to your specific condition.',
+      },
+      {
+        question: '9. Do you offer physiotherapy after a stroke or for women\'s health?',
+        answer:
+          'Yes. We provide neuro physiotherapy, including stroke rehabilitation, and women\'s health physiotherapy such as pregnancy and postnatal care, at home across Dubai.',
       },
     ],
   },
@@ -4353,7 +4422,9 @@ export const MANUAL_OVERRIDES = {
       {
         question: '4. How much does IV drip therapy cost in Dubai?',
         answer:
-          'Prices start from AED 299 and vary depending on the type of drip and ingredients included.',
+          FACTS.prices.ivDripFrom
+            ? `Prices start from ${aed(FACTS.prices.ivDripFrom)} and vary depending on the type of drip and ingredients included.`
+            : 'The price depends on the type of drip and the ingredients included. Call or WhatsApp us for a quote for the drip you need.',
       },
       {
         question: '5. Can I pay by card, or is cash required?',
@@ -4371,19 +4442,19 @@ export const MANUAL_OVERRIDES = {
           'SIMS Home Healthcare offers hydration drips, vitamin and mineral infusions, energy-boosting IV therapy, immune support drips, and medically prescribed IV medication administration at home.',
       },
       {
-        question: '8. How much is IV drip at home in Dubai?',
-        answer:
-          'SIMS IV drip at home packages start from AED 249 all-inclusive.',
-      },
-      {
-        question: '9. Who can benefit from home IV therapy?',
+        question: '8. Who can benefit from home IV therapy?',
         answer:
           'Home IV therapy is beneficial for people who are dehydrated, fatigued, recovering from illness or a hangover, or who need vitamin supplementation, as well as patients requiring prescribed IV medication for ongoing treatment.',
       },
       {
-        question: '10. How long does an IV therapy session take?',
+        question: '9. How long does an IV therapy session take?',
         answer:
           'An IV therapy session typically takes 30 to 60 minutes, depending on the type of infusion, and is performed in the comfort of your home, hotel, or office.',
+      },
+      {
+        question: '10. Who should not have IV therapy?',
+        answer:
+          'IV therapy may not be suitable for people with severe kidney disease, congestive heart failure, or known allergies to vitamins or other ingredients. Pregnant or breastfeeding women should seek medical advice first. Every drip is subject to a clinical assessment and suitability check before it is given.',
       },
     ],
   },
@@ -4612,7 +4683,7 @@ export const MANUAL_OVERRIDES = {
       },
       {
         question: '6. How long does it take for a doctor to arrive at home?',
-        answer: 'A doctor from SIMS Home Healthcare typically arrives at your home within 1 hour of booking, depending on your area of Dubai, with faster response for urgent cases.',
+        answer: `A doctor from SIMS Home Healthcare typically arrives at your home within ${FACTS.doctorArrival} of booking, depending on your area of Dubai.`,
 
       },
       {
@@ -4623,7 +4694,7 @@ export const MANUAL_OVERRIDES = {
       {
         question: '8. How much does a doctor at home visit cost in Dubai?',
         answer:
-          'Home doctor consultation in Dubai starts from just AED 199 with SIMS Home Healthcare. The final cost may vary depending on any additional medical tests, treatments, or procedures required during your home visit.',
+          `Home doctor consultation in Dubai starts from ${aed(FACTS.prices.doctorVisitFrom)} with SIMS Home Healthcare. The final cost may vary depending on any additional medical tests, treatments, or procedures required during your home visit.`,
       }
     ],
   },
@@ -4636,7 +4707,7 @@ export const MANUAL_OVERRIDES = {
       bullets: [
         'DHA-certified pediatricians across Dubai—book for home, hotel, or short-term stays',
         'Expert care for fever, flu, infections, and routine check-ups—right in your child’s comfort zone',
-        'On-demand pediatric visits within 60 minutes—gentle, stress-free, and child-focused',
+        `On-demand pediatric visits within ${FACTS.doctorArrival}—gentle, stress-free, and child-focused`,
       ],
     },
     intro: {

@@ -181,7 +181,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'bullets',
         items: [
-          '100% Safe with Zero Miscarriage Risk: Unlike invasive diagnostic procedures like Amniocentesis or Chorionic Villus Sampling (CVS), NIPT poses zero risk to your developing baby.',
+          'No Procedure Risk to Your Baby: Unlike invasive diagnostic procedures like Amniocentesis or Chorionic Villus Sampling (CVS), NIPT needs only a blood sample from the mother, so the test itself carries no risk of miscarriage.',
           'Superior Accuracy: Standard first-trimester double marker blood screens offer around 80–85% accuracy. NIPT delivers over 99% accuracy for detecting Down syndrome.',
           'Early Fetal Gender Insights: While traditional ultrasounds often require waiting until week 16 to 20 for a clear look, NIPT identifies sex chromosomes with 99.9% precision starting at 10 weeks.',
         ],
@@ -311,7 +311,7 @@ export const BLOG_POST_CONTENT = {
       {
         question: 'Is the NIPT test safe for my baby?',
         answer:
-          'Yes, 100%. Because the test requires only a standard blood sample drawn from the mother’s arm, it poses zero risk of miscarriage or physical harm to the baby.',
+          'Yes. Because the test requires only a standard blood sample drawn from the mother’s arm, the test itself carries no risk of miscarriage or physical harm to the baby.',
       },
       {
         question: 'How early in my pregnancy can I book an NIPT test in Dubai?',
@@ -477,7 +477,7 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Yes, mobile blood testing in Dubai offers 100% equivalent clinical accuracy to hospital-based phlebotomy.',
+          'Yes. Samples collected at home are taken by DHA-licensed staff and processed in DHA-approved labs, the same as hospital samples, so the results are just as reliable.',
         ],
       },
       {
