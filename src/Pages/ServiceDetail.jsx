@@ -16,16 +16,20 @@ import ServiceDetailRelated from '../Component/Services/Detail/ServiceDetailRela
 import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
+import { useSsrData } from '../ssr/SsrContext';
 import { clipText, servicePageJsonLd, SITE_NAME } from '../seo/site';
 
 const ServiceDetail = () => {
   const { slug } = useParams();
-  const [detail, setDetail] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const preloaded = useSsrData('service', slug);
+  const [detail, setDetail] = useState(preloaded || null);
+  const [loading, setLoading] = useState(!preloaded);
   const [notFound, setNotFound] = useState(false);
 
   useEffect(() => {
     if (slug === 'std-test-at-home' || slug === 'home-visit-doctor' || slug === 'doctor-at-home') return undefined;
+    // Prerendered page: the data is already in the HTML, so don't reload it.
+    if (detail?.slug === slug) return undefined;
     let active = true;
     setLoading(true);
     setNotFound(false);
@@ -43,6 +47,7 @@ const ServiceDetail = () => {
     return () => {
       active = false;
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- reload only when the slug changes
   }, [slug]);
 
   if (slug === 'std-test-at-home') {

@@ -9,6 +9,7 @@ import BlogPostNav from '../Component/Blog/BlogPostNav';
 import ServiceDetailFAQs from '../Component/Services/Detail/ServiceDetailFAQs';
 import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
+import { useSsrData } from '../ssr/SsrContext';
 import { blogPostingJsonLd, clipText, sectionsToPlainText, SITE_NAME } from '../seo/site';
 
 const BlogPost = () => {
@@ -16,22 +17,28 @@ const BlogPost = () => {
   const resolvedSlug = BLOG_SLUG_ALIASES[slug] || slug;
   const post = getBlogPostBySlug(resolvedSlug);
 
-  const [content, setContent] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const preloaded = useSsrData('blog', resolvedSlug);
+  const [content, setContent] = useState(preloaded || null);
+  const [loading, setLoading] = useState(!preloaded);
+  const [loadedSlug, setLoadedSlug] = useState(preloaded ? resolvedSlug : null);
 
   useEffect(() => {
+    // Prerendered page: the article is already in the HTML, so don't reload it.
+    if (loadedSlug === resolvedSlug) return undefined;
     let active = true;
     setLoading(true);
 
     getBlogPostContent(resolvedSlug).then((result) => {
       if (!active) return;
       setContent(result);
+      setLoadedSlug(resolvedSlug);
       setLoading(false);
     });
 
     return () => {
       active = false;
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- reload only when the slug changes
   }, [resolvedSlug]);
 
   if (!post) {

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { FaChevronRight, FaPhoneAlt, FaWhatsapp, FaShieldAlt, FaUserMd, FaMapMarkerAlt, FaClock, FaStar } from 'react-icons/fa';
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
 import Seo from '../Component/Seo';
+import { useSsrData } from '../ssr/SsrContext';
 import StdTestGuide from '../Component/StdTest/StdTestGuide';
 import { getServiceDetail } from '../data/serviceDetailContent';
 import { DHA_LICENSE_NO, stdTestPageJsonLd } from '../seo/site';
@@ -30,10 +31,12 @@ const TRUST_POINTS = [
 ];
 
 const StdTestAtHomeDubai = () => {
-  const [detail, setDetail] = useState(null);
+  const preloaded = useSsrData('service', 'std-test-at-home');
+  const [detail, setDetail] = useState(preloaded || null);
   const [packageFilter, setPackageFilter] = useState('all');
 
   useEffect(() => {
+    if (preloaded) return undefined;
     let active = true;
     getServiceDetail('std-test-at-home').then((result) => {
       if (!active) return;
@@ -43,7 +46,7 @@ const StdTestAtHomeDubai = () => {
     return () => {
       active = false;
     };
-  }, []);
+  }, [preloaded]);
 
   const jsonLd = useMemo(
     () =>

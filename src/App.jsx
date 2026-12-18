@@ -43,9 +43,13 @@ const FooterSlot = ({ children }) => (
   </div>
 );
 
+// Prerendered pages ship the footer in their HTML (its links must be crawlable), so render it
+// straight away there; the dev server and client-only pages keep deferring it.
+const isPrerendered = () => typeof window === 'undefined' || window.__SIMS_PRERENDERED__ === true;
+
 const DeferredFooter = () => {
   const ready = useDeferredMount(1200);
-  if (!ready) return <FooterSlot />;
+  if (!ready && !isPrerendered()) return <FooterSlot />;
 
   return (
     <FooterSlot>
@@ -67,9 +71,11 @@ const DeferredChatBot = () => {
   );
 };
 
-const App = () => {
+// The layout and routes, without a router: the browser wraps it in BrowserRouter (App below),
+// the build-time prerender in StaticRouter (src/entry-server.jsx).
+export const AppLayout = () => {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <div className="flex min-h-screen flex-col bg-white">
         <Header />
@@ -96,8 +102,14 @@ const App = () => {
         <DeferredFooter />
         <DeferredChatBot />
       </div>
-    </BrowserRouter>
+    </>
   );
 };
+
+const App = () => (
+  <BrowserRouter>
+    <AppLayout />
+  </BrowserRouter>
+);
 
 export default App;

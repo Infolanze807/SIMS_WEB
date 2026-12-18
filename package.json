@@ -7,7 +7,7 @@
     "dev": "vite",
     "prebuild": "node scripts/generate-sitemaps.mjs && node scripts/generate-llms.mjs",
     "facts": "node scripts/print-facts.mjs",
-    "build": "vite build && node scripts/prerender-routes.mjs",
+    "build": "vite build && node scripts/clean-ssr.mjs && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender-routes.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

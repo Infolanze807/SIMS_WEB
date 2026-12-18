@@ -1,8 +1,10 @@
 // Writes one HTML file per real route so crawlers see that page's canonical,
 // title, and content. Unknown URLs are left for 404.html instead of the homepage shell.
+// The page body is the real app rendered for that URL (src/entry-server.jsx, built to dist-ssr),
+// so the HTML carries the full copy, headings, FAQs, prices, images and menu/footer links.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   absoluteUrl,
   BLOG_DESCRIPTION,
@@ -60,6 +62,7 @@ import {
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dist = path.join(root, 'dist');
+const { render } = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
 const src = path.join(root, 'src', 'data');
 
 const esc = (value) =>
@@ -115,6 +118,10 @@ const crawl = (h1, intro, items = []) => {
 
 const replaceTag = (html, pattern, tag) => (pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `    ${tag}\n  </head>`));
 
+// Embed the preloaded page data so the browser's first render matches the HTML.
+const bootScript = (data) =>
+  `<script>window.__SIMS_PRERENDERED__=true;window.__SIMS_DATA__=${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+
 const pageHtml = (shell, page) => {
   const url = absoluteUrl(page.path);
   const type = page.path.startsWith('/blog/') ? 'article' : 'website';
@@ -164,7 +171,7 @@ const pageHtml = (shell, page) => {
     /<script type="application\/ld\+json" id="sims-jsonld">[\s\S]*?<\/script>/,
     `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify(jsonLd)}</script>`,
   );
-  html = html.replace('<div id="root"></div>', `<div id="root">${page.body}</div>`);
+  html = html.replace('<div id="root"></div>', () => `<div id="root">${page.body}</div>${bootScript(page.data || {})}`);
   html = html.replace(/<noscript><h1>[^<]*<\/h1><\/noscript>/, '');
   return html;
 };
@@ -304,10 +311,29 @@ if (doctorOnCallPage) {
   );
 }
 
-routes.forEach((page) => {
-  if (!page.body) page.body = crawl(page.h1, page.description);
+// Render each route with the real app. The values <Seo> reported win over the defaults above,
+// so the <head> always matches the page's own title, description and schema.
+const applyRender = async (page) => {
+  const rendered = await render(page.path);
+  const head = rendered.head;
+  if (head.title) page.title = head.title;
+  if (head.description) page.description = head.description;
+  if (head.jsonLd) page.jsonLd = head.jsonLd;
+  page.body = rendered.html;
+  page.data = rendered.data;
+  page.wordCount = rendered.html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+  page.linkCount = (rendered.html.match(/<a\s[^>]*href="\//g) || []).length;
+};
+
+for (const page of routes) {
+  await applyRender(page);
   writeRoute(shell, page);
-});
+}
+
+// The homepage: same treatment, written over the built shell.
+const homePage = { path: '/', title: HOME_TITLE, description: HOME_DESCRIPTION, jsonLd: homepageJsonLd() };
+await applyRender(homePage);
+fs.writeFileSync(path.join(dist, 'index.html'), pageHtml(shell, homePage));
 
 const notFound = `<!doctype html>
 <html lang="en">
@@ -336,13 +362,14 @@ const checks = [
   [!blogFile.includes(`href="${SITE_URL}/"`), 'blog canonical is not the homepage'],
   [blogFile.includes(`<title>${BLOG_TITLE}</title>`), 'blog title'],
   [blogFile.includes(BLOG_DESCRIPTION), 'blog description'],
-  [blogFile.includes(`<h1>${BLOG_H1}</h1>`), 'blog h1'],
+  [new RegExp(`<h1[^>]*>${BLOG_H1}</h1>`).test(blogFile), 'blog h1'],
   [blogFile.includes('max-snippet:-1, max-image-preview:large'), 'blog robots'],
   [blogFile.includes('property="og:title"'), 'blog open graph'],
   [blogFile.includes('name="twitter:card"'), 'blog twitter'],
   [blogPosts.every((post) => blogFile.includes(`/blog/${post.slug}`)), 'blog lists every post'],
   [BLOG_TITLE.length <= 60, 'blog title length'],
-  [!blogFile.includes('Doctor on call'), 'blog capitalisation'],
+  // Visible text only: the Google Business Profile name in the schema is spelled as registered.
+  [!blogFile.replace(/<script[\s\S]*?<\/script>/g, '').includes('Doctor on call'), 'blog capitalisation'],
 ];
 // Every sitemap URL must use the no-trailing-slash form and have a built page whose
 // canonical points at exactly that URL, so no page is reachable in two indexable forms.
@@ -360,6 +387,12 @@ const sitemapProblems = sitemapLocs.flatMap((loc) => {
 sitemapProblems.forEach((problem) => console.error(`sitemap: ${problem}`));
 checks.push([sitemapProblems.length === 0, `sitemap canonicals (${sitemapProblems.length} of ${sitemapLocs.length} wrong)`]);
 
+// Every page must ship real content and crawlable links in its raw HTML.
+const thinPages = [homePage, ...routes].filter((page) => page.wordCount < 150 || page.linkCount < 10);
+thinPages.forEach((page) => console.error(`thin page: ${page.path} (${page.wordCount} words, ${page.linkCount} links)`));
+checks.push([thinPages.length === 0, `pages with full content and links (${thinPages.length} thin)`]);
+const wordCounts = [homePage, ...routes].map((page) => page.wordCount).sort((a, b) => a - b);
+
 const failed = checks.filter(([ok]) => !ok).map(([, label]) => label);
 if (failed.length) {
   console.error(`prerender checks failed: ${failed.join(', ')}`);
@@ -367,4 +400,5 @@ if (failed.length) {
 }
 
 console.log(`sitemap: all ${sitemapLocs.length} URLs have a matching canonical`);
+console.log(`content: median ${wordCounts[Math.floor(wordCounts.length / 2)]} words per page, smallest ${wordCounts[0]}`);
 console.log(`prerender: ${routes.length} routes + 404.html (home title stays ${HOME_TITLE}; home description ${HOME_DESCRIPTION.length} chars)`);

@@ -1,4 +1,5 @@
-import { useEffect } from 'react';
+import { useContext, useEffect } from 'react';
+import { SsrContext } from '../ssr/SsrContext';
 import { absoluteUrl, DEFAULT_OG_IMAGE, ROBOTS_META, SITE_NAME } from '../seo/site';
 
 const upsertMeta = (name, content) => {
@@ -50,6 +51,10 @@ const upsertJsonLd = (data) => {
 };
 
 const Seo = ({ title, description, path = '/', jsonLd }) => {
+  // During the build-time prerender, hand the head values to the prerender script.
+  const ssr = useContext(SsrContext);
+  if (ssr.head) Object.assign(ssr.head, { title, description, path, jsonLd });
+
   useEffect(() => {
     const url = absoluteUrl(path);
     const image = DEFAULT_OG_IMAGE;
