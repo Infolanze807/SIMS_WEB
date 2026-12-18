@@ -5,6 +5,8 @@ import { getRelatedServices, getServiceBySlug } from '../data/servicesCatalog';
 import PageLoader from '../Component/PageLoader';
 import ServiceDetailHero from '../Component/Services/Detail/ServiceDetailHero';
 import ServiceDetailIntro from '../Component/Services/Detail/ServiceDetailIntro';
+import ServiceAtAGlance from '../Component/Services/Detail/ServiceAtAGlance';
+import { getMoneyPage } from '../data/moneyPages';
 import ServiceDetailReasons from '../Component/Services/Detail/ServiceDetailReasons';
 import ServiceDetailSteps from '../Component/Services/Detail/ServiceDetailSteps';
 import ServiceDetailCoverage from '../Component/Services/Detail/ServiceDetailCoverage';
@@ -93,6 +95,7 @@ const ServiceDetail = () => {
       />
       <ServiceDetailHero {...detail.hero} title={detail.title} image={detail.image} />
       <ServiceDetailIntro {...detail.intro} />
+      <ServiceAtAGlance page={getMoneyPage(detail.slug, detail.coverage)} />
       <ServiceDetailReasons
         title={detail.reasonsTitle}
         subtitle={detail.reasonsSubtitle}

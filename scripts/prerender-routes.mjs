@@ -411,6 +411,13 @@ for (const page of [homePage, ...routes]) {
   if (seenTitles.has(page.title)) schemaProblems.push(`duplicate title "${page.title}" on ${seenTitles.get(page.title)} and ${page.path}`);
   seenTitles.set(page.title, page.path);
 }
+// Money pages (Tasks 7 and 8): at-a-glance table with the emergency line, and 4-6 question H2s.
+for (const slug of ['doctor-on-call', 'nursing-care-at-home', 'iv-therapies', 'lab-test-at-home', 'physiotherapy-at-home', 'doctor-at-hotel']) {
+  const page = routes.find((route) => route.path === `/services/${slug}`);
+  const questionH2s = (page?.body.match(/<h2[^>]*>[^<]*\?<\/h2>/g) || []).length;
+  if (!page?.body.includes('<table') || !page.body.includes('Not for emergencies: call 998')) schemaProblems.push(`${slug}: no at-a-glance table`);
+  if (questionH2s < 4 || questionH2s > 6) schemaProblems.push(`${slug}: ${questionH2s} question H2s (need 4-6)`);
+}
 schemaProblems.forEach((problem) => console.error(`schema: ${problem}`));
 checks.push([schemaProblems.length === 0, `schema matches page (${schemaProblems.length} problems)`]);
 

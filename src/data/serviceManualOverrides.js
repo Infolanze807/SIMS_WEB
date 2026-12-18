@@ -62,7 +62,7 @@ export const MANUAL_OVERRIDES = {
           'Receive personalized treatment in a private setting, minimizing exposure to infections and ensuring a relaxed atmosphere for families, seniors, and children alike.',
       },
     ],
-    stepsTitle: 'Docter On Call in 3 Easy Steps',
+    stepsTitle: 'Doctor on Call in 3 Easy Steps',
     stepsSubtitle:
       'Book in minutes. Our DHA-certified doctor arrives at your home, hotel, or office across Dubai — fast, private, and professional.',
     stepsLinks: [
@@ -206,7 +206,7 @@ export const MANUAL_OVERRIDES = {
       buttonText: 'call or WhatsApp us',
       buttonTo: '/contact',
     },
-    faqsTitle: 'Docter On Call Frequently Asked Questions',
+    faqsTitle: 'Doctor on Call Frequently Asked Questions',
     faqs: [
       {
         question: '1. What does doctor on call include?',
@@ -462,7 +462,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access DHA Certified Lab Tests Anytime 24/7, 365 Days a Year, Including Public Holidays! –',
       description:
-        'Book hassle-free lab tests at home within 30 minutes and get accurate results without visiting a clinic. At SIMS, our DHA-certified professionals ensure safe sample collection, hygienic procedures, and complete privacy. From routine blood work to specialized diagnostics, we deliver reliable reports directly to you. Whether for children, adults, or elderly care, trust SIMS for expert, convenient, and stress-free lab testing services at home.',
+        'Book hassle-free lab tests at home within 30–45 minutes and get accurate results without visiting a clinic. At SIMS, our DHA-certified professionals ensure safe sample collection, hygienic procedures, and complete privacy. From routine blood work to specialized diagnostics, we deliver reliable reports directly to you. Whether for children, adults, or elderly care, trust SIMS for expert, convenient, and stress-free lab testing services at home.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Lab Test at Home Frequently Asked Questions',
@@ -2334,7 +2334,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access Certified Physiotherapists at Home—24/7, 365 Days, Even on Public Holidays!',
       description:
-        'Book now and get a home visit within 30 minutes—because your recovery can’t wait. At SIMS, we believe your family deserves timely and expert care, without delays. Our DHA-certified physiotherapists are available round-the-clock to provide personalized treatment in the comfort of your home. Whether it’s post-surgery rehab, chronic pain, or mobility improvement, we’re just a call away.',
+        'Book now and get a home visit within 30–45 minutes—because your recovery can’t wait. At SIMS, we believe your family deserves timely and expert care, without delays. Our DHA-certified physiotherapists are available round-the-clock to provide personalized treatment in the comfort of your home. Whether it’s post-surgery rehab, chronic pain, or mobility improvement, we’re just a call away.',
       buttonText: 'Your Wellness is Just a Call Away',
     },
     faqsTitle: 'Physiotherapy At Home Frequently Asked Questions',
@@ -2560,7 +2560,7 @@ export const MANUAL_OVERRIDES = {
       title:
         'Access DHA-Certified Nurses at Home—24/7, 365 Days, Even on Public Holidays!',
       description:
-        'Book now and get a qualified nurse at your doorstep within 30 minutes—because your care can’t wait. At SIMS, we believe your loved ones deserve attentive, professional nursing support without delay. Our DHA-certified nurses are available 24/7 to provide compassionate care at home—whether it’s wound dressing, post-surgical support, medication management, or elderly assistance. Just one call connects you to quality healthcare in the comfort of your home.',
+        'Book now and get a qualified nurse at your doorstep within 30–45 minutes—because your care can’t wait. At SIMS, we believe your loved ones deserve attentive, professional nursing support without delay. Our DHA-certified nurses are available 24/7 to provide compassionate care at home—whether it’s wound dressing, post-surgical support, medication management, or elderly assistance. Just one call connects you to quality healthcare in the comfort of your home.',
       buttonText: 'Your Wellness Is Just A Call Away',
     },
     faqsTitle: 'Nurse at Home Frequently Asked Questions',
