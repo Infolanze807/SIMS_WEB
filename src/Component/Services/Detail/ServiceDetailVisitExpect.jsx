@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import AnimateInView, { fadeUp, staggerContainer } from '../AnimateInView';
 
 const ACCENTS = [
@@ -8,7 +9,7 @@ const ACCENTS = [
   'from-brand-dark-mid to-brand-accent',
 ];
 
-const ServiceDetailVisitExpect = ({ title, phases = [] }) => {
+const ServiceDetailVisitExpect = ({ title, phases = [], links = [] }) => {
   if (!phases.length) return null;
 
   return (
@@ -26,7 +27,7 @@ const ServiceDetailVisitExpect = ({ title, phases = [] }) => {
         </AnimateInView>
 
         <motion.div
-          className="grid grid-cols-1 gap-8 md:grid-cols-3"
+          className={`grid grid-cols-1 gap-8 ${phases.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-3'}`}
           variants={staggerContainer}
           initial="hidden"
           animate="visible"
@@ -48,6 +49,20 @@ const ServiceDetailVisitExpect = ({ title, phases = [] }) => {
             </motion.div>
           ))}
         </motion.div>
+
+        {links.length > 0 && (
+          <div className="space-y-3">
+            {links.map((item) => (
+              <p key={item.to} className="text-sm font-medium leading-relaxed text-slate-600">
+                {item.before}
+                <Link to={item.to} className="font-black text-brand-dark underline underline-offset-4">
+                  {item.label}
+                </Link>
+                {item.after}
+              </p>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

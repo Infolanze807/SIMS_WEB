@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaMapMarkerAlt } from 'react-icons/fa';
 import AnimateInView, { fadeUp, staggerContainer } from '../AnimateInView';
@@ -34,7 +35,7 @@ const photoFor = (area) => {
   return AREA_PHOTOS[key] || AREA_PHOTOS['downtown dubai'];
 };
 
-const ServiceDetailCoverAreas = ({ title, intro, areas = [], note }) => {
+const ServiceDetailCoverAreas = ({ title, intro, areas = [], note, link }) => {
   if (!areas.length) return null;
 
   return (
@@ -100,6 +101,15 @@ const ServiceDetailCoverAreas = ({ title, intro, areas = [], note }) => {
               {note}
             </p>
           </AnimateInView>
+        )}
+        {link && (
+          <p className="text-sm font-medium leading-relaxed text-slate-600">
+            {link.before}
+            <Link to={link.to} className="font-black text-brand-dark underline underline-offset-4">
+              {link.label}
+            </Link>
+            {link.after}
+          </p>
         )}
       </div>
     </section>

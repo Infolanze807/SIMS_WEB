@@ -8,11 +8,12 @@ import {
   FaHeartbeat,
   FaCheckCircle,
 } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 import AnimateInView, { fadeUp, staggerContainer } from '../AnimateInView';
 
 const ICONS = [FaClock, FaHome, FaUserMd, FaShieldAlt, FaHeartbeat, FaCheckCircle];
 
-const ServiceDetailReasons = ({ title, subtitle, reasons = [], eyebrow = 'Why Choose SIMS' }) => {
+const ServiceDetailReasons = ({ title, subtitle, reasons = [], eyebrow = 'Why Choose SIMS', link }) => {
   const gridClass =
     reasons.length === 4
       ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4'
@@ -70,6 +71,15 @@ const ServiceDetailReasons = ({ title, subtitle, reasons = [], eyebrow = 'Why Ch
             );
           })}
         </motion.div>
+        {link && (
+          <p className="text-center text-sm font-medium text-slate-600">
+            {link.before}
+            <Link to={link.to} className="font-black text-brand-dark underline decoration-brand-accent/40 underline-offset-4">
+              {link.label}
+            </Link>
+            {link.after}
+          </p>
+        )}
       </div>
     </section>
   );

@@ -3,6 +3,13 @@ import Seo from '../Component/Seo'
 import LazySection from '../Component/LazySection'
 import { HOME_DESCRIPTION, HOME_TITLE, homepageJsonLd } from '../seo/site'
 import HealthcareHeroSection from '../Component/Home/HealthcareHeroSection'
+import HomeBriefServices from '../Component/Home/HomeBriefServices'
+import HomeHowItWorks from '../Component/Home/HomeHowItWorks'
+import HomeWhoWeHelp from '../Component/Home/HomeWhoWeHelp'
+import HomeWhereWeVisit from '../Component/Home/HomeWhereWeVisit'
+import HomeWhyPatientsChoose from '../Component/Home/HomeWhyPatientsChoose'
+import ModernFAQs from '../Component/Home/ModernFAQs'
+import HomeMoreServices from '../Component/Home/HomeMoreServices'
 
 const loadBookingSteps = () => import('../Component/Home/BookingSteps')
 const loadHealthcareServices = () => import('../Component/Home/HealthcareServices')
@@ -15,13 +22,19 @@ const loadSIMSBookingAndAudience = () => import('../Component/Home/SIMSBookingAn
 const loadMeetOurDoctors = () => import('../Component/Home/MeetOurDoctors')
 const loadNewsAndBlog = () => import('../Component/Home/NewsAndBlog')
 const loadHomeLocation = () => import('../Component/Home/HomeLocation')
-const loadModernFAQs = () => import('../Component/Home/ModernFAQs')
 
 const Home = () => {
   return (
     <div>
       <Seo title={HOME_TITLE} description={HOME_DESCRIPTION} path="/" jsonLd={homepageJsonLd()} />
       <HealthcareHeroSection />
+      <HomeBriefServices />
+      <HomeHowItWorks />
+      <HomeWhoWeHelp />
+      <HomeWhereWeVisit />
+      <HomeWhyPatientsChoose />
+      <ModernFAQs />
+      <HomeMoreServices />
       <LazySection loader={loadBookingSteps} minHeight={520} />
       <LazySection loader={loadHealthcareServices} minHeight={640} />
       <LazySection loader={loadHomeVisitDoctors} minHeight={640} />
@@ -33,7 +46,6 @@ const Home = () => {
       <LazySection loader={loadMeetOurDoctors} minHeight={640} />
       <LazySection loader={loadNewsAndBlog} minHeight={560} />
       <LazySection loader={loadHomeLocation} minHeight={520} />
-      <LazySection loader={loadModernFAQs} minHeight={560} />
     </div>
   )
 }

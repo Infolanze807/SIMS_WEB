@@ -87,6 +87,8 @@ const StdTestAtHomeDubai = () => {
             <FaChevronRight size={8} />
             <Link to="/services" className="hover:text-white">Services</Link>
             <FaChevronRight size={8} />
+            <Link to="/services/lab-test-at-home" className="hover:text-white">Lab Tests at Home</Link>
+            <FaChevronRight size={8} />
             <span className="text-brand-accent-light">STD Test at Home in Dubai</span>
           </nav>
 
@@ -97,6 +99,13 @@ const StdTestAtHomeDubai = () => {
               </h1>
               <p className="max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
                 {STD_TEST_PAGE.intro}
+              </p>
+              <p className="max-w-3xl text-sm font-medium leading-relaxed text-white/80">
+                See all home tests on our{' '}
+                <Link to="/services/lab-test-at-home" className="font-black text-brand-accent-light underline underline-offset-4">
+                  lab tests at home
+                </Link>{' '}
+                page.
               </p>
               <div className="flex flex-wrap gap-3">
                 <a

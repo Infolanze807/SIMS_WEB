@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaPhoneAlt } from 'react-icons/fa';
 import AnimateInView, { scaleIn } from '../AnimateInView';
+import ServiceBookActions from './ServiceBookActions';
 
-const ServiceDetailCTA = ({ title, description, buttonText, buttonTo }) => {
+const ServiceDetailCTA = ({ title, description, buttonText, buttonTo, bookCtas = false, contactLink }) => {
   return (
     <section className="w-full px-6 py-20 font-sans antialiased lg:px-10">
       <AnimateInView animateOnMount variants={scaleIn} className="mx-auto max-w-7xl">
@@ -17,7 +18,7 @@ const ServiceDetailCTA = ({ title, description, buttonText, buttonTo }) => {
           <div className="relative z-10 max-w-3xl space-y-6">
             <h2 className="text-2xl font-black leading-tight tracking-tight sm:text-3xl">{title}</h2>
             <p className="text-sm leading-relaxed text-white/80 sm:text-base">{description}</p>
-            {buttonTo ? (
+            {bookCtas ? <ServiceBookActions tone="dark" /> : buttonTo ? (
               <motion.div whileHover={{ y: -3, scale: 1.02 }} whileTap={{ scale: 0.98 }} className="inline-block">
                 <Link
                   to={buttonTo}
@@ -37,6 +38,15 @@ const ServiceDetailCTA = ({ title, description, buttonText, buttonTo }) => {
                 <FaPhoneAlt />
                 {buttonText || 'Call +971 52 523 1028'}
               </motion.a>
+            )}
+            {contactLink && (
+              <p className="text-sm text-white/80">
+                {contactLink.before}
+                <Link to={contactLink.to} className="font-black text-white underline underline-offset-4">
+                  {contactLink.label}
+                </Link>
+                {contactLink.after}
+              </p>
             )}
           </div>
         </div>

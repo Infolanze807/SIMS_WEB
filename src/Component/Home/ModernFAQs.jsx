@@ -1,55 +1,24 @@
 import React, { useState } from 'react';
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import AnimateInView from '../Services/AnimateInView';
+import { HOME_PAGE_FAQS } from '../../data/homePageContent';
 
 const ModernFAQs = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const faqs = [
-    {
-      id: 1,
-      question: '1. What areas in Dubai do you cover for home healthcare services ?',
-      answer:
-        'We provide comprehensive home healthcare services across all major areas in Dubai including Downtown, Marina, JLT, Al Barsha, Mirdif, and more. Contact us to confirm service availability in your area.',
-    },
-    {
-      id: 2,
-      question: '2. Are your doctors and nurses certified?',
-      answer:
-        'Yes, all our doctors are DHA-certified and our nurses are licensed professionals trained to deliver medical care at home, in hotels, or at workplaces.',
-    },
-    {
-      id: 3,
-      question: '3. How do I book a doctor on call or lab test at home?',
-      answer:
-        "You can book any service through our website, WhatsApp, or call. Just share your location and preferred time — we'll take care of the rest.",
-    },
-    {
-      id: 4,
-      question: '4. Is the COVID PCR test at home approved for travel?',
-      answer:
-        'Yes, our COVID-19 PCR tests are DHA-approved and come with official reports accepted for travel, work, or medical purposes.',
-    },
-    {
-      id: 5,
-      question: '5. What types of lab tests do you offer at home?',
-      answer:
-        'We offer a wide range of lab tests including blood tests, vitamin profiles, diabetes, cholesterol, hormone panels, and more — all collected safely at your home.',
-    },
-    {
-      id: 6,
-      question: '6. Do you offer physiotherapy at home for elderly patients?',
-      answer:
-        'Absolutely. Our personalized physiotherapy sessions are designed for all age groups, including seniors, and are conducted by trained physiotherapists in the comfort of your home.',
-    },
-  ];
+  const faqs = HOME_PAGE_FAQS.map((item, index) => ({
+    id: `home-${index + 1}`,
+    question: `${index + 1}. ${item.question}`,
+    answer: item.answer,
+  }));
 
   return (
-    <section className="bg-white px-6 py-20">
-      <div className="mx-auto max-w-4xl">
+    <section className="relative overflow-hidden bg-[#003d4d] px-6 py-20 text-white lg:py-24">
+      <div className="pointer-events-none absolute top-0 right-1/4 h-[320px] w-[320px] rounded-full bg-[#25b8a7]/10 blur-[100px]" />
+      <div className="relative z-10 mx-auto max-w-4xl">
         <AnimateInView className="mb-12 text-center">
-          <h2 className="mb-4 text-5xl font-extrabold text-[#003d4d]">FAQs</h2>
-          <p className="font-medium tracking-wide text-slate-500">
+          <h2 className="mb-4 text-4xl font-extrabold text-white sm:text-5xl">Frequently asked questions</h2>
+          <p className="font-medium tracking-wide text-slate-200">
             Have Questions? We&apos;ve Got You Covered — See Our FAQs Below
           </p>
         </AnimateInView>
@@ -62,8 +31,8 @@ const ModernFAQs = () => {
                 key={item.id}
                 className={`overflow-hidden rounded-3xl border transition-all duration-500 ease-in-out ${
                   isOpen
-                    ? 'border-[#25b8a7]/20 bg-white shadow-[0_20px_40px_rgba(0,61,77,0.08)]'
-                    : 'border-slate-200 bg-white/50 hover:border-[#25b8a7]/20 hover:bg-white'
+                    ? 'border-[#25b8a7]/40 bg-white shadow-[0_20px_40px_rgba(0,0,0,0.18)]'
+                    : 'border-white/10 bg-white/5 hover:border-[#25b8a7]/40 hover:bg-white/10'
                 }`}
               >
                 <button
@@ -72,13 +41,13 @@ const ModernFAQs = () => {
                   aria-expanded={isOpen}
                   aria-controls={`faq-panel-${item.id}`}
                   onClick={() => setActiveIndex(isOpen ? null : index)}
-                  className="flex w-full items-center justify-between p-6 text-left rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25b8a7] focus-visible:ring-offset-2"
+                  className="flex w-full items-center justify-between p-6 text-left rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25b8a7] focus-visible:ring-offset-2 focus-visible:ring-offset-[#003d4d]"
                 >
-                  <span className={`font-black text-[#003d4d] ${isOpen ? 'text-[#25b8a7]' : ''}`}>
+                  <span className={`font-black ${isOpen ? 'text-[#0f766e]' : 'text-white'}`}>
                     {item.question}
                   </span>
                   <div
-                    className={`rounded-full p-2 ${isOpen ? 'bg-[#25b8a7] text-white' : 'bg-slate-100 text-slate-600'}`}
+                    className={`rounded-full p-2 ${isOpen ? 'bg-[#25b8a7] text-white' : 'bg-white/10 text-white'}`}
                     aria-hidden="true"
                   >
                     {isOpen ? <FaChevronUp className="text-xs" /> : <FaChevronDown className="text-xs" />}

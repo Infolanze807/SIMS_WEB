@@ -148,9 +148,14 @@ export const MENS_HEALTH_MONTH_HOME_CARE_ARTICLE = [
   ),
   heading(2, 'Common Questions About Home Healthcare in Dubai'),
   heading(3, 'Are home doctors and nurses in Dubai properly licensed?'),
-  paragraph(
-    'Yes. Every reputable home healthcare provider in Dubai operates under strict Dubai Health Authority (DHA) licensing. Each visiting doctor, nurse, and lab technician holds an active DHA license and follows the exact same hygiene and clinical standards you would expect inside a top hospital.'
-  ),
+  {
+    type: 'paragraph',
+    parts: [
+      'Yes. Every reputable home healthcare provider in Dubai operates under strict Dubai Health Authority (DHA) licensing. Each visiting doctor, nurse, and lab technician holds an active DHA license and follows the exact same hygiene and clinical standards you would expect inside a top hospital. Book a ',
+      { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+      ' when you need that visit at your location.',
+    ],
+  },
   heading(3, 'How fast can a doctor reach my home or hotel?'),
   paragraph(
     'In most parts of Dubai—including Downtown, DIFC, Jumeirah, Dubai Marina, Palm Jumeirah, Arabian Ranches, and Mirdif—a medical team typically arrives within 30 to 45 minutes of your booking, day or night.'

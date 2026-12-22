@@ -2,8 +2,45 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
+const HOME_VISIT_DOCTOR_PATHS = new Set(['/services/home-visit-doctor', '/services/home-visit-doctor/']);
+const HOME_ALIAS_PATHS = new Set(['/Home', '/Home/']);
+const SERVICES_TRAILING_SLASH = '/services/';
+
+const redirectHomeVisitDoctor = (req, res, next) => {
+  const path = req.url?.split('?')[0];
+  if (HOME_VISIT_DOCTOR_PATHS.has(path)) {
+    res.statusCode = 301;
+    res.setHeader('Location', '/services/doctor-at-home');
+    res.end();
+    return;
+  }
+  if (HOME_ALIAS_PATHS.has(path)) {
+    res.statusCode = 301;
+    res.setHeader('Location', '/');
+    res.end();
+    return;
+  }
+  if (path === SERVICES_TRAILING_SLASH) {
+    res.statusCode = 301;
+    res.setHeader('Location', '/services');
+    res.end();
+    return;
+  }
+  next();
+};
+
+const homeVisitDoctorRedirect = () => ({
+  name: 'home-visit-doctor-redirect',
+  configureServer(server) {
+    server.middlewares.use(redirectHomeVisitDoctor);
+  },
+  configurePreviewServer(server) {
+    server.middlewares.use(redirectHomeVisitDoctor);
+  },
+});
+
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [homeVisitDoctorRedirect(), react(), tailwindcss()],
   build: {
     cssCodeSplit: true,
     assetsInlineLimit: 4096,

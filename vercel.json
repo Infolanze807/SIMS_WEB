@@ -32,6 +32,8 @@
         },
         { "source": "/doctor-at-home", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/doctor-at-home/", "destination": "/services/doctor-at-home", "statusCode": 301 },
+        { "source": "/services/home-visit-doctor", "destination": "/services/doctor-at-home", "statusCode": 301 },
+        { "source": "/services/home-visit-doctor/", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/doctor-on-call", "destination": "/services/doctor-on-call", "statusCode": 301 },
         { "source": "/doctor-on-call/", "destination": "/services/doctor-on-call", "statusCode": 301 },
         { "source": "/iv-therapy-at-home", "destination": "/services/iv-therapies", "statusCode": 301 },

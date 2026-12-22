@@ -1,9 +1,12 @@
 export const SITE_URL = 'https://www.simshomehealthcare.ae';
 export const SITE_NAME = 'SIMS Home Healthcare';
 export const DHA_LICENSE_NO = '6394609';
-export const HOME_TITLE = 'Doctor on Call in Dubai: Fast, 24/7 Care at Your Door';
+export const HOME_TITLE = 'SIMS Home Healthcare Dubai: 24/7 Doctor at Home and On Call';
 export const HOME_DESCRIPTION =
-  'Need a doctor at home in Dubai? Our DHA-licensed team provides fast, 24/7 on-call healthcare to your door. Book a visit in minutes.';
+  'DHA-licensed doctors, nurses and physiotherapists visit your home or hotel in Dubai 24/7. Doctor visits, IV therapy, lab tests, physio and nursing.';
+export const SERVICES_HUB_TITLE = 'Home Healthcare Services in Dubai - Doctor, Lab, IV, Physio';
+export const SERVICES_HUB_DESCRIPTION =
+  'Home healthcare in Dubai from SIMS: doctor visits, IV therapy, lab tests, physiotherapy, nursing and vaccinations. DHA-licensed. Call or WhatsApp to book.';
 export const BLOG_TITLE = 'Home Healthcare Blog Dubai | Doctor on Call Guides | SIMS';
 export const BLOG_DESCRIPTION =
   'Read SIMS Home Healthcare guides on Doctor on Call visits, IV therapy, lab tests, and private screening at home in Dubai.';

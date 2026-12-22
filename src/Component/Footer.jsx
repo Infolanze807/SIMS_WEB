@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
   FaFacebookF,
   FaInstagram,
@@ -73,6 +73,7 @@ const quickLinks = [
 
 const featuredServices = [
   { label: 'Doctor On Call', slug: 'doctor-on-call' },
+  { label: 'Doctor at Home', slug: 'doctor-at-home' },
   { label: 'Doctor at Hotel', slug: 'doctor-at-hotel' },
   { label: 'Lab Test at Home', slug: 'lab-test-at-home' },
   { label: 'Nurse at Home', slug: 'nursing-care-at-home' },
@@ -134,6 +135,8 @@ const FooterLink = ({ to, children, className = '' }) => (
 );
 
 const Footer = () => {
+  const { pathname } = useLocation();
+  const liftBookBar = pathname === '/services/doctor-at-home';
   return (
     <>
       <footer className="relative overflow-hidden bg-brand-dark font-sans text-white">
@@ -451,7 +454,7 @@ const Footer = () => {
       </footer>
 
       {/* Floating action buttons (chatbot bubble sits below this stack) */}
-      <div className="fixed bottom-[84px] right-6 z-50 flex flex-col gap-3">
+      <div className={`fixed right-6 z-50 flex flex-col gap-3 ${liftBookBar ? 'bottom-[156px] md:bottom-[84px]' : 'bottom-[84px]'}`}>
         <a
           href="https://wa.me/971525231028"
           target="_blank"

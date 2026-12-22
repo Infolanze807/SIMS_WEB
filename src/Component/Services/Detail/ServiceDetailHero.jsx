@@ -4,10 +4,23 @@ import { FaPhoneAlt, FaStar } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import placeLogoBadge from '../../../assets/PLACELOGO.webp';
 import dhaLogo from '../../../assets/DHALOGO.webp';
+import ServiceBookActions from './ServiceBookActions';
 
-const ServiceDetailHero = ({ eyebrow, headline, subheadline, bullets = [], image, title, badges = {} }) => {
+const ServiceDetailHero = ({
+  eyebrow,
+  headline,
+  subheadline,
+  bullets = [],
+  image,
+  title,
+  badges = {},
+  bookCtas = false,
+  openingLink,
+  prioritizeImage = false,
+  hubLink,
+}) => {
   return (
-    <section className="relative flex min-h-[85vh] w-full items-center overflow-hidden bg-brand-dark font-sans text-white">
+    <section className={`relative flex w-full items-center overflow-hidden bg-brand-dark font-sans text-white ${bookCtas ? 'min-h-0' : 'min-h-[85vh]'}`}>
       <motion.img
         src={image}
         alt=""
@@ -24,19 +37,34 @@ const ServiceDetailHero = ({ eyebrow, headline, subheadline, bullets = [], image
         transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
       />
 
-      <div className="relative z-20 mx-auto w-full max-w-7xl px-6 py-20 lg:py-28">
+      <div className={`relative z-20 mx-auto w-full max-w-7xl px-6 lg:py-28 ${prioritizeImage ? 'py-12' : 'py-20'}`}>
         <motion.div
           className="mb-6"
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
-          <Link
-            to="/services"
-            className="inline-flex items-center gap-2 text-xs font-bold text-brand-accent-light/80 transition-colors hover:text-white"
-          >
-            ← All Services
-          </Link>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 text-xs font-bold text-brand-accent-light/80 transition-colors hover:text-white"
+            >
+              ← All Services
+            </Link>
+            {hubLink && (
+              <>
+                <span className="text-xs text-white/40" aria-hidden="true">
+                  /
+                </span>
+                <Link
+                  to={hubLink.to}
+                  className="text-xs font-bold text-brand-accent-light/80 transition-colors hover:text-white"
+                >
+                  {hubLink.label}
+                </Link>
+              </>
+            )}
+          </div>
         </motion.div>
 
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
@@ -62,6 +90,20 @@ const ServiceDetailHero = ({ eyebrow, headline, subheadline, bullets = [], image
             >
               {headline}
             </motion.h1>
+            {prioritizeImage && image && (
+              <div className="relative lg:hidden">
+                <div className="relative aspect-[4/3] max-h-[280px] overflow-hidden rounded-[28px] border border-white/15 shadow-[0_24px_50px_rgba(0,0,0,0.35)]">
+                  <img src={image} alt={title} className="h-full w-full object-cover object-[center_28%]" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent" />
+                  <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-white/95 p-3 shadow-xl">
+                    <p className="text-sm font-black text-brand-dark">Doctor at Home</p>
+                    <p className="mt-0.5 text-[10px] font-bold uppercase tracking-widest text-slate-500">
+                      DHA Certified · SIMS Home Healthcare
+                    </p>
+                  </div>
+                </div>
+              </div>
+            )}
             {subheadline && (
               <motion.p
                 className="max-w-2xl text-base font-medium leading-relaxed text-white/75 lg:text-lg"
@@ -72,21 +114,34 @@ const ServiceDetailHero = ({ eyebrow, headline, subheadline, bullets = [], image
                 {subheadline}
               </motion.p>
             )}
+            {openingLink && (
+              <p className="max-w-2xl text-sm font-medium leading-relaxed text-white/80 lg:text-base">
+                {openingLink.before}
+                <Link to={openingLink.to} className="font-black text-brand-accent-light underline underline-offset-4">
+                  {openingLink.label}
+                </Link>
+                {openingLink.after}
+              </p>
+            )}
 
-            <div className="grid gap-3 pt-2 sm:grid-cols-1">
-              {bullets.map((text, i) => (
-                <motion.div
-                  key={text}
-                  className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 backdrop-blur-sm"
-                  initial={{ opacity: 0, x: -16 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: 0.5 + i * 0.08 }}
-                >
-                  <span className="mt-0.5 h-2 w-2 shrink-0 rounded-full bg-brand-accent-light" />
-                  <p className="text-sm leading-relaxed text-white/85">{text}</p>
-                </motion.div>
-              ))}
-            </div>
+            {bullets.length > 0 && (
+              <div className="grid gap-3 pt-2 sm:grid-cols-1">
+                {bullets.map((text, i) => (
+                  <motion.div
+                    key={text}
+                    className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 backdrop-blur-sm"
+                    initial={{ opacity: 0, x: -16 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.5 + i * 0.08 }}
+                  >
+                    <span className="flex h-[1.625em] shrink-0 items-center text-sm" aria-hidden="true">
+                      <span className="block h-2 w-2 rounded-full bg-brand-accent-light" />
+                    </span>
+                    <p className="text-sm leading-relaxed text-white/85">{text}</p>
+                  </motion.div>
+                ))}
+              </div>
+            )}
 
             <motion.div
               className="flex flex-wrap gap-4 pt-2"
@@ -94,17 +149,23 @@ const ServiceDetailHero = ({ eyebrow, headline, subheadline, bullets = [], image
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.7 }}
             >
-              <motion.a
-                href="tel:+971525231028"
-                className="inline-flex items-center gap-3 rounded-2xl bg-white px-8 py-4 text-sm font-black tracking-wide text-brand-dark shadow-xl"
-                whileHover={{ y: -3, scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-              >
-                <FaPhoneAlt /> +971 52 523 1028
-              </motion.a>
-              <span className="inline-flex items-center gap-2 rounded-2xl border border-brand-accent/40 bg-brand-accent/20 px-5 py-4 text-xs font-black uppercase tracking-widest text-brand-accent-light">
-                24/7 Dubai
-              </span>
+              {bookCtas ? (
+                <ServiceBookActions tone="dark" />
+              ) : (
+                <>
+                  <motion.a
+                    href="tel:+971525231028"
+                    className="inline-flex items-center gap-3 rounded-2xl bg-white px-8 py-4 text-sm font-black tracking-wide text-brand-dark shadow-xl"
+                    whileHover={{ y: -3, scale: 1.02 }}
+                    whileTap={{ scale: 0.98 }}
+                  >
+                    <FaPhoneAlt /> +971 52 523 1028
+                  </motion.a>
+                  <span className="inline-flex items-center gap-2 rounded-2xl border border-brand-accent/40 bg-brand-accent/20 px-5 py-4 text-xs font-black uppercase tracking-widest text-brand-accent-light">
+                    24/7 Dubai
+                  </span>
+                </>
+              )}
             </motion.div>
 
             {/* DHA Logo — large trust badge below CTA */}
@@ -126,7 +187,7 @@ const ServiceDetailHero = ({ eyebrow, headline, subheadline, bullets = [], image
           </motion.div>
 
           <motion.div
-            className="relative lg:col-span-5"
+            className={`relative lg:col-span-5 ${prioritizeImage ? 'hidden lg:block' : ''}`}
             initial={{ opacity: 0, x: 32, scale: 0.96 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}

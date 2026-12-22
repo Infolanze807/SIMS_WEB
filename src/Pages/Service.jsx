@@ -1,35 +1,32 @@
 import React from 'react';
 import Seo from '../Component/Seo';
-import { pageJsonLd } from '../seo/site';
+import { pageJsonLd, SERVICES_HUB_DESCRIPTION, SERVICES_HUB_TITLE } from '../seo/site';
 import ServiceHero from '../Component/Services/ServiceHero';
+import ServicesHubOverview from '../Component/Services/ServicesHubOverview';
 import ServicesGrid from '../Component/Services/ServicesGrid';
 import ServiceWellnessBanner from '../Component/Services/ServiceWellnessBanner';
 import ServiceEmergencyBooking from '../Component/Services/ServiceEmergencyBooking';
 import ServiceFAQs from '../Component/Services/ServiceFAQs';
-import ServiceContactCTA from '../Component/Services/ServiceContactCTA';
 
 const Service = () => {
   return (
     <div className="font-sans antialiased">
       <Seo
-        title="Home Healthcare Services in Dubai | SIMS Home Healthcare"
-        description="Book DHA-licensed doctor visits, nursing, IV therapy, physiotherapy, and lab tests at your home or hotel in Dubai. Available 24/7, including holidays."
+        title={SERVICES_HUB_TITLE}
+        description={SERVICES_HUB_DESCRIPTION}
         path="/services"
         jsonLd={pageJsonLd({
           path: '/services',
           name: 'Home Healthcare Services in Dubai',
-          description:
-            'Book DHA-licensed doctor visits, nursing, IV therapy, physiotherapy, and lab tests at your home or hotel in Dubai. Available 24/7, including holidays.',
+          description: SERVICES_HUB_DESCRIPTION,
         })}
       />
       <ServiceHero />
       <ServicesGrid />
+      <ServicesHubOverview />
+      <ServiceFAQs />
       <ServiceWellnessBanner />
       <ServiceEmergencyBooking />
-      <ServiceFAQs />
-      {/* <div className="pb-28">
-        <ServiceContactCTA />
-      </div> */}
     </div>
   );
 };

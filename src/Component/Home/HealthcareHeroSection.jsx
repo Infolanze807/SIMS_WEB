@@ -8,6 +8,7 @@ import {
   FaUserMd,
   FaNotesMedical,
 } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const doctorAtHomeImage = '/hero-doctor.webp';
 const HeroClinicalStrip = lazy(() => import('./HeroClinicalStrip'));
@@ -61,33 +62,40 @@ const UniqueHeroSection = () => {
             </div>
 
             <h1 className="max-w-3xl text-3xl font-black leading-[1.05] tracking-tight text-white sm:text-4xl lg:text-[2.85rem]">
-              Doctor on Call in Dubai: Fast, 24/7 Care at Your Door
+              SIMS Home Healthcare: 24/7 Doctor on Call in Dubai
             </h1>
 
-            <div className="space-y-2 pt-1 text-sm font-medium leading-relaxed text-white/90 sm:text-base">
-              {[
-                '24/7 Home Visits by Licensed Doctors, Nurses & Lab Technicians',
-                'From Sunset to Sunrise, Trusted Healthcare at Your Doorstep',
-                'Anywhere in Dubai, Anytime You Need Us — We Bring Healthcare to You',
-              ].map((item) => (
-                <div key={item} className="flex items-start gap-2">
-                  <span className="mt-1.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-sm border border-white/80" aria-hidden="true">
-                    <span className="h-1.5 w-1.5 rounded-sm bg-white" />
-                  </span>
-                  <span>{item}</span>
-                </div>
-              ))}
-            </div>
+            <p className="max-w-2xl pt-1 text-sm font-medium leading-relaxed text-white/90 sm:text-base">
+              DHA-licensed doctors, nurses and physiotherapists come to your home, hotel or office anywhere in Dubai.
+            </p>
 
-            <div className="pt-2">
+            <p className="pt-1 text-sm font-medium text-white/90">
+              Book a{' '}
+              <Link to="/services/doctor-at-home" className="font-black text-[#4fc3c0] underline underline-offset-4">
+                doctor at home in Dubai
+              </Link>
+              {' '}or see our{' '}
+              <Link to="/services/doctor-on-call" className="font-black text-[#4fc3c0] underline underline-offset-4">
+                doctor on call Dubai
+              </Link>
+              {' '}service.
+            </p>
+
+            <div className="flex flex-wrap gap-3 pt-2">
+              <a
+                href="tel:+971525231028"
+                className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-black tracking-wide text-[#003d4d] shadow-lg"
+              >
+                <FaPhoneAlt className="text-xs" aria-hidden="true" />
+                Call +971 52 523 1028
+              </a>
               <a
                 href="https://wa.me/971525231028?text=Hi%20SIMS%2C%20I%27d%20like%20to%20book%20a%20home%20doctor%20visit%20in%20Dubai."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#0f766e] px-6 py-3.5 text-sm font-black uppercase tracking-wide text-white shadow-[0_12px_28px_rgba(15,118,110,0.35)] transition hover:bg-[#0d9488] hover:shadow-[0_14px_32px_rgba(15,118,110,0.45)]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#0f766e] px-6 py-3.5 text-sm font-black tracking-wide text-white shadow-[0_12px_28px_rgba(15,118,110,0.35)] transition hover:bg-[#0d9488]"
               >
-                Book a Home Visit
-                <FaArrowRight className="text-xs" aria-hidden="true" />
+                WhatsApp us
               </a>
             </div>
           </div>
@@ -133,10 +141,10 @@ const UniqueHeroSection = () => {
             className="grid grid-cols-1 gap-4 lg:grid-cols-12 items-center"
           >
             <div className="lg:col-span-2 space-y-0.5 px-2">
-              <h2 className="text-base font-bold text-[#003d4d] flex items-center gap-2">
+              <p className="text-base font-bold text-[#003d4d] flex items-center gap-2">
                 <FaBriefcaseMedical className="text-[#25b8a7]" size={14} aria-hidden="true" />
                 Instant Intake
-              </h2>
+              </p>
               <p className="text-[11px] text-slate-600 font-medium">Request medical dispatch on-demand</p>
             </div>
 
@@ -223,9 +231,9 @@ const UniqueHeroSection = () => {
           </form>
         </div>
 
-        <div className="space-y-4">
+        <div className="space-y-4 rounded-[28px] border border-white/10 bg-[#01262e]/55 p-4 sm:p-5">
           <div className="flex items-center justify-between border-b border-white/10 pb-4">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-[#5eead4]">Clinical Capabilities</h2>
+            <p className="text-sm font-bold uppercase tracking-wider text-[#5eead4]">Clinical Capabilities</p>
             <a
               href="tel:+971525231028"
               className="text-xs font-bold text-white hover:text-[#25b8a7] flex items-center gap-2 transition-colors"
@@ -234,7 +242,7 @@ const UniqueHeroSection = () => {
             </a>
           </div>
 
-          <div className="min-h-[560px] sm:min-h-[420px] lg:min-h-[340px]">
+          <div className="min-h-[260px] lg:min-h-[280px]">
             {showStrip ? (
               <Suspense fallback={null}>
                 <HeroClinicalStrip />

@@ -1,15 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaPhoneAlt } from 'react-icons/fa';
+import { FaPhoneAlt, FaWhatsapp } from 'react-icons/fa';
 import Service from '../../assets/Service01.webp';
-import { Link } from 'react-router-dom';
-
-
-const bullets = [
-  '24/7 Licensed Doctors, Nurses & Lab Services – Wherever You Are in Dubai',
-  'Trusted Home Healthcare – Fast, Private & Professional Medical Support',
-  'From Doctor Visits to Lab Tests – Complete Care at Your Doorstep',
-];
+import { SERVICES_HUB_H1, SERVICES_HUB_INTRO } from '../../data/servicesHubContent';
 
 const ServiceHero = () => {
   return (
@@ -37,57 +30,42 @@ const ServiceHero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15 }}
             >
-              Certified Home Healthcare Services
+              DHA-licensed home healthcare
             </motion.span>
             <motion.h1
-              className="text-4xl font-black uppercase leading-[1.1] tracking-tight text-white lg:text-5xl"
+              className="text-4xl font-black leading-[1.1] tracking-tight text-white lg:text-5xl"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.25, duration: 0.7 }}
             >
-              Home Healthcare Services in Dubai
-              <span className="block text-[#4fc3c0]">Certified by DHA</span>
+              {SERVICES_HUB_H1}
             </motion.h1>
-            <Link to="/services/doctor-at-home" className="inline-block text-sm font-bold text-[#4fc3c0] underline">
-              doctor at home in Dubai
-            </Link>
+            <p className="max-w-xl text-sm font-medium leading-relaxed text-white/90 sm:text-base">
+              {SERVICES_HUB_INTRO}
+            </p>
           </div>
 
           <motion.div
-            className="space-y-4 rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 shadow-xl backdrop-blur-md"
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4 }}
-          >
-            {bullets.map((text, i) => (
-              <motion.div
-                key={text}
-                className="flex items-start gap-4"
-                initial={{ opacity: 0, x: -12 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.5 + i * 0.1 }}
-              >
-                <div className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded border border-[#25b8a7]/30 bg-[#25b8a7]/10 text-[8px] text-[#25b8a7]">
-                  ■
-                </div>
-                <p className="text-sm font-light leading-relaxed text-white/85">{text}</p>
-              </motion.div>
-            ))}
-          </motion.div>
-
-          <motion.div
-            className="pt-4"
+            className="flex flex-col gap-3 pt-2 sm:flex-row"
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.85 }}
+            transition={{ delay: 0.45 }}
           >
             <motion.a
               href="tel:+971525231028"
-              className="inline-flex items-center gap-3 rounded-2xl bg-white px-8 py-4 font-black tracking-wide text-[#003d4d] shadow-[0_10px_30px_rgba(0,0,0,0.3)]"
+              className="inline-flex items-center justify-center gap-3 rounded-2xl bg-white px-8 py-4 font-black tracking-wide text-[#003d4d] shadow-[0_10px_30px_rgba(0,0,0,0.3)]"
               whileHover={{ y: -3, scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <FaPhoneAlt /> +971 52 523 1028
+              <FaPhoneAlt /> Call +971 52 523 1028
+            </motion.a>
+            <motion.a
+              href="https://wa.me/971525231028"
+              className="inline-flex items-center justify-center gap-3 rounded-2xl border border-white/30 bg-white/10 px-8 py-4 font-black tracking-wide text-white"
+              whileHover={{ y: -3, scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+            >
+              <FaWhatsapp /> WhatsApp us
             </motion.a>
           </motion.div>
         </motion.div>
@@ -104,25 +82,6 @@ const ServiceHero = () => {
               alt="SIMS Home Healthcare"
               className="h-auto w-full rounded-[32px] object-contain object-center"
             />
-            {/* <motion.div
-              className="absolute bottom-8 left-8 flex items-center gap-4 rounded-3xl bg-white/95 p-6 text-[#003d4d] shadow-[0_20px_40px_rgba(0,0,0,0.3)] backdrop-blur-md"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.7 }}
-              whileHover={{ y: -4 }}
-            >
-              <div className="rounded-2xl bg-[#25b8a7]/10 p-4 text-center text-xs font-black leading-tight text-[#25b8a7]">
-                24/7
-                <br />
-                SERVICE
-              </div>
-              <div>
-                <p className="text-lg font-black leading-tight">30 MINUTES</p>
-                <p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">
-                  Anywhere in Dubai
-                </p>
-              </div>
-            </motion.div> */}
           </div>
         </motion.div>
       </div>

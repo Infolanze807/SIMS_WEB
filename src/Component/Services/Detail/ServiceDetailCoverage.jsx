@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaCheckCircle, FaUserCheck } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
+import { FaArrowRight, FaCheckCircle, FaUserCheck } from 'react-icons/fa';
 import AnimateInView, { fadeUp, staggerContainer } from '../AnimateInView';
 
 const DETAIL_FIELDS = [
@@ -9,7 +10,55 @@ const DETAIL_FIELDS = [
   { key: 'bestFor', label: 'Best for' },
 ];
 
-const ServiceDetailCoverage = ({ title, intro, items = [], idealFor = [] }) => {
+const CoverageLinks = ({ links, asMenu = false }) => {
+  if (asMenu) {
+    return (
+      <motion.div
+        className="grid grid-cols-1 gap-4 sm:grid-cols-2"
+        variants={staggerContainer}
+        initial="hidden"
+        animate="visible"
+      >
+        {links.map((item) => (
+          <motion.div key={item.to} variants={fadeUp} whileHover={{ y: -3 }}>
+            <div className="group relative flex h-full items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/95 p-5 shadow-[0_8px_32px_rgba(0,0,0,0.2)] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white hover:shadow-[0_16px_40px_rgba(0,0,0,0.25)]">
+              <span className="min-w-0">
+                <span className="block text-sm font-medium leading-relaxed text-slate-500">
+                  {item.hint || item.before.trim()}
+                </span>
+                <Link
+                  to={item.to}
+                  className="mt-1 inline-block text-[15px] font-black leading-snug text-brand-dark after:absolute after:inset-0"
+                >
+                  {item.label}
+                </Link>
+              </span>
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-accent/5 text-brand-accent transition-transform duration-300 group-hover:translate-x-0.5">
+                <FaArrowRight className="text-xs" />
+              </span>
+            </div>
+          </motion.div>
+        ))}
+      </motion.div>
+    );
+  }
+
+  return (
+    <div className="space-y-3">
+      {links.map((item) => (
+        <p key={item.to} className="text-sm font-medium leading-relaxed text-white/80">
+          {item.before}
+          <Link to={item.to} className="font-black text-white underline underline-offset-4">
+            {item.label}
+          </Link>
+          {item.after}
+        </p>
+      ))}
+    </div>
+  );
+};
+
+const ServiceDetailCoverage = ({ title, intro, items = [], idealFor = [], afterLinks = [], linksFirst = false }) => {
   if (!items.length && !idealFor.length) return null;
 
   const isDetailed = items.some((item) => item && typeof item === 'object');
@@ -34,7 +83,7 @@ const ServiceDetailCoverage = ({ title, intro, items = [], idealFor = [] }) => {
             <span className="inline-flex items-center gap-2 rounded-full border border-brand-accent/30 bg-brand-accent/15 px-3 py-1 text-[10px] font-black uppercase tracking-widest text-brand-accent-light">
               What We Cover
             </span>
-            <h2 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl">
+            <h2 className="text-balance text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl">
               {title}
             </h2>
           </div>
@@ -44,6 +93,8 @@ const ServiceDetailCoverage = ({ title, intro, items = [], idealFor = [] }) => {
             </p>
           )}
         </AnimateInView>
+
+        {linksFirst && afterLinks.length > 0 && <CoverageLinks links={afterLinks} asMenu />}
 
         {items.length > 0 && (
           <motion.div
@@ -154,6 +205,8 @@ const ServiceDetailCoverage = ({ title, intro, items = [], idealFor = [] }) => {
             </div>
           </AnimateInView>
         )}
+
+        {!linksFirst && afterLinks.length > 0 && <CoverageLinks links={afterLinks} />}
       </div>
     </section>
   );

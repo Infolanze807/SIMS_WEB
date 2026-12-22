@@ -8,15 +8,14 @@ import AnimateInView, { fadeUp, staggerContainer } from './AnimateInView';
 
 const ServicesGrid = () => {
   return (
-    <section className="w-full bg-[#FAFBFD] px-4 py-28 font-sans antialiased selection:bg-brand-accent/20 sm:px-6 lg:px-8">
+    <section className="w-full bg-[#F4FBFA] px-4 py-20 font-sans antialiased selection:bg-brand-accent/20 sm:px-6 lg:px-8 lg:py-24">
       <div className="mx-auto max-w-7xl">
-        <AnimateInView className="mx-auto mb-20 max-w-3xl space-y-4 text-center">
+        <AnimateInView className="mx-auto mb-12 max-w-3xl space-y-4 text-center">
           <div className="inline-flex items-center gap-2 rounded-full bg-brand-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-accent">
             <span>Certified by SIMS Home Healthcare</span>
           </div>
           <h2 className="text-3xl font-black leading-none tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-            Home Healthcare{' '}
-            <span className="relative inline-block text-brand-accent">Services in Dubai</span>
+            Our services
           </h2>
           <p className="mx-auto max-w-xl text-sm font-medium leading-relaxed text-slate-500 md:text-base">
             From Doctor Visits to Lab Tests — Complete Care at Your Doorstep

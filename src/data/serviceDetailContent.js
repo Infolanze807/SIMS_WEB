@@ -212,6 +212,7 @@ export const getServiceDetail = async (slug) => {
   const merged = mergeOverride(template, override);
   merged.slug = base.slug;
   merged.title = override.title ?? base.title;
+  merged.seoTitle = override.seoTitle ?? merged.seoTitle;
   merged.metaDescription = override.metaDescription ?? merged.metaDescription;
   merged.image = override.image ?? merged.hero?.image ?? base.image;
   merged.relatedSlugs = override.relatedSlugs ?? base.relatedSlugs;

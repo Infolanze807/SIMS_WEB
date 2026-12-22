@@ -2,45 +2,13 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import AnimateInView, { fadeUp } from './AnimateInView';
+import { SERVICES_HUB_PAGE_FAQS } from '../../data/servicesHubContent';
 
-const faqs = [
-  {
-    id: 1,
-    question: '1. What is the Doctor On Call service?',
-    answer:
-      'Our Doctor On Call service allows you to receive expert medical care at your home, hotel, or office in Dubai — available 24/7 for your convenience.',
-  },
-  {
-    id: 2,
-    question: '2. Can I request a pediatrician for my child at home or hotel?',
-    answer:
-      'Yes, we provide experienced pediatricians for home or hotel visits to ensure your child receives safe and comfortable care without the hassle of clinic visits.',
-  },
-  {
-    id: 3,
-    question: '3. What types of lab tests can be done at home?',
-    answer:
-      'We offer a wide range of lab tests at home including STD tests, NIPT, DNA, HIV, semen analysis, hormone tests, allergy & food intolerance tests, and more.',
-  },
-  {
-    id: 4,
-    question: '4. Are IV drips and vitamin injections safe at home?',
-    answer:
-      'Absolutely. All our IV therapies and vitamin injections are administered by licensed nurses using sterilized equipment and under doctor guidance.',
-  },
-  {
-    id: 5,
-    question: '5. Do you offer post-surgical care and physiotherapy at home?',
-    answer:
-      'Yes, our home care team provides post-surgical care, wound dressing, catheter management, and physiotherapy sessions based on your recovery plan.',
-  },
-  {
-    id: 6,
-    question: '6. Do you offer elderly and nursing care at home?',
-    answer:
-      'We specialize in elderly care services, including 24/7 nursing, medication management, hygiene care, and chronic illness support, all at home.',
-  },
-];
+const faqs = SERVICES_HUB_PAGE_FAQS.map((item, index) => ({
+  ...item,
+  id: index + 1,
+  question: `${index + 1}. ${item.question}`,
+}));
 
 const ServiceFAQs = () => {
   const [activeIndex, setActiveIndex] = useState(0);

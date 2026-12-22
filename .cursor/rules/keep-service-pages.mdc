@@ -1,0 +1,16 @@
+---
+description: Never remove visible service pages, header items, or listings
+alwaysApply: true
+---
+
+# Keep every visible service and page
+
+This is a standing instruction for all work on this site. Do not ask the user to repeat it.
+
+- Services that are currently shown on the site must stay visible.
+- Each service keeps its own page and URL. Do not merge, hide, or 301 one service page onto another.
+- Do not remove any page from the header, services grid, catalog, footer, sitemap, or any other listing.
+- SEO briefs that ask to redirect or drop a competing service URL do not override this rule unless the user explicitly asks to remove or redirect that page.
+- Explicit exception: `/services/home-visit-doctor` and `/services/home-visit-doctor/` 301 to `/services/doctor-at-home`. Keep the Home Visit Doctor listing in the header and catalog unless the user asks to remove it.
+
+Example: `/services/doctor-at-home` stays a live page and stays in the header.

@@ -139,7 +139,7 @@ export const PHYSIOTHERAPY_AT_HOME_DUBAI_ARTICLE = [
     type: 'paragraph',
     parts: [
       'A physiotherapy plan can sit alongside other care at home. Book a ',
-      { link: 'doctor at home', to: '/services/doctor-at-home' },
+      { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
       ' if you need a medical review, ',
       { link: 'nursing care at home', to: '/services/nursing-care-at-home' },
       ' after surgery, or a ',

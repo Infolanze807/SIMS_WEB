@@ -212,13 +212,16 @@ export const MANUAL_OVERRIDES = {
     ],
   },
   'lab-test-at-home': {
-    title: 'Lab Tests at Home in Dubai: Fast, DHA-Certified Blood Tests',
+    title: 'Lab Tests at Home Dubai: Blood Tests and Results - SIMS',
+    seoTitle: 'Lab Tests at Home Dubai: Blood Tests and Results - SIMS',
     metaDescription:
-      'Book lab tests at home in Dubai 24/7. DHA-licensed nurses collect blood & diagnostic samples at your doorstep with fast digital reports.',
+      'Book blood tests at home in Dubai. Trained staff collect samples and send them to DHA- and MOH-approved labs. Call or WhatsApp SIMS to arrange.',
     hero: {
       eyebrow: 'Available 24/7 Support',
-      headline: 'Lab Tests at Home in Dubai: Fast, DHA-Certified Blood Tests',
-      subheadline: 'Get Blood Tests and Lab Reports Without Leaving Home',
+      headline: 'Lab Tests at Home in Dubai',
+      subheadline:
+        'SIMS arranges blood and other lab tests at your home, hotel or office in Dubai. A trained nurse or phlebotomist visits at your chosen time, collects your samples and delivers them to accredited Labs. Results are sent by E-mail or WhatsApp within 12 to 24 Hours. Call or WhatsApp +971 52 523 1028.',
+      bookCtas: true,
       bullets: [
         'Same-day blood test collection at your home, office, or hotel. Results delivered digitally.',
         'Book now for hassle-free lab testing across Dubai with DHA-certified professionals.',
@@ -261,6 +264,14 @@ export const MANUAL_OVERRIDES = {
     stepsTitle: 'Lab at Home in 3 Easy Steps',
     stepsSubtitle:
       'Book in minutes. Our DHA-certified team collects your sample at home, hotel, or office across Dubai — safe, private, and professional.',
+    stepsLinks: [
+      {
+        before: 'Read ',
+        label: 'how home blood testing works',
+        to: '/blog/at-home-blood-tests-dubai-lab-quality-diagnostics',
+        after: '.',
+      },
+    ],
     steps: [
       {
         title: 'Reach Out Anytime',
@@ -289,8 +300,120 @@ export const MANUAL_OVERRIDES = {
         ],
       },
     ],
+    visitExpect: {
+      title: 'Preparation, fasting, sample handling and results',
+      phases: [
+        {
+          title: 'Preparation',
+          description:
+            'Tell us the test you need, your location, and your preferred time. Keep your Emirates ID or passport available if the laboratory asks for identification.',
+        },
+        {
+          title: 'Fasting',
+          description:
+            'If your test needs fasting, such as glucose or a lipid profile, avoid food and all drinks except plain water for 8 to 12 hours before collection. An early morning visit lets you eat soon after the sample is taken.',
+        },
+        {
+          title: 'Sample handling',
+          description:
+            'A trained nurse or phlebotomist collects the sample with sterile equipment. Samples are then sent to DHA- and MOH-approved laboratories for testing.',
+        },
+        {
+          title: 'Results and turnaround',
+          description:
+            'Results are sent by email or WhatsApp, usually within 12 to 24 hours. The timing can vary by test. NIPT results are usually available in 5 to 7 working days.',
+        },
+      ],
+      links: [
+        {
+          before: 'If you also need a consultation, book a ',
+          label: 'doctor at home in Dubai',
+          to: '/services/doctor-at-home',
+          after: '.',
+        },
+        {
+          before: 'Read more about ',
+          label: 'lab tests at home in Dubai',
+          to: '/blog/lab-tests-at-home-dubai-fast-accurate-convenient',
+          after: '.',
+        },
+      ],
+    },
     coverageTitle: 'Types of Lab Tests You Can Book from Home',
-    coverageIntro: '',
+    coverageIntro: 'Choose a home test below, or call SIMS to arrange another blood or lab test.',
+    coverageLinksFirst: true,
+    coverageLinks: [
+      {
+        before: 'For a wider screening, book a ',
+        hint: 'Wider screening for you or your family',
+        label: 'health checkup at home',
+        to: '/services/health-checkup-at-home',
+        after: '.',
+      },
+      {
+        before: 'Check hormone levels with ',
+        hint: 'Check thyroid, fertility, and other hormone levels',
+        label: 'hormone tests at home',
+        to: '/services/hormones-lab-test',
+        after: '.',
+      },
+      {
+        before: 'Review nutrient levels with ',
+        hint: 'Review vitamin and mineral levels',
+        label: 'vitamin and mineral tests',
+        to: '/services/vitamin-minerals-test-at-home',
+        after: '.',
+      },
+      {
+        before: 'Book ',
+        hint: 'Identify allergies and food reactions',
+        label: 'allergy and food intolerance tests',
+        to: '/services/allergy-food-intolerance-test',
+        after: '.',
+      },
+      {
+        before: 'Arrange ',
+        hint: 'Private fertility sample collection',
+        label: 'semen analysis at home',
+        to: '/services/semen-analysis',
+        after: '.',
+      },
+      {
+        before: 'Confirm pregnancy with a ',
+        hint: 'Confirm pregnancy with a blood test',
+        label: 'beta hCG pregnancy test',
+        to: '/services/beta-hcg-test-at-home',
+        after: '.',
+      },
+      {
+        before: 'Book discreet ',
+        hint: 'Discreet sample collection at your location',
+        label: 'STD tests at home',
+        to: '/std-test-at-home-dubai/',
+        after: '.',
+      },
+      {
+        before: 'Book a confidential ',
+        hint: 'Confidential testing with private results',
+        label: 'HIV test at home',
+        to: '/services/hiv-test-at-home',
+        after: '.',
+      },
+      {
+        before: 'For prenatal screening, see the ',
+        hint: 'Prenatal screening from a blood sample',
+        label: 'NIPT test at home',
+        to: '/services/nipt-test-at-home',
+        after: '.',
+      },
+      {
+        before: 'For identity or relationship testing, see the ',
+        hint: 'Identity or relationship sample collection',
+        label: 'DNA test at home',
+        to: '/services/dna-test-at-home',
+        after: '.',
+      },
+    ],
     coverage: [
       'CBC, ESR, CRP – For infections, inflammation, and general health',
       'Diabetes Tests – Fasting glucose, HbA1c',
@@ -321,6 +444,12 @@ export const MANUAL_OVERRIDES = {
     ],
     exploreTitle: 'All Services',
     exploreServices: [
+      {
+        title: 'Health Checkup at Home',
+        description:
+          'Book a health checkup at home in Dubai, including blood panels and family screening packages.',
+        slug: 'health-checkup-at-home',
+      },
       {
         title: 'STD Test at Home',
         description:
@@ -468,6 +597,13 @@ export const MANUAL_OVERRIDES = {
         'Looking for a “NIPT test at home”, “NIPT test near me”, or trusted “NIPT test Dubai”? SIMS Home Healthcare offers expectant parents a safe, stress-free, and private way to complete their Non-Invasive Prenatal Testing (NIPT) without visiting a clinic.',
         'Our DHA-certified nurses visit you at your preferred location—home, hotel, or office—to collect a small blood sample using hygienic, pain-minimized techniques. This advanced test screens for common chromosomal conditions such as Down syndrome (Trisomy 21), Trisomy 18, and Trisomy 13, typically as early as week 10 of pregnancy.',
         'We prioritize your privacy, comfort, and convenience, ensuring you get accurate prenatal screening with lab-certified results—without delays or stress.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose NIPT Test at Home in Dubai?',
@@ -667,6 +803,13 @@ export const MANUAL_OVERRIDES = {
         'Searching for “DNA test at home Dubai”, “DNA test near me”, or “DNA test Dubai”? SIMS Home Healthcare provides expert at-home DNA testing services designed for privacy, convenience, and reliability.',
         'Whether you need a paternity test, maternity test, legal DNA test, or ancestry test, we send trained DHA-certified professionals to your home, office, or hotel to collect the required samples with care and confidentiality.',
         'All samples are processed in certified genetics laboratories, ensuring accurate and court-admissible results (if needed). From personal peace of mind to legal documentation, we make DNA testing in Dubai simple and secure.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose DNA Test at Home in Dubai?',
@@ -868,6 +1011,13 @@ export const MANUAL_OVERRIDES = {
         'Are you searching for “HIV test at home Dubai,” “HIV test near me,” or “confidential HIV testing in Dubai”? SIMS Home Healthcare offers a convenient and confidential HIV testing service from the comfort of your home, hotel, or office.',
         'Our DHA-licensed medical professionals ensure hygienic, secure sample collection with complete discretion. Whether you’re looking for peace of mind, routine screening, or testing after exposure, we deliver fast and accurate results—without the stress of visiting a clinic.',
         'Dubai residents rely on us for private HIV testing using lab-validated methods, with reports delivered confidentially within 12 to 24 hours.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose HIV Test at Home in Dubai?',
@@ -1078,6 +1228,13 @@ export const MANUAL_OVERRIDES = {
         'Searching for “semen analysis at home in Dubai” or “semen analysis near me”? SIMS Home Healthcare brings confidential, certified semen testing to the privacy of your home, hotel, or office anywhere in Dubai.',
         'Our DHA-licensed healthcare professionals collect your sample using sterile, medically approved kits. Whether you’re evaluating fertility, verifying a vasectomy result, or undergoing general male health testing, our process is quick, safe, and completely private.',
         'We understand the sensitivity of this service—so we handle every step with discretion, professionalism, and compassion.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose Our Semen Analysis at Home in Dubai?',
@@ -1286,6 +1443,13 @@ export const MANUAL_OVERRIDES = {
         'Looking for a “hormones lab test at home in Dubai” or “hormone blood test near me”? SIMS Home Healthcare offers a reliable at-home testing service, allowing you to check your hormone levels without visiting a clinic.',
         'Whether you’re experiencing fatigue, mood changes, weight issues, menstrual irregularities, or fertility concerns, our DHA-certified professionals collect your sample at your preferred location—home, hotel, or office.',
         'We provide lab-processed, confidential reports covering a wide range of hormone markers. Ideal for men, women, and teens seeking accurate insights into thyroid, reproductive, stress, or metabolic health.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose Our Hormone Lab Test at Home in Dubai?',
@@ -1493,6 +1657,13 @@ export const MANUAL_OVERRIDES = {
         'Searching for an “allergy test at home in Dubai”, “food intolerance test near me”, or “allergy blood test Dubai”? SIMS Home Healthcare offers professional at-home allergy and food intolerance testing with accurate, lab-verified results.',
         'Whether you experience bloating, skin reactions, digestive discomfort, chronic fatigue, or unexplained symptoms after eating, our DHA-certified medical professionals collect your blood sample discreetly at your home, hotel, or office.',
         'We process samples in DHA-approved laboratories and deliver confidential digital reports covering common food allergens, environmental triggers, and intolerance markers—helping you make informed dietary and lifestyle choices.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose Our Allergy & Food Intolerance Test at Home in Dubai?',
@@ -1710,6 +1881,13 @@ export const MANUAL_OVERRIDES = {
         'Searching for a “Beta HCG pregnancy test at home” or “pregnancy blood test near me” in Dubai? SIMS Home Healthcare offers professional at-home pregnancy confirmation testing with fast and accurate results.',
         'Whether you suspect pregnancy or require confirmation for medical purposes, our DHA-certified medical staff will collect your sample discreetly at your preferred location—home, hotel, or office.',
         'We test for Beta HCG (human chorionic gonadotropin), a hormone produced in early pregnancy. The results are highly accurate and digitally delivered within 24–48 hours.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose Our Beta HCG Test at Home in Dubai?',
@@ -1910,6 +2088,13 @@ export const MANUAL_OVERRIDES = {
         'Searching for a “vitamin & minerals test at home,” “vitamin test near me,” or “vitamin and mineral test Dubai”? SIMS Home Healthcare brings lab-grade diagnostics to your doorstep.',
         'Whether you’re experiencing fatigue, hair thinning, bone pain, or general weakness, a micronutrient test can help identify deficiencies in essential vitamins and minerals. Our DHA-licensed medical professionals visit your location and collect your blood sample discreetly and safely. All samples are processed in DHA-approved labs with accurate results delivered digitally within 24–48 hours.',
         'Ideal for anyone looking to assess their nutritional status, boost immunity, or support chronic health conditions with actionable lab insights.',
+        {
+          parts: [
+            { text: 'See every home test on our ' },
+            { text: 'lab tests at home', to: '/services/lab-test-at-home' },
+            { text: ' page.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose Our At-Home Vitamin & Minerals Test in Dubai?',
@@ -4396,236 +4581,248 @@ export const MANUAL_OVERRIDES = {
     },
   },
   'doctor-at-home': {
-    title: 'Doctor at Home in Dubai: 24/7 Fast & Trusted Medical Care',
+    title: 'Doctor at Home Dubai: 24/7 DHA-Licensed Visits - SIMS',
+    seoTitle: 'Doctor at Home Dubai: 24/7 DHA-Licensed Visits - SIMS',
     metaDescription:
-      'Skip the clinic waiting room with our 24/7 doctor at home service in Dubai. Certified doctors, rapid arrival & personalized care anywhere in Dubai.',
+      'Book a DHA-licensed doctor to visit your home, hotel or office in Dubai, 24/7. Call or WhatsApp SIMS Home Healthcare for non-emergency care.',
     hero: {
-      eyebrow: 'Available 24/7 Support',
-      headline: 'Doctor at Home in Dubai: 24/7 Fast & Trusted Medical Care',
-      subheadline: 'Convenient, Safe & On-Demand Medical Care – Right at Your Door',
-      bullets: [
-        'DHA-certified doctors for urgent care, illness, chronic conditions & more—anytime, anywhere.',
-        'Get doctor home visits across Dubai—at your home, hotel, or office, day or night.',
-        'Skip the clinic. Receive expert medical attention at your location—fast, discreet & professional.',
-      ],
+      eyebrow: 'Available 24/7',
+      headline: 'Doctor at Home in Dubai: 24/7 DHA-Licensed Home Visits',
+      subheadline:
+        'SIMS Home Healthcare sends a DHA-licensed doctor to your home, hotel or office in Dubai for non-emergency care, 24 hours a day. Call or WhatsApp +971 52 523 1028, share your location and symptoms, and the team arranges the visit. The doctor usually arrives within 30–45 minutes, depending on your location in Dubai, and the team confirms the fee before dispatch. In an emergency, call 998.',
+      bullets: [],
+      bookCtas: true,
+      openingLink: {
+        before: 'Need a doctor tonight or after hours? See our ',
+        label: '24/7 doctor on call',
+        to: '/services/doctor-on-call',
+        after: ' service.',
+      },
     },
-    intro: {
-      eyebrow: 'About Our Doctor at Home Services in Dubai',
-      title: 'Convenient, Safe & On-Demand Medical Care – Right at Your Door',
-      paragraphs: [
-        'Searching for “Doctor at Home in Dubai”, “doctor near me” or “home visit doctor Dubai”? We’ve got you covered.',
-        'Our Doctor at Home service offers personalized, clinic-level care without you having to leave your location. Whether you’re managing flu symptoms, chronic conditions, or need urgent care, our DHA-licensed doctors come to your home, hotel, or office—24/7.',
-        'From health checks to diagnosis and prescriptions, you’ll receive professional care in a private, stress-free setting. Our mission is to deliver fast, reliable, and compassionate healthcare that fits your lifestyle.',
-      ],
-    },
-    reasonsTitle: 'Our doctors and DHA licence',
-    reasonsEyebrow: 'DHA licence',
-    reasonsSubtitle: '',
-    reasons: [
+    stepsTitle: 'How to book a doctor at home in Dubai (3 numbered steps)',
+    stepsSubtitle: 'Three steps: call or WhatsApp, share your location and symptoms, and the team arranges the visit.',
+    stepsLinks: [
       {
-        title: 'DHA-Licensed Doctors',
-        description:
-          'Every physician is registered and credentialed with the Dubai Health Authority.',
-      },
-      {
-        title: '30–45 Minute Response',
-        description: 'Most areas of Dubai covered.',
-      },
-      {
-        title: '24/7, 365 Days',
-        description: 'Including weekends and public holidays.',
-      },
-      {
-        title: 'One-Visit Convenience',
-        description:
-          'Consultation, lab tests, and IV therapy arranged in the same visit.',
+        before: 'Read the ',
+        label: 'step-by-step guide to a home doctor visit',
+        to: '/blog/home-doctor-visit-dubai-step-by-step-guide',
+        after: '.',
       },
     ],
-    stepsSubtitle:
-      'Book in minutes. Our DHA-certified doctor arrives at your location across Dubai — fast, private, and professional.',
     steps: [
       {
-        title: 'Book 24/7',
-        description:
-          'Call or WhatsApp us anytime. Share your location, symptoms, and preferred time.',
-        points: [
-          'Fast & discreet',
-          'Consultation-based care',
-          'No waiting rooms',
-          'Safe, private & convenient',
-        ],
+        title: 'Call or WhatsApp',
+        description: 'Call or WhatsApp +971 52 523 1028, 24 hours a day.',
+        points: ['Share your location', 'Describe your symptoms', 'Confirm a home, hotel or office visit'],
       },
       {
-        title: 'Doctor Arrives',
-        description: 'Our DHA-certified doctor comes to you within 30–45 mins, fully equipped.',
-        points: [
-          'Fast & discreet',
-          'Consultation-based care',
-          'No waiting rooms',
-          'Safe, private & convenient',
-        ],
+        title: 'The team arranges the visit',
+        description: 'SIMS confirms the visit details and sends a DHA-licensed doctor to you.',
+        points: ['Home, hotel or office', 'Non-emergency care', 'Fee confirmed before dispatch'],
       },
       {
-        title: 'Receive Care',
-        description:
-          'Our doctor conducts a comprehensive physical evaluation in the comfort of your home. You’ll receive immediate diagnostic clarity and an instant digital prescription, backed by dedicated aftercare to monitor your recovery.',
-        points: [
-          'Fast & discreet personalized care',
-          'Comprehensive consultation-based treatment',
-          ' No waiting rooms, hassle, or delay',
-          // 'Safe, private & convenient',
-        ],
+        title: 'The doctor visits you',
+        description: 'The doctor assesses you where you are and explains the next steps.',
+        points: ['Consultation at your location', 'Prescription if needed', 'Follow-up advice'],
       },
     ],
-    coverageIntro: 'We provide full-spectrum non-emergency medical care at your location:',
+    visitExpect: {
+      title: 'What happens during a home doctor visit',
+      phases: [
+        {
+          title: 'On arrival',
+          description: 'The doctor confirms your symptoms and medical history at your home, hotel or office.',
+        },
+        {
+          title: 'During the visit',
+          description: 'The doctor examines you, explains the findings, and advises on treatment for non-emergency care.',
+        },
+        {
+          title: 'After the visit',
+          description: 'You receive guidance on medicines, rest, and whether a test, drip, or follow-up is needed.',
+        },
+      ],
+      links: [
+        {
+          before: 'If samples are needed, the doctor can arrange ',
+          label: 'blood tests at home',
+          to: '/services/lab-test-at-home',
+          after: '.',
+        },
+        {
+          before: 'If fluids are needed, ask about an ',
+          label: 'IV drip at home in Dubai',
+          to: '/services/iv-therapies',
+          after: '.',
+        },
+      ],
+    },
+    coverageTitle: 'What a home doctor can help with',
+    coverageIntro: 'A home doctor visit is for non-emergency care at your location:',
     coverage: [
       'Fever, flu, cold, and infections',
       'Stomach pain, diarrhea, or food poisoning',
       'Migraine and headache treatment',
-      'Blood pressure & sugar checks',
+      'Blood pressure and sugar checks',
       'Skin infections, rashes, and allergies',
       'Minor injuries and wound care',
       'Respiratory issues or asthma support',
       'Medical prescriptions and health assessments',
       'Routine health checkups',
-      'Women’s and pediatric care',
     ],
-    idealFor: [
-      'Busy professionals',
-      'Elderly patients',
-      'Tourists and travelers',
-      'Families with children',
-      'Chronic illness management',
-    ],
-    exploreTitle: 'Explore more of our home health offerings:',
-    exploreServices: [
+    coverageLinks: [
       {
-        title: 'Doctor on Call',
-        description:
-          'Need a doctor tonight, at the weekend, or on a public holiday? Book an urgent, same-day doctor on call visit in Dubai.',
-        slug: 'doctor-on-call',
+        before: 'See more ',
+        label: 'conditions a home doctor can treat',
+        to: '/blog/conditions-treated-doctor-at-home-dubai',
+        after: '.',
       },
       {
-        title: 'IV Therapy at Home',
-        description:
-          'Receive IV therapy in the comfort of your home with expert care. Our licensed professionals provide safe, effective treatments for hydration, recovery, and wellness, tailored to your needs.',
-        slug: 'iv-therapies',
+        before: 'If you need hands-on recovery support, book ',
+        label: 'physiotherapy at home',
+        to: '/services/physiotherapy-at-home',
+        after: '.',
       },
       {
-        title: 'Lab Tests at Home',
-        description:
-          'Get lab tests done at home with ease and accuracy. Our certified team ensures safe sample collection. Quick, reliable reports delivered straight to you without visiting a clinic.',
-        slug: 'lab-test-at-home',
-      },
-      // {
-      //   title: 'Doctor for Elderly Care',
-      //   description:
-      //     'Compassionate doctors for elderly care at home ensure comfort, safety, and personalized treatment. From routine checkups to chronic care, we provide trusted medical support for seniors.',
-      //   slug: 'elderly-care',
-      // },
-      // {
-      //   title: 'Pediatrician at Home',
-      //   description:
-      //     'Expert pediatricians at home provide gentle, child-friendly care. From newborn checkups to illness management, we ensure your little one’s health and comfort in a safe, familiar environment.',
-      //   slug: 'pediatrician-at-home',
-      // },
-      // {
-      //   title: 'Physiotherapy at Home',
-      //   description:
-      //     'Professional physiotherapy at home helps restore mobility, relieve pain, and support recovery. Get personalized exercises and hands-on care in the comfort of your own space.',
-      //   slug: 'physiotherapy-at-home',
-      // },
-      // {
-      //   title: 'Pediatrician on Call',
-      //   description:
-      //     'Get instant access to experienced pediatricians on call, anytime you need. From urgent advice to medical guidance, ensure your child’s health is always in safe hands.',
-      //   slug: 'pediatrician-on-call',
-      // },
-      {
-        title: 'Wound Care & Dressing',
-        description:
-          'Fast and reliable prescription delivery service to your doorstep. Get your medicines on time without hassle, ensuring convenience, safety, and uninterrupted treatment at home.',
-        slug: 'wound-care',
-      },
-      {
-        title: 'Prescription Delivery',
-        description:
-          'Fast and reliable prescription delivery service to your doorstep. Get your medicines on time without hassle, ensuring convenience, safety, and uninterrupted treatment at home.',
-        slug: 'medication-management',
+        before: 'For ongoing support after a visit, see ',
+        label: 'home nursing care',
+        to: '/services/nursing-care-at-home',
+        after: '.',
       },
     ],
-    testimonials: [
+    idealFor: [],
+    emergency: {
+      title: 'When not to book a home visit (call 998: chest pain, severe breathing difficulty, stroke signs, heavy bleeding, seizures, loss of consciousness)',
+      intro: 'Call 998 for emergency care. Do not wait for a home doctor if you have:',
+      items: [
+        'Chest pain',
+        'Severe breathing difficulty',
+        'Stroke signs',
+        'Heavy bleeding',
+        'Seizures',
+        'Loss of consciousness',
+      ],
+    },
+    compare: {
+      title: 'Doctor at home, clinic, telemedicine or emergency room?',
+      intro: 'Use this guide to choose the right type of care.',
+      columns: ['Option', 'Best for', 'What to do'],
+      rows: [
+        ['Doctor at home', 'Non-emergency illness at home, hotel or office', 'Call or WhatsApp SIMS to book a visit'],
+        ['Clinic', 'When you can travel and wait to be seen', 'Visit a local clinic'],
+        ['Telemedicine', 'Advice when a physical examination is not needed', 'Book a remote consult if offered'],
+        ['Emergency room', 'Chest pain, stroke signs, severe breathing difficulty, heavy bleeding, seizures, or loss of consciousness', 'Call 998'],
+      ],
+    },
+    familiesServed: {
+      eyebrow: 'Who we visit',
+      title: 'Who uses our service',
+      paragraphs: [
+        'Residents, families, older adults, and professionals book a doctor at home when travel to a clinic is hard.',
+        {
+          parts: [
+            { text: 'Hotel guests can also book a ' },
+            { text: 'doctor at hotel in Dubai', to: '/services/doctor-at-hotel' },
+            { text: '.' },
+          ],
+        },
+      ],
+    },
+    coverAreas: {
+      title: 'Where we visit',
+      intro: 'SIMS visits homes, hotels, and offices across Dubai, including:',
+      areas: [
+        { title: 'Downtown Dubai', description: 'Home, hotel, and office visits in Downtown Dubai.' },
+        { title: 'Dubai Marina & JBR', description: 'Doctor visits for residents and hotel guests.' },
+        { title: 'Palm Jumeirah', description: 'Home and hotel visits on the Palm.' },
+        { title: 'Jumeirah & Umm Suqeim', description: 'Home visits along Jumeirah and Umm Suqeim.' },
+        { title: 'Deira & Bur Dubai', description: 'Home, hotel, and office visits in older Dubai districts.' },
+        { title: 'Al Barsha & Sheikh Zayed Road', description: 'Visits near Al Barsha and Sheikh Zayed Road.' },
+        { title: 'Business Bay', description: 'Home and office visits in Business Bay.' },
+        { title: 'Arabian Ranches', description: 'Home visits for families in Arabian Ranches.' },
+        { title: 'JVC', description: 'Home visits in Jumeirah Village Circle.' },
+      ],
+      note: 'Share your building, hotel, or office location when you call or WhatsApp. The team confirms coverage for your address.',
+    },
+    fees: {
+      title: 'Fees and insurance',
+      paragraphs: [
+        'Home doctor consultation in Dubai starts from AED 199 with SIMS Home Healthcare. The final cost can change if the visit needs extra tests, treatment, or procedures. Call or WhatsApp +971 52 523 1028 and the team confirms the fee before the visit.',
+        'We accept cash, cards, Apple Pay, payment link, and Amex.',
+        'Insurance cover depends on your policy. Ask your insurer, and we can provide an invoice and medical report if you need to make a claim.',
+      ],
+    },
+    reasonsTitle: 'Our doctors and DHA licence',
+    reasonsEyebrow: 'DHA licence',
+    reasonsSubtitle: 'SIMS Home Healthcare is licensed by the Dubai Health Authority, licence no. 6394609.',
+    reasonsLink: {
+      before: 'Meet ',
+      label: 'our doctors and DHA licence',
+      to: '/about',
+      after: '.',
+    },
+    reasons: [
       {
-        name: 'Fatima Al Mazrouei',
-        initials: 'FA',
-        role: 'Patient',
-        location: 'Dubai',
-        text: "The home visit service was a blessing when I coundn't move due to back pain. The Docter was very attentive and professional. SIMS Home Healthcare is truly reliable and best .",
+        title: 'DHA-licensed doctors',
+        description: 'Every physician is registered and credentialed with the Dubai Health Authority.',
       },
       {
-        name: 'Omar Khan',
-        initials: 'OK',
-        role: 'Patient',
-        location: 'Dubai',
-        text: 'I booked a docter for my grandmother who was feeling unwell. The docter came home within 45 minutes and provided excellent care. Thank you for the quick response.',
+        title: 'Home, hotel or office',
+        description: 'The doctor visits your location in Dubai for non-emergency care.',
       },
       {
-        name: 'Ayesha Hassan',
-        initials: 'AH',
-        role: 'Patient',
-        location: 'Dubai',
-        text: 'Great service for people like me who avoid hospitals unless absolutely necessary. The docter was DHA-certified and gave mee a full check-up at home. Very convenient.Tysm SIMS!.',
+        title: '24/7 booking',
+        description: 'Call or WhatsApp any time, including weekends and public holidays.',
+      },
+      {
+        title: 'Clear next steps',
+        description: 'The doctor explains findings, prescriptions, tests, or when hospital care is needed.',
+      },
+    ],
+    faqsTitle: 'Frequently asked questions',
+    faqs: [
+      {
+        question: 'How do I book a doctor at home in Dubai?',
+        answer:
+          'Call or WhatsApp +971 52 523 1028, share your location and symptoms, and the team arranges the visit.',
+      },
+      {
+        question: 'Are your doctors DHA-licensed?',
+        answer: 'Yes. SIMS Home Healthcare doctors are DHA-licensed. Facility licence no. 6394609.',
+      },
+      {
+        question: 'Can a doctor visit my hotel or office?',
+        answer: 'Yes. Doctor at home visits cover homes, hotels, and offices in Dubai.',
+      },
+      {
+        question: 'When should I call 998 instead of booking a home visit?',
+        answer:
+          'Call 998 for chest pain, severe breathing difficulty, stroke signs, heavy bleeding, seizures, or loss of consciousness.',
+      },
+      {
+        question: 'How much does a doctor at home visit cost?',
+        answer:
+          'Home doctor consultation starts from AED 199. Extra tests or treatment can change the final cost. The team confirms the fee when you book.',
+      },
+      {
+        question: 'Do you accept insurance?',
+        answer:
+          'Insurance cover depends on your policy. We can provide an invoice and medical report for a claim.',
       },
     ],
     cta: {
-      title:
-        'Get A DHA Certified Doctors For Immediate Assistance 24 Hours, 365 Days, Even On Public Holidays',
+      title: 'Book a doctor at home in Dubai',
       description:
-        'At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.',
-      buttonText: 'Your Wellness Is Just A Call Away',
+        'Call or WhatsApp +971 52 523 1028 for non-emergency care at your home, hotel or office. In an emergency, call 998.',
+      bookCtas: true,
+      contactLink: {
+        before: 'Or ',
+        label: 'contact SIMS',
+        to: '/contact',
+        after: '.',
+      },
     },
-    faqs: [
-      {
-        question: '1. How fast can a doctor reach me?',
-        answer:
-          'Most visits in Dubai are completed within 30–45 minutes of your call, 24 hours a day, including holidays.',
-      },
-      {
-        question: '2. Are your doctors licensed?',
-        answer:
-          'Yes, our doctors are DHA-licensed and fully credentialed to practice in Dubai.',
-      },
-      {
-        question: '3. What payment methods do you accept?',
-        answer:
-          'We accept cash, all kinds of cards, Apple Pay, payment link, and Amex.',
-      },
-      {
-        question: '4. Do your doctors bring their own equipment?',
-        answer:
-          'Yes, our doctors travel with sterile, fully equipped medical kits for diagnosis and on-the-spot treatment.',
-      },
-      {
-        question: '5. What conditions can a home doctor treat?',
-        answer:
-          'A home doctor from SIMS Home Healthcare can treat fever, infections, flu, minor injuries, chronic disease follow-ups, post-surgery checkups, and general health concerns, with the option to refer patients to a specialist if needed.',
-      },
-      {
-        question: '6. How long does it take for a doctor to arrive at home?',
-        answer: 'A doctor from SIMS Home Healthcare typically arrives at your home within 1 hour of booking, depending on your area of Dubai, with faster response for urgent cases.',
-
-      },
-      {
-        question: '7. Can a doctor prescribe medication during a home visit?',
-        answer:
-          "Yes, doctors from SIMS Home Healthcare can assess your condition, prescribe medication during the home visit, and arrange medicine delivery if required, so you don't need to visit a pharmacy separately.",
-      },
-      {
-        question: '8. How much does a doctor at home visit cost in Dubai?',
-        answer:
-          'Home doctor consultation in Dubai starts from just AED 199 with SIMS Home Healthcare. The final cost may vary depending on any additional medical tests, treatments, or procedures required during your home visit.',
-      }
-    ],
+    layout: 'doctor-at-home',
   },
   'pediatrician-at-home': {
     hero: {
@@ -5017,18 +5214,27 @@ export const MANUAL_OVERRIDES = {
   //   ],
   // },
   'doctor-at-hotel': {
-    title: 'Doctor at Hotel in Dubai: 24/7 Fast & DHA-Certified Care',
+    title: 'Doctor at Hotel Dubai: 24/7 Hotel Room Visits - SIMS',
+    seoTitle: 'Doctor at Hotel Dubai: 24/7 Hotel Room Visits - SIMS',
     metaDescription:
-      'Get a trusted DHA-certified doctor at hotel in Dubai 24/7. Fast room visits, prescriptions & treatments across all Dubai hotels & resorts.',
+      'A doctor can visit your Dubai hotel room for non-emergency care. Share your hotel and room number and call or WhatsApp SIMS. Available 24/7.',
     hero: {
-      eyebrow: 'Available 24/7 Support',
-      headline: 'Doctor at Hotel in Dubai: 24/7 Fast & DHA-Certified Care',
-      subheadline: 'Medical Assistance When You Need It – Straight to Your Hotel Room',
+      eyebrow: 'Available 24/7',
+      headline: 'Doctor at Your Hotel in Dubai: 24/7 Room Visits',
+      subheadline:
+        'Feeling unwell on your trip? SIMS can send a DHA-licensed doctor to your hotel room in Dubai for non-emergency care. Call or WhatsApp +971 52 523 1028 with your hotel name, room number and a contact number. The doctor usually arrives within 30–45 minutes, depending on your hotel location in Dubai. For emergencies call 998.',
       bullets: [
         'DHA-licensed doctors available 24/7 for in-room consultations, diagnosis, and treatment.',
         'Book doctor visits to your hotel room—safe, fast, discreet & personalized healthcare.',
         'Get professional medical care in Dubai hotels—flu, infections, checkups & more.',
       ],
+      bookCtas: true,
+      openingLink: {
+        before: 'Staying at a residence rather than a hotel? See our ',
+        label: 'doctor at home in Dubai',
+        to: '/services/doctor-at-home',
+        after: '.',
+      },
     },
     intro: {
       eyebrow: 'About Our Doctor at Hotel Services in Dubai',
@@ -5037,6 +5243,13 @@ export const MANUAL_OVERRIDES = {
         'Searching for “doctor at hotel in Dubai”, “hotel medical service near me” or “doctor visit in Dubai hotel”? You’re in the right place.',
         'Our Doctor at Hotel service delivers fast and professional medical care to your hotel room—24/7, anywhere in Dubai. Whether you’re a tourist, business traveler, or on vacation, we ensure you get the healthcare you need without the stress of finding a clinic or navigating the city.',
         'Each consultation is handled by a DHA-certified physician, equipped to diagnose and treat a range of conditions on the spot. From fever and flu to stomach issues or travel-related fatigue, our focus is your comfort, privacy, and quick recovery.',
+        {
+          parts: [
+            { text: 'If you need a doctor at your residence rather than a hotel, see our ' },
+            { text: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+            { text: ' service.' },
+          ],
+        },
       ],
     },
     reasonsTitle: 'Why Choose Our Doctor at Hotel Service?',
@@ -5063,6 +5276,14 @@ export const MANUAL_OVERRIDES = {
     stepsTitle: 'How It Works – Doctor at Hotel in 3 Simple Steps',
     stepsSubtitle:
       'Book in minutes. A DHA-certified doctor arrives at your hotel room across Dubai — fast, private, and professional.',
+    stepsLinks: [
+      {
+        before: 'Travelling in Dubai? Read about a ',
+        label: 'doctor at hotel in Dubai for tourists',
+        to: '/blog/doctor-at-hotel-dubai-for-tourists',
+        after: '.',
+      },
+    ],
     steps: [
       {
         title: 'Book Instantly',
@@ -5088,6 +5309,26 @@ export const MANUAL_OVERRIDES = {
     coverageTitle: 'Conditions We Treat at Your Hotel',
     coverageIntro:
       'Our hotel doctor service covers a wide range of non-emergency medical issues:',
+    coverageLinks: [
+      {
+        before: 'If samples are needed, we can arrange ',
+        label: 'blood tests at your hotel',
+        to: '/services/lab-test-at-home',
+        after: '.',
+      },
+      {
+        before: 'If fluids are needed, ask about ',
+        label: 'IV therapy at your hotel',
+        to: '/services/iv-therapies',
+        after: '.',
+      },
+      {
+        before: 'Staying in the Marina? Read about ',
+        label: 'IV therapy at a Dubai Marina hotel',
+        to: '/blog/iv-therapy-at-hotel-dubai-marina',
+        after: '.',
+      },
+    ],
     coverage: [
       'Fever, cold, and flu symptoms',
       'Stomach pain, food poisoning, or nausea',
@@ -5109,6 +5350,12 @@ export const MANUAL_OVERRIDES = {
     ],
     coverAreas: {
       title: 'Doctor at Hotel — Areas We Cover in Dubai',
+      link: {
+        before: 'See how care works as ',
+        label: 'healthcare at your hotel doorstep',
+        to: '/blog/healthcare-at-your-doorstep-dubai-hotels-doctors-on-call',
+        after: '.',
+      },
       // intro: 'Our doctors are dispatched to hotels across every major area of Dubai, including:',
       areas: [
         {
@@ -5228,6 +5475,13 @@ export const MANUAL_OVERRIDES = {
       description:
         'At SIMS Home Healthcare, we provide round-the-clock access to DHA-certified doctors, ensuring you receive expert medical care whenever you need it. Whether it’s late at night, a weekend, or a public holiday, our team is always ready to assist you. We specialize in urgent consultations, home visits, and hotel care, offering trusted and timely healthcare solutions. Your health is our top priority — anytime, anywhere.',
       buttonText: 'Your Wellness Is Just A Call Away',
+      bookCtas: true,
+      contactLink: {
+        before: 'Or ',
+        label: 'contact SIMS',
+        to: '/contact',
+        after: '.',
+      },
     },
     faqsTitle: 'Doctor at Hotel Frequently Asked Questions',
     faqs: [

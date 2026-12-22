@@ -22,6 +22,8 @@ export const PERSISTENT_ACIDITY_STOMACH_PAIN_ARTICLE = [
     type: 'paragraph',
     parts: [
       'In a fast-paced urban environment like Dubai, acute digestive distress often conflicts with daily responsibilities. Navigating heavy traffic along major arteries like Sheikh Zayed Road or Al Khail Road while managing severe stomach discomfort or nausea presents a significant hurdle to visiting an outpatient clinic. Requesting a ',
+      { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+      ' or a ',
       { link: 'DHA-licensed physician', to: '/services/doctor-on-call' },
       ' via SIMS Home Healthcare (located in Al Barsha 1, DHA License No. 6394609) provides comprehensive physical examinations, doorstep laboratory diagnostics, and targeted intravenous (IV) medical relief direct to your residence, office, or hotel room within 30 to 45 minutes.',
     ],

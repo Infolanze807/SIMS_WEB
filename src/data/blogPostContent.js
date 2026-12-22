@@ -375,7 +375,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'At-home blood testing is a concierge healthcare service where certified medical professionals collect diagnostic blood samples directly at your residence, hotel room, or office across Dubai.',
+          'At-home blood testing is a concierge healthcare service where certified medical professionals collect diagnostic blood samples directly at your residence, hotel room, or office across Dubai. Book collection through our ',
+          { link: 'lab tests at home in Dubai', to: '/services/lab-test-at-home' },
+          ' page.',
         ],
       },
       {
@@ -1031,7 +1033,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Wellness and IV therapy at hotels in Dubai Marina give travelers a practical way to recover from fatigue, support energy, and look after their health during a stay. With care that comes to the room, you can enjoy Dubai with less worry about finding a clinic.',
+          'Wellness and IV therapy at hotels in Dubai Marina give travelers a practical way to recover from fatigue, support energy, and look after their health during a stay. With care that comes to the room, you can enjoy Dubai with less worry about finding a clinic. If you also need a doctor visit, book a ',
+          { link: 'doctor at hotel in Dubai', to: '/services/doctor-at-hotel' },
+          '.',
         ],
       },
       {
@@ -1984,7 +1988,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Home doctor visits in Dubai have made it possible to receive genuine, professional medical care without stepping outside your door.',
+          'Home doctor visits in Dubai have made it possible to receive genuine, professional medical care without stepping outside your door. Book a ',
+          { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+          ' with SIMS Home Healthcare.',
         ],
       },
       {
@@ -2301,7 +2307,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'Most of these situations don’t require a hospital. Home doctor visits in Dubai are designed exactly for moments like these.',
+          'Most of these situations don’t require a hospital. Home doctor visits in Dubai are designed exactly for moments like these. Book a ',
+          { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+          '.',
         ],
       },
       {
@@ -2458,7 +2466,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'A home visit doctor isn’t only for illness. Minor injuries are a very common but often overlooked reason to book a doctor at home in Dubai, and they can save you an unnecessary trip to the emergency department.',
+          'A home visit doctor isn’t only for illness. Minor injuries are a very common but often overlooked reason to book a ',
+          { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+          ', and they can save you an unnecessary trip to the emergency department.',
         ],
       },
       {
@@ -2680,7 +2690,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'If symptoms are mild to moderate, a home visit doctor is often the best option.',
+          'If symptoms are mild to moderate, a home visit doctor is often the best option. Book a ',
+          { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
+          '.',
         ],
       },
       { type: 'heading', level: 3, text: '2. Avoid Traveling to a Clinic Immediately' },
@@ -2707,7 +2719,9 @@ export const BLOG_POST_CONTENT = {
       {
         type: 'paragraph',
         parts: [
-          'In Dubai, you can book a doctor on call who visits your hotel room.',
+          'In Dubai, you can book a ',
+          { link: 'doctor at hotel in Dubai', to: '/services/doctor-at-hotel' },
+          ' who visits your hotel room.',
         ],
       },
       {
@@ -3028,7 +3042,7 @@ export const BLOG_POST_CONTENT = {
         type: 'paragraph',
         parts: [
           'In today’s busy lifestyle, finding time for routine medical checkups or diagnostic tests can be challenging. SIMS Home Healthcare makes it easy with ',
-          { bold: 'lab tests at home in Dubai' },
+          { link: 'lab tests at home in Dubai', to: '/services/lab-test-at-home' },
           ', ensuring that patients receive accurate, professional testing without leaving the comfort of their homes. This service is ideal for those who have mobility challenges, busy schedules, or prefer the convenience and safety of in-home medical care.',
         ],
       },
@@ -3233,7 +3247,7 @@ export const BLOG_POST_CONTENT = {
         type: 'paragraph',
         parts: [
           'What makes SIMS Home Healthcare the preferred choice for a ',
-          { bold: 'home doctor in Dubai' },
+          { link: 'doctor at home in Dubai', to: '/services/doctor-at-home' },
           '? Their focus on patient satisfaction, compassionate care, and professional excellence sets them apart. Families can rest assured knowing that:',
         ],
       },

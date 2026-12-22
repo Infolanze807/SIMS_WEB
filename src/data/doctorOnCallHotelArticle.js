@@ -18,7 +18,9 @@ export const DOCTOR_ON_CALL_HOTEL_ARTICLE = [
     parts: [
       'We’ll talk about how having SIMS Home Healthcare’s ',
       { link: 'Doctor On call', to: '/services/doctor-on-call' },
-      ' Services at some of Dubai’s best hotels can make a big difference in your health and travel experience. These services offer a level of comfort, safety, and peace of mind that regular healthcare services just can’t match, whether you’re here for work or vacation.',
+      ' Services at some of Dubai’s best hotels can make a big difference in your health and travel experience. Hotel guests can also book a ',
+      { link: 'doctor at hotel in Dubai', to: '/services/doctor-at-hotel' },
+      ' for care in the room. These services offer a level of comfort, safety, and peace of mind that regular healthcare services just can’t match, whether you’re here for work or vacation.',
     ],
   },
   {
