@@ -38,7 +38,7 @@ const ServiceDetail = () => {
   const [notFound, setNotFound] = useState(false);
 
   useEffect(() => {
-    if (slug === 'std-test-at-home' || slug === 'home-visit-doctor') return undefined;
+    if (slug === 'std-test-at-home') return undefined;
     let active = true;
     setLoading(true);
     setNotFound(false);
@@ -60,10 +60,6 @@ const ServiceDetail = () => {
 
   if (slug === 'std-test-at-home') {
     return <Navigate to="/std-test-at-home-dubai/" replace />;
-  }
-
-  if (slug === 'home-visit-doctor') {
-    return <Navigate to="/services/doctor-at-home" replace />;
   }
 
   if (loading) {

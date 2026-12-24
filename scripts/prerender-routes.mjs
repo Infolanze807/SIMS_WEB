@@ -184,7 +184,19 @@ const pageHtml = (shell, page) => {
     /<script type="application\/ld\+json" id="sims-jsonld">[\s\S]*?<\/script>/,
     `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify(jsonLd)}</script>`,
   );
-  html = html.replace('<div id="root"></div>', `<div id="root">${page.body}</div>`);
+  html = html.replace(
+    '<div id="root"></div>',
+    `<div id="root"><div class="prerender-loader" aria-hidden="true"><div class="prerender-spinner"></div></div>${page.body}</div>`,
+  );
+  if (!html.includes('id="prerender-fallback-style"')) {
+    const fallbackStyle = `<style id="prerender-fallback-style">
+#root>main{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.prerender-loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#fff;z-index:9999}
+.prerender-spinner{width:36px;height:36px;border:3px solid #e2e8f0;border-top-color:#004658;border-radius:50%;animation:prerender-spin .7s linear infinite}
+@keyframes prerender-spin{to{transform:rotate(360deg)}}
+</style>`;
+    html = html.replace('</head>', `${fallbackStyle}\n  </head>`);
+  }
   html = html.replace(/<noscript><h1>[^<]*<\/h1><\/noscript>/, '');
   return html;
 };
