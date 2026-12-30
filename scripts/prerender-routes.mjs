@@ -2,7 +2,7 @@
 // title, and content. Unknown URLs are left for 404.html instead of the homepage shell.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   absoluteUrl,
   BLOG_DESCRIPTION,
@@ -136,6 +136,10 @@ const crawl = (h1, intro, items = []) => {
 const replaceTag = (html, pattern, tag) => (pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `    ${tag}\n  </head>`));
 
 const pageHtml = (shell, page) => {
+  // Values the real React page passed to <Seo> win over the script's own copies.
+  if (page.seo?.title) page = { ...page, title: page.seo.title };
+  if (page.seo?.description) page = { ...page, description: page.seo.description };
+  if (page.seo?.jsonLd) page = { ...page, jsonLd: page.seo.jsonLd };
   const url = absoluteUrl(page.path);
   const type = page.path.startsWith('/blog/') ? 'article' : 'website';
   let html = shell;
@@ -184,6 +188,10 @@ const pageHtml = (shell, page) => {
     /<script type="application\/ld\+json" id="sims-jsonld">[\s\S]*?<\/script>/,
     `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify(jsonLd)}</script>`,
   );
+  if (page.ssrHtml) {
+    html = html.replace('<div id="root"></div>', () => `<div id="root" data-ssr="">${page.ssrHtml}</div>`);
+    return html.replace(/<noscript><h1>[^<]*<\/h1><\/noscript>/, '');
+  }
   html = html.replace(
     '<div id="root"></div>',
     `<div id="root"><div class="prerender-loader" aria-hidden="true"><div class="prerender-spinner"></div></div>${page.body}</div>`,
@@ -300,6 +308,14 @@ const routes = [
     h1: area.heading || area.metaTitle,
     body: crawl(area.heading || area.metaTitle, area.metaDescription),
   })),
+  // Team pages: React fills the real title, copy and schema; these are fallbacks.
+  { path: '/team', title: `Our clinical team | ${SITE_NAME}`, description: 'DHA-licensed SIMS clinicians in Dubai.', h1: 'Our Clinical Team in Dubai' },
+  ...['shraddha-chandegara', 'dr-syeda-marsha-noor', 'dr-mamoona-fatima', 'rina-rathod', 'vivek-nayi'].map((slug) => ({
+    path: `/team/${slug}`,
+    title: `${slug} | ${SITE_NAME}`,
+    description: 'DHA-licensed clinician at SIMS Home Healthcare Dubai.',
+    h1: slug,
+  })),
   ...Object.entries(LEGAL_PAGES).map(([slug, page]) => ({
     path: `/legal/${slug}`,
     title: `${page.title} | ${SITE_NAME}`,
@@ -410,10 +426,34 @@ if (doctorOnCallPage) {
   );
 }
 
-routes.forEach((page) => {
+// Render each route with the real React app. If one fails, that route keeps
+// the simple crawl body and the build reports it, so nothing ships blank.
+const ssrEntry = path.join(root, 'dist-ssr', 'entry-server.js');
+const { render } = await import(pathToFileURL(ssrEntry).href);
+const ssrFailed = [];
+for (const page of routes) {
   if (!page.body) page.body = crawl(page.h1, page.description);
+  try {
+    const { html, seo } = await render(page.path);
+    if (/<h1[\s>]/.test(html)) {
+      page.ssrHtml = html;
+      page.seo = seo;
+    } else ssrFailed.push(`${page.path} (no h1)`);
+  } catch (error) {
+    ssrFailed.push(`${page.path} (${error.message})`);
+  }
   writeRoute(shell, page);
-});
+}
+fs.rmSync(path.join(root, 'dist-ssr'), { recursive: true, force: true });
+
+// Every clinical page needs the 998 disclaimer and a medical review block.
+const isClinical = (p) => /^\/(services\/[^/]+|blog\/[^/]+|std-test-at-home-dubai|doctor-on-call-[^/]+)\/?$/.test(p);
+const clinical = routes.filter((page) => isClinical(page.path) && page.ssrHtml);
+const noDisclaimer = clinical.filter((page) => !page.ssrHtml.includes('998')).map((page) => page.path);
+const noReview = clinical.filter((page) => !/Medically reviewed by/.test(page.ssrHtml)).map((page) => page.path);
+if (noDisclaimer.length) console.warn(`prerender: ${noDisclaimer.length} clinical page(s) without the 998 disclaimer:\n  ${noDisclaimer.join('\n  ')}`);
+if (noReview.length) console.warn(`prerender: ${noReview.length} of ${clinical.length} clinical pages have no confirmed medical review yet (add them to src/data/medicalReviews.js).`);
+if (ssrFailed.length) console.warn(`prerender: fell back to crawl body for ${ssrFailed.length} route(s):\n  ${ssrFailed.join('\n  ')}`);
 
 const notFound = `<!doctype html>
 <html lang="en">
@@ -442,13 +482,13 @@ const checks = [
   [!blogFile.includes(`href="${SITE_URL}/"`), 'blog canonical is not the homepage'],
   [blogFile.includes(`<title>${BLOG_TITLE}</title>`), 'blog title'],
   [blogFile.includes(BLOG_DESCRIPTION), 'blog description'],
-  [blogFile.includes(`<h1>${BLOG_H1}</h1>`), 'blog h1'],
+  [new RegExp(`<h1[^>]*>${BLOG_H1}</h1>`).test(blogFile), 'blog h1'],
   [blogFile.includes('max-snippet:-1, max-image-preview:large'), 'blog robots'],
   [blogFile.includes('property="og:title"'), 'blog open graph'],
   [blogFile.includes('name="twitter:card"'), 'blog twitter'],
   [blogPosts.every((post) => blogFile.includes(`/blog/${post.slug}`)), 'blog lists every post'],
   [BLOG_TITLE.length <= 60, 'blog title length'],
-  [!blogFile.includes('Doctor on call'), 'blog capitalisation'],
+  [!blogFile.replace(/<script[\s\S]*?<\/script>/g, '').includes('Doctor on call'), 'blog capitalisation'],
 ];
 const failed = checks.filter(([ok]) => !ok).map(([, label]) => label);
 if (failed.length) {

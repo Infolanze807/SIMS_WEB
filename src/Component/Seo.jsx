@@ -1,4 +1,5 @@
-import { useEffect } from 'react';
+import { useContext, useEffect } from 'react';
+import { SeoContext } from './seoContext';
 import { absoluteUrl, DEFAULT_OG_IMAGE, ROBOTS_META, SITE_NAME } from '../seo/site';
 
 const upsertMeta = (name, content) => {
@@ -50,6 +51,9 @@ const upsertJsonLd = (data) => {
 };
 
 const Seo = ({ title, description, path = '/', jsonLd }) => {
+  const collector = useContext(SeoContext);
+  if (collector) Object.assign(collector, { title, description, path, jsonLd });
+
   useEffect(() => {
     const url = absoluteUrl(path);
     const image = DEFAULT_OG_IMAGE;

@@ -23,7 +23,7 @@ const ServiceDetailHero = ({
     <section className={`relative flex w-full items-center overflow-hidden bg-brand-dark font-sans text-white ${bookCtas ? 'min-h-0' : 'min-h-[85vh]'}`}>
       <motion.img
         src={image}
-        alt=""
+        alt={title}
         className="absolute inset-0 h-full w-full scale-105 object-cover opacity-25"
         initial={{ scale: 1.1 }}
         animate={{ scale: 1.05 }}

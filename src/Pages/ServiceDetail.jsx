@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from 'react';
+import React, { use, useEffect } from 'react';
 import { useParams, Navigate } from 'react-router-dom';
 import { getServiceDetail } from '../data/serviceDetailContent';
-import { getRelatedServices } from '../data/servicesCatalog';
-import PageLoader from '../Component/PageLoader';
+import { getRelatedServices, getServiceBySlug } from '../data/servicesCatalog';
+import { cachedLoader } from '../utils/promiseCache';
 import ServiceDetailHero from '../Component/Services/Detail/ServiceDetailHero';
 import ServiceDetailIntro from '../Component/Services/Detail/ServiceDetailIntro';
 import ServiceDetailReasons from '../Component/Services/Detail/ServiceDetailReasons';
@@ -19,9 +19,14 @@ import ServiceDetailEmergency from '../Component/Services/Detail/ServiceDetailEm
 import ServiceDetailCompare from '../Component/Services/Detail/ServiceDetailCompare';
 import ServiceDetailFees from '../Component/Services/Detail/ServiceDetailFees';
 import ServiceBookActions from '../Component/Services/Detail/ServiceBookActions';
+import ServiceQuickFacts from '../Component/Services/Detail/ServiceQuickFacts';
+import MedicalReviewBlock from '../Component/MedicalReviewBlock';
+import { getMedicalReview, withMedicalReview } from '../data/medicalReviews';
+import ServiceClinicians from '../Component/Services/Detail/ServiceClinicians';
+import { getServicePageTitle } from '../data/serviceQuickFacts';
 import ServiceStickyBookBar from '../Component/Services/Detail/ServiceStickyBookBar';
 import Seo from '../Component/Seo';
-import { clipText, servicePageJsonLd, SITE_NAME } from '../seo/site';
+import { absoluteUrl, clipText, servicePageJsonLd } from '../seo/site';
 
 const BookingCta = () => (
   <div className="bg-white px-6 py-8 lg:px-10">
@@ -31,42 +36,21 @@ const BookingCta = () => (
   </div>
 );
 
+const loadServiceDetail = cachedLoader(getServiceDetail);
+
 const ServiceDetail = () => {
   const { slug } = useParams();
-  const [detail, setDetail] = useState(null);
-  const [loading, setLoading] = useState(true);
-  const [notFound, setNotFound] = useState(false);
+  const detail = slug === 'std-test-at-home' ? null : use(loadServiceDetail(slug));
 
   useEffect(() => {
-    if (slug === 'std-test-at-home') return undefined;
-    let active = true;
-    setLoading(true);
-    setNotFound(false);
-
-    getServiceDetail(slug).then((result) => {
-      if (!active) return;
-      if (!result) setNotFound(true);
-      else {
-        setDetail(result);
-        window.scrollTo({ top: 0, behavior: 'instant' });
-      }
-      setLoading(false);
-    });
-
-    return () => {
-      active = false;
-    };
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }, [slug]);
 
   if (slug === 'std-test-at-home') {
     return <Navigate to="/std-test-at-home-dubai/" replace />;
   }
 
-  if (loading) {
-    return <PageLoader label="Loading service…" />;
-  }
-
-  if (notFound || !detail) {
+  if (!detail) {
     return <Navigate to="/services" replace />;
   }
 
@@ -75,7 +59,8 @@ const ServiceDetail = () => {
   const description = clipText(
     detail.metaDescription || introText || detail.hero?.subheadline || detail.title,
   );
-  const pageTitle = detail.seoTitle || `${detail.title} | ${SITE_NAME}`;
+  const review = getMedicalReview(`/services/${detail.slug}`);
+  const pageTitle = getServicePageTitle(detail.slug, getServiceBySlug(detail.slug)?.title || detail.title);
   const isDoctorAtHome = detail.layout === 'doctor-at-home' || detail.slug === 'doctor-at-home';
   const labTestSlugs = new Set([
     'nipt-test-at-home',
@@ -97,12 +82,16 @@ const ServiceDetail = () => {
         title={pageTitle}
         description={description}
         path={`/services/${detail.slug}`}
-        jsonLd={servicePageJsonLd({
-          name: detail.title,
-          description,
-          path: `/services/${detail.slug}`,
-          faqs: detail.faqs,
-        })}
+        jsonLd={withMedicalReview(
+          servicePageJsonLd({
+            name: detail.title,
+            description,
+            path: `/services/${detail.slug}`,
+            faqs: detail.faqs,
+          }),
+          review,
+          absoluteUrl(`/services/${detail.slug}`),
+        )}
       />
       <ServiceDetailHero
         {...detail.hero}
@@ -111,6 +100,9 @@ const ServiceDetail = () => {
         prioritizeImage={isDoctorAtHome}
         hubLink={hubLink}
       />
+      <ServiceQuickFacts slug={detail.slug} what={getServiceBySlug(detail.slug)?.title || detail.title} />
+      <MedicalReviewBlock review={review} />
+      <ServiceClinicians slug={detail.slug} />
       {isDoctorAtHome ? (
         <>
           <ServiceDetailSteps

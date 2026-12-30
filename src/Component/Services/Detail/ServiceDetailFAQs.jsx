@@ -25,6 +25,36 @@ const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
         >
           {faqs.map((item, index) => {
             const isOpen = activeIndex === index;
+            const answer = (
+                      <p className="whitespace-pre-line px-6 pb-6 text-sm leading-relaxed text-slate-500">
+                        {item.answerParts
+                          ? item.answerParts.map((part, partIndex) =>
+                              part.to ? (
+                                <Link
+                                  key={partIndex}
+                                  to={part.to}
+                                  className="font-bold text-brand-accent hover:underline"
+                                >
+                                  {part.text}
+                                </Link>
+                              ) : part.href ? (
+                                <a
+                                  key={partIndex}
+                                  href={part.href}
+                                  className="font-bold text-brand-accent hover:underline"
+                                  {...(part.href.startsWith('http')
+                                    ? { target: '_blank', rel: 'noopener noreferrer' }
+                                    : {})}
+                                >
+                                  {part.text}
+                                </a>
+                              ) : (
+                                <span key={partIndex}>{part.text}</span>
+                              ),
+                            )
+                          : item.answer}
+                      </p>
+            );
             return (
               <motion.div
                 key={item.question}
@@ -62,37 +92,11 @@ const ServiceDetailFAQs = ({ title, faqs = [], id }) => {
                       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                       className="overflow-hidden"
                     >
-                      <p className="whitespace-pre-line px-6 pb-6 text-sm leading-relaxed text-slate-500">
-                        {item.answerParts
-                          ? item.answerParts.map((part, partIndex) =>
-                              part.to ? (
-                                <Link
-                                  key={partIndex}
-                                  to={part.to}
-                                  className="font-bold text-brand-accent hover:underline"
-                                >
-                                  {part.text}
-                                </Link>
-                              ) : part.href ? (
-                                <a
-                                  key={partIndex}
-                                  href={part.href}
-                                  className="font-bold text-brand-accent hover:underline"
-                                  {...(part.href.startsWith('http')
-                                    ? { target: '_blank', rel: 'noopener noreferrer' }
-                                    : {})}
-                                >
-                                  {part.text}
-                                </a>
-                              ) : (
-                                <span key={partIndex}>{part.text}</span>
-                              ),
-                            )
-                          : item.answer}
-                      </p>
+                      {answer}
                     </motion.div>
                   )}
                 </AnimatePresence>
+                {!isOpen && <div hidden>{answer}</div>}
               </motion.div>
             );
           })}

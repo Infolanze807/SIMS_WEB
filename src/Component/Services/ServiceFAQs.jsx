@@ -73,6 +73,7 @@ const ServiceFAQs = () => {
                     </motion.div>
                   )}
                 </AnimatePresence>
+                {!isOpen && <p hidden>{item.answer}</p>}
               </motion.div>
             );
           })}

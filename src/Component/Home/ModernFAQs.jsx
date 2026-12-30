@@ -54,8 +54,8 @@ const ModernFAQs = () => {
                   </div>
                 </button>
 
-                {isOpen && (
                   <div
+                    hidden={!isOpen}
                     id={`faq-panel-${item.id}`}
                     role="region"
                     aria-labelledby={`faq-button-${item.id}`}
@@ -63,7 +63,6 @@ const ModernFAQs = () => {
                   >
                     <p className="px-6 pb-6 text-sm leading-relaxed text-slate-600">{item.answer}</p>
                   </div>
-                )}
               </div>
             );
           })}

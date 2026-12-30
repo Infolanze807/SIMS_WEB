@@ -2,6 +2,7 @@ import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 import Header from './Component/Header';
+import EmergencyNotice from './Component/EmergencyNotice';
 import ScrollToTop from './Component/ScrollToTop';
 import PageLoader from './Component/PageLoader';
 import Home from './Pages/Home';
@@ -16,6 +17,8 @@ const StdTestAtHomeDubai = lazy(() => import('./Pages/StdTestAtHomeDubai'));
 const Blog = lazy(() => import('./Pages/Blog'));
 const BlogPost = lazy(() => import('./Pages/BlogPost'));
 const Legal = lazy(() => import('./Pages/Legal'));
+const Team = lazy(() => import('./Pages/Team'));
+const ClinicianProfile = lazy(() => import('./Pages/ClinicianProfile'));
 const Footer = lazy(() => import('./Component/Footer'));
 const ChatBot = lazy(() => import('./Component/ChatBot/ChatBot'));
 
@@ -67,12 +70,13 @@ const DeferredChatBot = () => {
   );
 };
 
-const App = () => {
+export const AppRoutes = () => {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <div className="flex min-h-screen flex-col bg-white">
         <Header />
+        <EmergencyNotice />
 
         <main className="flex-1">
           <Suspense fallback={<PageLoader />}>
@@ -90,6 +94,8 @@ const App = () => {
               <Route path="/blog" element={<Blog />} />
               <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="/legal/:slug" element={<Legal />} />
+              <Route path="/team" element={<Team />} />
+              <Route path="/team/:slug" element={<ClinicianProfile />} />
             </Routes>
           </Suspense>
         </main>
@@ -97,8 +103,14 @@ const App = () => {
         <DeferredFooter />
         <DeferredChatBot />
       </div>
-    </BrowserRouter>
+    </>
   );
 };
+
+const App = () => (
+  <BrowserRouter>
+    <AppRoutes />
+  </BrowserRouter>
+);
 
 export default App;
