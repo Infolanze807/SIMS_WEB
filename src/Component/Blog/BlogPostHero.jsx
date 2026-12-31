@@ -91,7 +91,7 @@ const BlogPostHero = ({ post }) => {
             <div className="overflow-hidden rounded-[32px] border border-white/10 shadow-[0_30px_70px_rgba(0,0,0,0.35)]">
               <img
                 src={post.image}
-                alt={post.title}
+                alt={post.imageAlt || post.title}
                 className="aspect-[16/10] w-full object-cover"
               />
             </div>

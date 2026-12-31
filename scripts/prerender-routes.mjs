@@ -16,6 +16,7 @@ import {
   HOME_TITLE,
   SERVICES_HUB_DESCRIPTION,
   SERVICES_HUB_TITLE,
+  blogPostingJsonLd,
   homepageJsonLd,
   LEGAL_NAME,
   pageJsonLd,
@@ -77,6 +78,10 @@ import {
   SERVICES_HUB_INTRO,
   SERVICES_HUB_TABLE,
 } from '../src/data/servicesHubContent.js';
+import {
+  BLOOD_TEST_PREPARATION_DUBAI_ARTICLE,
+  BLOOD_TEST_PREPARATION_DUBAI_FAQS,
+} from '../src/data/bloodTestPreparationDubaiArticle.js';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dist = path.join(root, 'dist');
@@ -122,6 +127,38 @@ const areas = blocks('doctorOnCallAreas.js', 'metaTitle:').map((block) => ({
   metaDescription: field(block, 'metaDescription'),
   heading: field(block, 'heading'),
 })).filter((area) => area.slug && area.metaTitle);
+
+const blogPartHtml = (part) => {
+  if (typeof part === 'string') return esc(part);
+  if (part?.link && part?.to) return `<a href="${esc(part.to)}">${esc(part.link)}</a>`;
+  return esc(part?.bold || part?.italic || '');
+};
+
+const blogSectionHtml = (section) => {
+  if (!section) return '';
+  if (section.type === 'heading') {
+    const tag = section.level === 3 ? 'h3' : 'h2';
+    return `<${tag}>${esc(section.text)}</${tag}>`;
+  }
+  if (section.type === 'paragraph') {
+    return `<p>${(section.parts || []).map(blogPartHtml).join('')}</p>`;
+  }
+  if (section.type === 'bullets') {
+    return `<ul>${(section.items || []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul>`;
+  }
+  if (section.type === 'ordered-list' || section.type === 'list') {
+    return `<ol>${(section.items || [])
+      .map((item) => {
+        if (typeof item === 'string') return `<li>${esc(item)}</li>`;
+        return `<li><strong>${esc(item.label)}</strong>${item.text ? ` ${esc(item.text)}` : ''}</li>`;
+      })
+      .join('')}</ol>`;
+  }
+  if (section.type === 'image') {
+    return `<figure><img alt="${esc(section.alt)}" />${section.caption ? `<figcaption>${esc(section.caption)}</figcaption>` : ''}</figure>`;
+  }
+  return '';
+};
 
 const crawl = (h1, intro, items = []) => {
   const list = items
@@ -348,7 +385,7 @@ if (labTestPage) {
   labTestPage.description =
     'Book blood tests at home in Dubai. Trained staff collect samples and send them to DHA- and MOH-approved labs. Call or WhatsApp SIMS to arrange.';
   labTestPage.h1 = 'Lab Tests at Home in Dubai';
-  labTestPage.body = `<main><h1>${esc(labTestPage.h1)}</h1><p>SIMS arranges blood and other lab tests at your home, hotel or office in Dubai. A trained nurse or phlebotomist visits at your chosen time, collects your samples and delivers them to accredited Labs. Results are sent by E-mail or WhatsApp within 12 to 24 Hours. Call or WhatsApp +971 52 523 1028.</p><h2>Types of Lab Tests You Can Book from Home</h2><p>For a wider screening, book a <a href="/services/health-checkup-at-home">health checkup at home</a>. Check hormone levels with <a href="/services/hormones-lab-test">hormone tests at home</a>. Review nutrient levels with <a href="/services/vitamin-minerals-test-at-home">vitamin and mineral tests</a>. Book <a href="/services/allergy-food-intolerance-test">allergy and food intolerance tests</a>. Arrange <a href="/services/semen-analysis">semen analysis at home</a>. Confirm pregnancy with a <a href="/services/beta-hcg-test-at-home">beta hCG pregnancy test</a>. Book discreet <a href="/std-test-at-home-dubai/">STD tests at home</a>. Book a confidential <a href="/services/hiv-test-at-home">HIV test at home</a>. For prenatal screening, see the <a href="/services/nipt-test-at-home">NIPT test at home</a>. For identity or relationship testing, see the <a href="/services/dna-test-at-home">DNA test at home</a>.</p><h2>Lab at Home in 3 Easy Steps</h2><p>Read <a href="/blog/at-home-blood-tests-dubai-lab-quality-diagnostics">how home blood testing works</a>.</p><h2>Preparation, fasting, sample handling and results</h2><p>Tell us the test you need, your location, and your preferred time. Keep your Emirates ID or passport available if the laboratory asks for identification.</p><p>If your test needs fasting, such as glucose or a lipid profile, avoid food and all drinks except plain water for 8 to 12 hours before collection. An early morning visit lets you eat soon after the sample is taken.</p><p>A trained nurse or phlebotomist collects the sample with sterile equipment. Samples are then sent to DHA- and MOH-approved laboratories for testing.</p><p>Results are sent by email or WhatsApp, usually within 12 to 24 hours. The timing can vary by test. NIPT results are usually available in 5 to 7 working days.</p><p>If you also need a consultation, book a <a href="/services/doctor-at-home">doctor at home in Dubai</a>.</p><p>Read more about <a href="/blog/lab-tests-at-home-dubai-fast-accurate-convenient">lab tests at home in Dubai</a>.</p><h2>Lab Test at Home Frequently Asked Questions</h2><h3>1. What is a Lab at Home service in Dubai?</h3><p>Lab at Home is a convenient healthcare service that allows you to get blood tests and diagnostics done without visiting a clinic. A DHA-certified medical professional comes to your home, hotel, or office to collect your sample, which is then processed in a licensed lab. Reports are delivered digitally, usually within 12–24 hours.</p><h3>2. Who can benefit from a Lab at Home service?</h3><p>This service is perfect for seniors or patients with limited mobility, busy professionals, parents, tourists, and anyone seeking privacy and convenience.</p><h3>3. Can I book a Lab at Home test to my hotel or office in Dubai?</h3><p>Yes. Samples can be collected from a hotel, office, or another location across Dubai.</p><h3>4. What types of lab tests can I request from home?</h3><p>Tests include CBC, vitamin D, B12, iron, diabetes, thyroid, liver and kidney function, COVID-19 PCR, lipid profiles, full body checkups, and hormone and allergy panels.</p><h3>5. Are the results accurate and reliable?</h3><p>Samples are processed in DHA/MOH-approved laboratories using the same standards as hospitals.</p><h3>6. How long does it take to get the results?</h3><p>Most test results are delivered within 12 to 24 hours, depending on the type of test, by email or WhatsApp.</p><h3>7. Is the Lab at Home service available 24/7?</h3><p>Yes. Tests can be scheduled any day of the week, including weekends and holidays.</p><h3>8. Is the service safe and hygienic?</h3><p>Yes. Medical professionals follow strict hygiene protocols using sterilized equipment and PPE during every visit.</p></main>`;
+  labTestPage.body = `<main><h1>${esc(labTestPage.h1)}</h1><p>SIMS arranges blood and other lab tests at your home, hotel or office in Dubai. A trained nurse or phlebotomist visits at your chosen time, collects your samples and delivers them to accredited Labs. Results are sent by E-mail or WhatsApp within 12 to 24 Hours. Call or WhatsApp +971 52 523 1028.</p><h2>Types of Lab Tests You Can Book from Home</h2><p>For a wider screening, book a <a href="/services/health-checkup-at-home">health checkup at home</a>. Check hormone levels with <a href="/services/hormones-lab-test">hormone tests at home</a>. Review nutrient levels with <a href="/services/vitamin-minerals-test-at-home">vitamin and mineral tests</a>. Book <a href="/services/allergy-food-intolerance-test">allergy and food intolerance tests</a>. Arrange <a href="/services/semen-analysis">semen analysis at home</a>. Confirm pregnancy with a <a href="/services/beta-hcg-test-at-home">beta hCG pregnancy test</a>. Book discreet <a href="/std-test-at-home-dubai/">STD tests at home</a>. Book a confidential <a href="/services/hiv-test-at-home">HIV test at home</a>. For prenatal screening, see the <a href="/services/nipt-test-at-home">NIPT test at home</a>. For identity or relationship testing, see the <a href="/services/dna-test-at-home">DNA test at home</a>.</p><h2>Lab at Home in 3 Easy Steps</h2><p>Read <a href="/blog/at-home-blood-tests-dubai-lab-quality-diagnostics">how home blood testing works</a>.</p><h2>Preparation, fasting, sample handling and results</h2><p>Tell us the test you need, your location, and your preferred time. Keep your Emirates ID or passport available if the laboratory asks for identification.</p><p>If your test needs fasting, such as glucose or a lipid profile, avoid food and all drinks except plain water for 8 to 12 hours before collection. An early morning visit lets you eat soon after the sample is taken.</p><p>A trained nurse or phlebotomist collects the sample with sterile equipment. Samples are then sent to DHA- and MOH-approved laboratories for testing.</p><p>Results are sent by email or WhatsApp, usually within 12 to 24 hours. The timing can vary by test. NIPT results are usually available in 5 to 7 working days.</p><p>If you also need a consultation, book a <a href="/services/doctor-at-home">doctor at home in Dubai</a>.</p><p>Read more about <a href="/blog/lab-tests-at-home-dubai-fast-accurate-convenient">lab tests at home in Dubai</a>.</p><p>Before collection, read the <a href="/blog/blood-test-preparation-dubai-fasting-guide">blood test preparation guide</a>.</p><h2>Lab Test at Home Frequently Asked Questions</h2><h3>1. What is a Lab at Home service in Dubai?</h3><p>Lab at Home is a convenient healthcare service that allows you to get blood tests and diagnostics done without visiting a clinic. A DHA-certified medical professional comes to your home, hotel, or office to collect your sample, which is then processed in a licensed lab. Reports are delivered digitally, usually within 12–24 hours.</p><h3>2. Who can benefit from a Lab at Home service?</h3><p>This service is perfect for seniors or patients with limited mobility, busy professionals, parents, tourists, and anyone seeking privacy and convenience.</p><h3>3. Can I book a Lab at Home test to my hotel or office in Dubai?</h3><p>Yes. Samples can be collected from a hotel, office, or another location across Dubai.</p><h3>4. What types of lab tests can I request from home?</h3><p>Tests include CBC, vitamin D, B12, iron, diabetes, thyroid, liver and kidney function, COVID-19 PCR, lipid profiles, full body checkups, and hormone and allergy panels.</p><h3>5. Are the results accurate and reliable?</h3><p>Samples are processed in DHA/MOH-approved laboratories using the same standards as hospitals.</p><h3>6. How long does it take to get the results?</h3><p>Most test results are delivered within 12 to 24 hours, depending on the type of test, by email or WhatsApp.</p><h3>7. Is the Lab at Home service available 24/7?</h3><p>Yes. Tests can be scheduled any day of the week, including weekends and holidays.</p><h3>8. Is the service safe and hygienic?</h3><p>Yes. Medical professionals follow strict hygiene protocols using sterilized equipment and PPE during every visit.</p></main>`;
 }
 
 const appendMainLink = (pagePath, sentence) => {
@@ -387,6 +424,30 @@ appendMainLink(
   '/blog/lab-tests-at-home-dubai-fast-accurate-convenient',
   '<p>SIMS Home Healthcare makes it easy with <a href="/services/lab-test-at-home">lab tests at home in Dubai</a>.</p>',
 );
+
+const bloodTestPrepPage = routes.find(
+  (page) => page.path === '/blog/blood-test-preparation-dubai-fasting-guide',
+);
+if (bloodTestPrepPage) {
+  const prepPost = {
+    slug: 'blood-test-preparation-dubai-fasting-guide',
+    title: 'Before Your Blood Test in Dubai: Fasting, Timing and 7 Mistakes That Can Affect Results',
+    author: 'Dr. Syeda Marsha Noor',
+    authorCredential: 'General Practitioner, DHA License 20210786-004',
+    reviewer: 'Shraddha Chandegara',
+    reviewerCredential: 'Medical Director, DHA Professional License 68816393-002',
+    date: 'December 31, 2026',
+    category: 'Lab Tests',
+  };
+  bloodTestPrepPage.jsonLd = blogPostingJsonLd({
+    post: prepPost,
+    path: bloodTestPrepPage.path,
+    articleBody: sectionsToPlainText(BLOOD_TEST_PREPARATION_DUBAI_ARTICLE),
+    description: bloodTestPrepPage.description,
+    faqs: BLOOD_TEST_PREPARATION_DUBAI_FAQS,
+  });
+  bloodTestPrepPage.body = `<main><h1>${esc(bloodTestPrepPage.h1)}</h1><p>Written by ${esc(prepPost.author)}, ${esc(prepPost.authorCredential)}. Reviewed by ${esc(prepPost.reviewer)}, ${esc(prepPost.reviewerCredential)}. ${esc(prepPost.date)}.</p><figure><img alt="DHA nurse preparing blood test sample at home in Dubai" /></figure>${BLOOD_TEST_PREPARATION_DUBAI_ARTICLE.map(blogSectionHtml).join('')}<h2>Blood Test Preparation FAQs</h2>${BLOOD_TEST_PREPARATION_DUBAI_FAQS.map((item) => `<h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p>`).join('')}</main>`;
+}
 
 const doctorOnCallPage = routes.find((page) => page.path === '/services/doctor-on-call');
 if (doctorOnCallPage) {

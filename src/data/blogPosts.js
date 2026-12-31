@@ -21,6 +21,28 @@ import ivDripFrequencyImage from '../assets/blog/iv-drip-frequency-guide.jpg';
 
 export const BLOG_POSTS = [
   {
+    slug: 'blood-test-preparation-dubai-fasting-guide',
+    title: 'Before Your Blood Test in Dubai: Fasting, Timing and 7 Mistakes That Can Affect Results',
+    metaTitle: 'Blood Test Preparation in Dubai: Fasting Guide | SIMS',
+    blogNumber: '14',
+    author: 'Dr. Syeda Marsha Noor',
+    authorCredential: 'General Practitioner, DHA License 20210786-004',
+    reviewer: 'Shraddha Chandegara',
+    reviewerCredential: 'Medical Director, DHA Professional License 68816393-002',
+    date: 'December 31, 2026',
+    day: '31',
+    month: 'Dec',
+    category: 'Lab Tests',
+    comments: 'No Comments',
+    commentCount: 0,
+    excerpt:
+      'Preparing for a blood test in Dubai? Learn which tests need fasting, what you can drink, when to book collection, and the common mistakes that can affect results.',
+    metaDescription:
+      'Preparing for a blood test in Dubai? Learn fasting rules, best timing, medicines, supplements and mistakes to avoid for accurate results at home or hotel.',
+    image: labTestAtHomeImage,
+    imageAlt: 'DHA nurse preparing blood test sample at home in Dubai',
+  },
+  {
     slug: 'how-often-can-you-get-iv-drip-dubai',
     title: 'How Often Can You Safely Get an IV Drip? A Dubai Guide by Goal',
     metaTitle: 'How Often Can You Get an IV Drip in Dubai? Safe Frequency Guide | SIMS',
