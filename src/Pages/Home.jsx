@@ -9,6 +9,7 @@ import HomeWhoWeHelp from '../Component/Home/HomeWhoWeHelp'
 import HomeWhereWeVisit from '../Component/Home/HomeWhereWeVisit'
 import HomeWhyPatientsChoose from '../Component/Home/HomeWhyPatientsChoose'
 import ModernFAQs from '../Component/Home/ModernFAQs'
+import { HOME_PAGE_FAQS } from '../data/homePageContent'
 import HomeMoreServices from '../Component/Home/HomeMoreServices'
 
 const loadBookingSteps = () => import('../Component/Home/BookingSteps')
@@ -26,7 +27,7 @@ const loadHomeLocation = () => import('../Component/Home/HomeLocation')
 const Home = () => {
   return (
     <div>
-      <Seo title={HOME_TITLE} description={HOME_DESCRIPTION} path="/" jsonLd={homepageJsonLd()} />
+      <Seo title={HOME_TITLE} description={HOME_DESCRIPTION} path="/" jsonLd={homepageJsonLd(HOME_PAGE_FAQS)} />
       <HealthcareHeroSection />
       <HomeBriefServices />
       <HomeHowItWorks />

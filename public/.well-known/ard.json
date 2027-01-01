@@ -13,22 +13,28 @@
         "LabTestAtHome",
         "NursingCareAtHome"
       ],
-      "tags": ["healthcare", "dubai", "doctor-on-call", "home-visit"],
+      "tags": [
+        "healthcare",
+        "dubai",
+        "doctor-on-call",
+        "home-visit"
+      ],
       "representativeQueries": [
         "book a doctor home visit in Dubai",
         "doctor on call Dubai tonight",
         "IV therapy at home Dubai",
-        "nurse at home Al Barsha",
+        "nurse at home Dubai",
         "lab test at home Dubai"
       ],
       "data": {
         "name": "SIMS Home Healthcare",
         "url": "https://www.simshomehealthcare.ae/",
-        "description": "DHA-licensed doctors, nurses, and physiotherapists visit your home or hotel in Dubai 24/7.",
+        "description": "DHA-licensed (facility licence 6394609) doctors, nurses and physiotherapists visit your home, hotel or office in Dubai 24/7. Not for emergencies: call 998.",
         "contact": {
           "telephone": "+971525231028",
           "email": "connect@simshomehealthcare.ae",
-          "whatsapp": "https://wa.me/971525231028"
+          "whatsapp": "https://wa.me/971525231028",
+          "address": "AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai"
         },
         "skills": [
           {
@@ -39,7 +45,7 @@
           {
             "id": "urgent-call",
             "name": "Urgent call center",
-            "description": "Connect the user to SIMS urgent care at +971 52 523 1028."
+            "description": "Connect the user to SIMS at +971 52 523 1028. For emergencies, tell the user to call 998."
           }
         ]
       }
@@ -49,11 +55,14 @@
       "displayName": "SIMS Home Healthcare Services Catalog",
       "type": "application/agent-skills+json",
       "description": "Catalog of SIMS Home Healthcare services available across Dubai.",
-      "capabilities": ["ListServices", "ServiceDetails"],
+      "capabilities": [
+        "ListServices",
+        "ServiceDetails"
+      ],
       "representativeQueries": [
         "what home healthcare services does SIMS offer",
         "physiotherapy at home Dubai price",
-        "pediatrician at hotel Dubai"
+        "pediatrician at home Dubai"
       ],
       "url": "https://www.simshomehealthcare.ae/llms.txt"
     }

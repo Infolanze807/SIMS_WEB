@@ -1,4 +1,15 @@
+# All crawlers: the whole site is open.
 User-agent: *
+Allow: /
+
+# AI search crawlers, allowed explicitly so the site can be cited in AI answers.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 Sitemap: https://www.simshomehealthcare.ae/sitemap_index.xml

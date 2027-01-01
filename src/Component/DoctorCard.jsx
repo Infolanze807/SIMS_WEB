@@ -1,5 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { FaCertificate, FaUserMd } from 'react-icons/fa';
+import { clinicianPath } from '../data/doctors';
 
 const getInitials = (name = '') =>
   name
@@ -51,7 +53,7 @@ const DoctorImage = ({ src, alt, className, name }) => {
 };
 
 const DoctorCard = ({ doctor }) => (
-  <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-slate-100/80 bg-white shadow-[0_12px_30px_rgba(0,61,77,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-brand-accent/30 hover:shadow-[0_20px_40px_rgba(0,61,77,0.08)]">
+  <article className="group relative flex h-full flex-col overflow-hidden rounded-[24px] border border-slate-100/80 bg-white shadow-[0_12px_30px_rgba(0,61,77,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-brand-accent/30 hover:shadow-[0_20px_40px_rgba(0,61,77,0.08)]">
     <div className="relative aspect-[4/5] w-full overflow-hidden bg-slate-50">
       <DoctorImage
         src={doctor.image}
@@ -78,7 +80,13 @@ const DoctorCard = ({ doctor }) => (
             {doctor.specialty}
           </span>
           <h3 className="text-xl font-bold tracking-tight text-brand-dark transition-colors duration-300 group-hover:text-brand-accent">
-            {doctor.name}
+            {doctor.slug ? (
+              <Link to={clinicianPath(doctor)} className="after:absolute after:inset-0">
+                {doctor.name}
+              </Link>
+            ) : (
+              doctor.name
+            )}
           </h3>
         </div>
         <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-accent/8 text-brand-accent shadow-sm transition-all duration-500 group-hover:bg-brand-accent group-hover:text-white">

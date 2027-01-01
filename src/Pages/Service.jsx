@@ -7,6 +7,7 @@ import ServicesGrid from '../Component/Services/ServicesGrid';
 import ServiceWellnessBanner from '../Component/Services/ServiceWellnessBanner';
 import ServiceEmergencyBooking from '../Component/Services/ServiceEmergencyBooking';
 import ServiceFAQs from '../Component/Services/ServiceFAQs';
+import { SERVICES_HUB_PAGE_FAQS } from '../data/servicesHubContent';
 
 const Service = () => {
   return (
@@ -19,6 +20,7 @@ const Service = () => {
           path: '/services',
           name: 'Home Healthcare Services in Dubai',
           description: SERVICES_HUB_DESCRIPTION,
+          faqs: SERVICES_HUB_PAGE_FAQS,
         })}
       />
       <ServiceHero />

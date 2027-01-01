@@ -1,7 +1,19 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import { clinicianPath, getDoctorByName } from '../../data/doctors';
 import { FaUser, FaFolderOpen, FaCalendarAlt, FaComment, FaArrowLeft } from 'react-icons/fa';
+
+const PersonName = ({ name }) => {
+  const doctor = getDoctorByName(name);
+  return doctor ? (
+    <Link to={clinicianPath(doctor)} className="underline decoration-white/40 underline-offset-2 hover:text-brand-accent-light">
+      {name}
+    </Link>
+  ) : (
+    name
+  );
+};
 
 const BlogPostHero = ({ post }) => {
   return (
@@ -44,7 +56,7 @@ const BlogPostHero = ({ post }) => {
               <div className="flex items-center gap-1.5">
                 <FaUser className="text-[10px] text-brand-accent-light" />
                 <span>
-                  {post.author}
+                  <PersonName name={post.author} />
                   {post.authorCredential ? `, ${post.authorCredential}` : ''}
                 </span>
               </div>
@@ -67,8 +79,14 @@ const BlogPostHero = ({ post }) => {
 
             {post.reviewer ? (
               <p className="text-[11px] font-black uppercase tracking-wider text-white/70">
-                Reviewed by {post.reviewer}
+                Medically reviewed by <PersonName name={post.reviewer} />
                 {post.reviewerCredential ? `, ${post.reviewerCredential}` : ''}
+                {post.reviewedDate ? `, on ${post.reviewedDate}` : ''}
+              </p>
+            ) : null}
+            {post.dateModified ? (
+              <p className="text-[11px] font-black uppercase tracking-wider text-white/60">
+                Last updated {post.dateModified}
               </p>
             ) : null}
 

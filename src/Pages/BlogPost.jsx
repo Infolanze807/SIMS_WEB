@@ -1,8 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React, { use } from 'react';
 import { useParams, Navigate } from 'react-router-dom';
 import { getBlogPostBySlug, BLOG_SLUG_ALIASES } from '../data/blogPosts';
 import { getBlogPostContent } from '../data/blogPostLoader';
-import PageLoader from '../Component/PageLoader';
+import { cachedLoader } from '../utils/promiseCache';
+import { getMedicalReview } from '../data/medicalReviews';
 import BlogPostHero from '../Component/Blog/BlogPostHero';
 import BlogPostBody from '../Component/Blog/BlogPostBody';
 import BlogPostNav from '../Component/Blog/BlogPostNav';
@@ -11,35 +12,29 @@ import ServiceDetailCTA from '../Component/Services/Detail/ServiceDetailCTA';
 import Seo from '../Component/Seo';
 import { blogPostingJsonLd, clipText, sectionsToPlainText, SITE_NAME } from '../seo/site';
 
+const loadBlogPostContent = cachedLoader(getBlogPostContent);
+
+// A confirmed review in data/medicalReviews.js wins over the post's own reviewer fields.
+const withReview = (post) => {
+  const review = post && getMedicalReview(`/blog/${post.slug}`);
+  if (!review) return post;
+  return {
+    ...post,
+    reviewer: review.doctor.name,
+    reviewerCredential: `${review.doctor.specialty}, DHA Professional License ${review.doctor.dhaLicense}`,
+    reviewedDate: review.reviewedDate || post.reviewedDate,
+  };
+};
+
 const BlogPost = () => {
   const { slug } = useParams();
   const resolvedSlug = BLOG_SLUG_ALIASES[slug] || slug;
-  const post = getBlogPostBySlug(resolvedSlug);
+  const post = withReview(getBlogPostBySlug(resolvedSlug));
 
-  const [content, setContent] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    let active = true;
-    setLoading(true);
-
-    getBlogPostContent(resolvedSlug).then((result) => {
-      if (!active) return;
-      setContent(result);
-      setLoading(false);
-    });
-
-    return () => {
-      active = false;
-    };
-  }, [resolvedSlug]);
+  const content = post ? use(loadBlogPostContent(resolvedSlug)) : null;
 
   if (!post) {
     return <Navigate to="/blog" replace />;
-  }
-
-  if (loading) {
-    return <PageLoader label="Loading article…" />;
   }
 
   if (!content) {

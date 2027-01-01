@@ -2,18 +2,11 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-const HOME_VISIT_DOCTOR_PATHS = new Set(['/services/home-visit-doctor', '/services/home-visit-doctor/']);
 const HOME_ALIAS_PATHS = new Set(['/Home', '/Home/']);
 const SERVICES_TRAILING_SLASH = '/services/';
 
 const redirectHomeVisitDoctor = (req, res, next) => {
   const path = req.url?.split('?')[0];
-  if (HOME_VISIT_DOCTOR_PATHS.has(path)) {
-    res.statusCode = 301;
-    res.setHeader('Location', '/services/doctor-at-home');
-    res.end();
-    return;
-  }
   if (HOME_ALIAS_PATHS.has(path)) {
     res.statusCode = 301;
     res.setHeader('Location', '/');

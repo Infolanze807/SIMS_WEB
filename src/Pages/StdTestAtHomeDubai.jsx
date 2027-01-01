@@ -1,11 +1,20 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { use, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FaChevronRight, FaPhoneAlt, FaWhatsapp, FaShieldAlt, FaUserMd, FaMapMarkerAlt, FaClock, FaStar } from 'react-icons/fa';
-import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
+import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
 import Seo from '../Component/Seo';
+import ServiceQuickFacts from '../Component/Services/Detail/ServiceQuickFacts';
+import MedicalReviewBlock from '../Component/MedicalReviewBlock';
+import { getMedicalReview, withMedicalReview } from '../data/medicalReviews';
+
+const review = getMedicalReview('/std-test-at-home-dubai/');
+import { getServicePageTitle } from '../data/serviceQuickFacts';
 import StdTestGuide from '../Component/StdTest/StdTestGuide';
 import { getServiceDetail } from '../data/serviceDetailContent';
-import { DHA_LICENSE_NO, stdTestPageJsonLd } from '../seo/site';
+import { cachedLoader } from '../utils/promiseCache';
+
+const loadDetail = cachedLoader(getServiceDetail);
+import { absoluteUrl, DHA_LICENSE_NO, stdTestPageJsonLd } from '../seo/site';
 import {
   STD_TEST_FAQS,
   STD_TEST_FILTERS,
@@ -26,23 +35,15 @@ const TRUST_POINTS = [
   { icon: FaUserMd, label: 'Doctor-reviewed reports' },
   { icon: FaMapMarkerAlt, label: 'Home, hotel, or office' },
   { icon: FaClock, label: 'Results from 4–6 hours' },
-  { icon: FaStar, label: `Google ${GOOGLE_RATING} · ${GOOGLE_REVIEW_COUNT} reviews` },
+  { icon: FaStar, label: `Google ${GOOGLE_RATING} · ${GOOGLE_REVIEW_COUNT} reviews`, href: GOOGLE_PROFILE_URL },
 ];
 
 const StdTestAtHomeDubai = () => {
-  const [detail, setDetail] = useState(null);
+  const detail = use(loadDetail('std-test-at-home'));
   const [packageFilter, setPackageFilter] = useState('all');
 
   useEffect(() => {
-    let active = true;
-    getServiceDetail('std-test-at-home').then((result) => {
-      if (!active) return;
-      setDetail(result);
-      window.scrollTo({ top: 0, behavior: 'instant' });
-    });
-    return () => {
-      active = false;
-    };
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
   const jsonLd = useMemo(
@@ -64,17 +65,17 @@ const StdTestAtHomeDubai = () => {
   return (
     <div className="font-sans antialiased">
       <Seo
-        title={STD_TEST_PAGE.title}
+        title={getServicePageTitle('std-test-at-home', 'STD Test at Home')}
         description={STD_TEST_PAGE.description}
         path={STD_TEST_PAGE.path}
-        jsonLd={jsonLd}
+        jsonLd={withMedicalReview(jsonLd, review, absoluteUrl(STD_TEST_PAGE.path))}
       />
 
       <section className="relative isolate overflow-hidden bg-brand-dark text-white">
         {detail?.image && (
           <img
             src={detail.image}
-            alt=""
+            alt="SIMS nurse collecting a sample for an STD test at home in Dubai"
             className="absolute inset-0 -z-10 h-full w-full object-cover opacity-25"
             fetchPriority="high"
           />
@@ -140,15 +141,24 @@ const StdTestAtHomeDubai = () => {
           </div>
 
           <ul className="mt-12 grid grid-cols-2 gap-3 border-t border-white/15 pt-6 sm:grid-cols-3 lg:grid-cols-5">
-            {TRUST_POINTS.map(({ icon: Icon, label }) => (
+            {TRUST_POINTS.map(({ icon: Icon, label, href }) => (
               <li key={label} className="flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-3 text-sm font-bold text-white">
                 <Icon className="shrink-0 text-brand-accent-light" aria-hidden="true" />
-                <span>{label}</span>
+                {href ? (
+                  <a href={href} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                    {label}
+                  </a>
+                ) : (
+                  <span>{label}</span>
+                )}
               </li>
             ))}
           </ul>
         </div>
       </section>
+
+      <ServiceQuickFacts slug="std-test-at-home" what="STD Test at Home" />
+      <MedicalReviewBlock review={review} />
 
       <section id="packages" className="scroll-mt-28 bg-[#F5F8FA] px-6 py-20 lg:px-10">
         <div className="mx-auto max-w-7xl space-y-8">

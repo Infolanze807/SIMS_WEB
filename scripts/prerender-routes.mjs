@@ -2,7 +2,8 @@
 // title, and content. Unknown URLs are left for 404.html instead of the homepage shell.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { writeLlmsFiles } from './generate-llms.mjs';
 import {
   absoluteUrl,
   BLOG_DESCRIPTION,
@@ -119,7 +120,7 @@ const services = blocks('servicesCatalog.js', 'category:').map((block) => ({
   slug: field(block, 'slug'),
   title: field(block, 'title'),
   description: field(block, 'description'),
-})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home' && service.slug !== 'home-visit-doctor');
+})).filter((service) => service.slug && service.title && service.slug !== 'std-test-at-home');
 
 const areas = blocks('doctorOnCallAreas.js', 'metaTitle:').map((block) => ({
   slug: field(block, 'slug'),
@@ -173,6 +174,10 @@ const crawl = (h1, intro, items = []) => {
 const replaceTag = (html, pattern, tag) => (pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `    ${tag}\n  </head>`));
 
 const pageHtml = (shell, page) => {
+  // Values the real React page passed to <Seo> win over the script's own copies.
+  if (page.seo?.title) page = { ...page, title: page.seo.title };
+  if (page.seo?.description) page = { ...page, description: page.seo.description };
+  if (page.seo?.jsonLd) page = { ...page, jsonLd: page.seo.jsonLd };
   const url = absoluteUrl(page.path);
   const type = page.path.startsWith('/blog/') ? 'article' : 'website';
   let html = shell;
@@ -221,6 +226,10 @@ const pageHtml = (shell, page) => {
     /<script type="application\/ld\+json" id="sims-jsonld">[\s\S]*?<\/script>/,
     `<script type="application/ld+json" id="sims-jsonld">${JSON.stringify(jsonLd)}</script>`,
   );
+  if (page.ssrHtml) {
+    html = html.replace('<div id="root"></div>', () => `<div id="root" data-ssr="">${page.ssrHtml}</div>`);
+    return html.replace(/<noscript><h1>[^<]*<\/h1><\/noscript>/, '');
+  }
   html = html.replace(
     '<div id="root"></div>',
     `<div id="root"><div class="prerender-loader" aria-hidden="true"><div class="prerender-spinner"></div></div>${page.body}</div>`,
@@ -336,6 +345,15 @@ const routes = [
     description: area.metaDescription,
     h1: area.heading || area.metaTitle,
     body: crawl(area.heading || area.metaTitle, area.metaDescription),
+  })),
+  { path: '/pricing', title: `Prices | ${SITE_NAME}`, description: 'Starting prices for SIMS home healthcare in Dubai.', h1: 'Home Healthcare Prices in Dubai' },
+  // Team pages: React fills the real title, copy and schema; these are fallbacks.
+  { path: '/team', title: `Our clinical team | ${SITE_NAME}`, description: 'DHA-licensed SIMS clinicians in Dubai.', h1: 'Our Clinical Team in Dubai' },
+  ...['shraddha-chandegara', 'dr-syeda-marsha-noor', 'dr-mamoona-fatima', 'rina-rathod', 'vivek-nayi'].map((slug) => ({
+    path: `/team/${slug}`,
+    title: `${slug} | ${SITE_NAME}`,
+    description: 'DHA-licensed clinician at SIMS Home Healthcare Dubai.',
+    h1: slug,
   })),
   ...Object.entries(LEGAL_PAGES).map(([slug, page]) => ({
     path: `/legal/${slug}`,
@@ -471,10 +489,42 @@ if (doctorOnCallPage) {
   );
 }
 
-routes.forEach((page) => {
+// Render each route with the real React app. If one fails, that route keeps
+// the simple crawl body and the build reports it, so nothing ships blank.
+const ssrEntry = path.join(root, 'dist-ssr', 'entry-server.js');
+const ssrModule = await import(pathToFileURL(ssrEntry).href);
+const { render } = ssrModule;
+const ssrFailed = [];
+for (const page of routes) {
   if (!page.body) page.body = crawl(page.h1, page.description);
+  try {
+    const { html, seo } = await render(page.path);
+    if (/<h1[\s>]/.test(html)) {
+      page.ssrHtml = html;
+      page.seo = seo;
+    } else ssrFailed.push(`${page.path} (no h1)`);
+  } catch (error) {
+    ssrFailed.push(`${page.path} (${error.message})`);
+  }
   writeRoute(shell, page);
+}
+const llms = writeLlmsFiles({
+  data: ssrModule,
+  renderedPaths: new Set(routes.filter((page) => page.ssrHtml).map((page) => page.path)),
+  root,
+  dist,
 });
+console.log(`llms.txt: ${llms.words} words, ${llms.services} services, ${llms.areas} areas, ${llms.team} clinicians; ard.json synced`);
+fs.rmSync(path.join(root, 'dist-ssr'), { recursive: true, force: true });
+
+// Every clinical page needs the 998 disclaimer and a medical review block.
+const isClinical = (p) => /^\/(services\/[^/]+|blog\/[^/]+|std-test-at-home-dubai|doctor-on-call-[^/]+)\/?$/.test(p);
+const clinical = routes.filter((page) => isClinical(page.path) && page.ssrHtml);
+const noDisclaimer = clinical.filter((page) => !page.ssrHtml.includes('998')).map((page) => page.path);
+const noReview = clinical.filter((page) => !/Medically reviewed by/.test(page.ssrHtml)).map((page) => page.path);
+if (noDisclaimer.length) console.warn(`prerender: ${noDisclaimer.length} clinical page(s) without the 998 disclaimer:\n  ${noDisclaimer.join('\n  ')}`);
+if (noReview.length) console.warn(`prerender: ${noReview.length} of ${clinical.length} clinical pages have no confirmed medical review yet (add them to src/data/medicalReviews.js).`);
+if (ssrFailed.length) console.warn(`prerender: fell back to crawl body for ${ssrFailed.length} route(s):\n  ${ssrFailed.join('\n  ')}`);
 
 const notFound = `<!doctype html>
 <html lang="en">
@@ -503,14 +553,55 @@ const checks = [
   [!blogFile.includes(`href="${SITE_URL}/"`), 'blog canonical is not the homepage'],
   [blogFile.includes(`<title>${BLOG_TITLE}</title>`), 'blog title'],
   [blogFile.includes(BLOG_DESCRIPTION), 'blog description'],
-  [blogFile.includes(`<h1>${BLOG_H1}</h1>`), 'blog h1'],
+  [new RegExp(`<h1[^>]*>${BLOG_H1}</h1>`).test(blogFile), 'blog h1'],
   [blogFile.includes('max-snippet:-1, max-image-preview:large'), 'blog robots'],
   [blogFile.includes('property="og:title"'), 'blog open graph'],
   [blogFile.includes('name="twitter:card"'), 'blog twitter'],
   [blogPosts.every((post) => blogFile.includes(`/blog/${post.slug}`)), 'blog lists every post'],
   [BLOG_TITLE.length <= 60, 'blog title length'],
-  [!blogFile.includes('Doctor on call'), 'blog capitalisation'],
+  [!blogFile.replace(/<script[\s\S]*?<\/script>/g, '').includes('Doctor on call'), 'blog capitalisation'],
 ];
+// robots.txt must keep the AI search bots allowed, list the sitemap, and never block money pages.
+const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
+const disallowed = [...robots.matchAll(/^\s*Disallow:\s*(\S+)/gim)].map(([, rule]) => rule);
+const blocksPath = (p) => disallowed.some((rule) => rule === '/' || p.startsWith(rule));
+checks.push(
+  ...['OAI-SearchBot', 'PerplexityBot', 'Claude-SearchBot'].map((bot) => [
+    new RegExp(`User-agent:\\s*${bot}\\s*\\n\\s*Allow:\\s*/\\s*$`, 'im').test(robots),
+    `robots.txt allows ${bot}`,
+  ]),
+  [robots.includes(`Sitemap: ${SITE_URL}/sitemap_index.xml`), 'robots.txt lists the sitemap'],
+  [!['/services/doctor-at-home', '/blog/iv-drip-at-home-dubai', '/std-test-at-home-dubai/', '/team', '/doctor-on-call-jvc'].some(blocksPath), 'robots.txt blocks no money page'],
+);
+// Every confirmed price in a service page's quick facts table must appear on /pricing.
+const pricingHtml = routes.find((page) => page.path === '/pricing')?.ssrHtml || '';
+const quickFactPrice = (html) => html.replace(/<!-- -->/g, '').match(/>Price from<\/th><td[^>]*>(AED [\d,]+)/)?.[1];
+const priceMismatch = routes
+  .filter((page) => page.ssrHtml && /^\/(services\/|std-test)/.test(page.path))
+  .map((page) => [page.path, quickFactPrice(page.ssrHtml)])
+  .filter(([, price]) => price && !pricingHtml.includes(`From ${price}`));
+checks.push([pricingHtml.includes('<h1') && !priceMismatch.length, `pricing page matches service prices${priceMismatch.length ? `: ${priceMismatch.map(([p, v]) => `${p} ${v}`).join(', ')}` : ''}`]);
+// Area pages must not be doorway duplicates: compare each pair's own copy (word 3-grams).
+const areaText = (a) =>
+  [a.intro, a.dispatch, a.accessTip, ...(a.groups || []).flatMap((g) => g.items), ...(a.faqs || []).flatMap((f) => [f.question, f.answer])]
+    .join(' ')
+    .toLowerCase()
+    .replaceAll(a.name.toLowerCase(), '')
+    .replaceAll((a.shortName || a.name).toLowerCase(), '');
+const shingles = (text) => {
+  const words = text.split(/[^a-z0-9]+/).filter(Boolean);
+  return new Set(words.slice(0, -2).map((_, i) => words.slice(i, i + 3).join(' ')));
+};
+const areaSets = ssrModule.doctorOnCallAreas.map((a) => [a.slug, shingles(areaText(a))]);
+const similarAreas = [];
+areaSets.forEach(([slugA, setA], i) =>
+  areaSets.slice(i + 1).forEach(([slugB, setB]) => {
+    const shared = [...setA].filter((x) => setB.has(x)).length;
+    const score = shared / Math.min(setA.size, setB.size);
+    if (score > 0.35) similarAreas.push(`${slugA} ~ ${slugB} (${Math.round(score * 100)}%)`);
+  }),
+);
+checks.push([!similarAreas.length, `area pages have unique copy${similarAreas.length ? `: ${similarAreas.join(', ')}` : ''}`]);
 const failed = checks.filter(([ok]) => !ok).map(([, label]) => label);
 if (failed.length) {
   console.error(`prerender checks failed: ${failed.join(', ')}`);

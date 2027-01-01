@@ -10,7 +10,10 @@ import {
   getAreaBySlug, doctorOnCallAreas, areaPath, TREATS,
   AREA_PHONE_DISPLAY, AREA_PHONE_TEL, AREA_WHATSAPP,
 } from '../data/doctorOnCallAreas';
-import { servicePageJsonLd, DHA_LICENSE_NO } from '../seo/site';
+import { absoluteUrl, servicePageJsonLd, DHA_LICENSE_NO } from '../seo/site';
+import MedicalReviewBlock from '../Component/MedicalReviewBlock';
+import ServiceQuickFacts from '../Component/Services/Detail/ServiceQuickFacts';
+import { getMedicalReview, withMedicalReview } from '../data/medicalReviews';
 
 const GROUP_ICONS = { building: FaBuilding, hotel: FaHotel, villa: FaHome, map: FaMapMarkedAlt };
 
@@ -43,7 +46,7 @@ const Faq = ({ item, open, onToggle }) => (
         {open ? <FaMinus size={12} /> : <FaPlus size={12} />}
       </span>
     </button>
-    {open && <p className="px-6 pb-6 text-sm leading-relaxed text-slate-600">{item.answer}</p>}
+    <p hidden={!open} className="px-6 pb-6 text-sm leading-relaxed text-slate-600">{item.answer}</p>
   </div>
 );
 
@@ -53,6 +56,7 @@ const DoctorOnCallArea = ({ slug }) => {
   if (!area) return <Navigate to="/services/doctor-on-call" replace />;
 
   const path = areaPath(area.slug);
+  const review = getMedicalReview(path);
   const others = doctorOnCallAreas.filter((a) => a.slug !== area.slug);
 
   return (
@@ -61,12 +65,16 @@ const DoctorOnCallArea = ({ slug }) => {
         title={area.metaTitle}
         description={area.metaDescription}
         path={path}
-        jsonLd={servicePageJsonLd({ name: area.heading, description: area.metaDescription, path, faqs: area.faqs })}
+        jsonLd={withMedicalReview(
+          servicePageJsonLd({ name: area.heading, description: area.metaDescription, path, faqs: area.faqs }),
+          review,
+          absoluteUrl(path),
+        )}
       />
 
       {/* HERO */}
       <section className="relative isolate min-h-[640px] overflow-hidden bg-brand-dark">
-        <img src={area.image} alt={`${area.name}, Dubai skyline`} className="absolute inset-0 -z-10 h-full w-full object-cover" fetchPriority="high" />
+        <img src={area.image} alt={area.imageAlt || `${area.name}, Dubai skyline`} className="absolute inset-0 -z-10 h-full w-full object-cover" fetchPriority="high" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-dark via-brand-dark/85 to-brand-dark/20" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-brand-dark to-transparent" />
 
@@ -104,6 +112,25 @@ const DoctorOnCallArea = ({ slug }) => {
           </div>
         </div>
       </section>
+
+      {/* DIRECT ANSWER */}
+      <section aria-labelledby="area-answer-title" className="bg-white px-6 pt-12 lg:px-10">
+        <div className="mx-auto max-w-4xl rounded-3xl border border-brand-accent/30 bg-[#F5F8FA] p-6">
+          <h2 id="area-answer-title" className="mb-2 text-xl font-black text-brand-dark sm:text-2xl">
+            Can I get a doctor at home in {area.shortName || area.name}?
+          </h2>
+          <p className="leading-relaxed text-slate-600">
+            Yes. SIMS Home Healthcare sends a DHA-licensed doctor to homes, hotels and offices in {area.shortName || area.name} 24 hours a day,
+            usually within 30–45 minutes. Call or WhatsApp {AREA_PHONE_DISPLAY} to book. SIMS is not an emergency service: for emergencies call 998.
+          </p>
+        </div>
+      </section>
+      <ServiceQuickFacts
+        slug="doctor-on-call"
+        what={`Doctor on call in ${area.shortName || area.name}`}
+        overrides={{ arrival: '30–45 minutes' }}
+      />
+      <MedicalReviewBlock review={review} />
 
       {/* COVERAGE */}
       <section className="bg-[#F5F8FA] px-6 py-24 lg:px-10">
@@ -250,7 +277,7 @@ const DoctorOnCallArea = ({ slug }) => {
             {others.map((a) => (
               <li key={a.slug}>
                 <Link to={areaPath(a.slug)} className="group flex items-center gap-4 rounded-3xl bg-white/5 p-3 ring-1 ring-white/10 transition hover:bg-white/10">
-                  <img src={a.image} alt="" loading="lazy" className="h-16 w-16 rounded-2xl object-cover" />
+                  <img src={a.image} alt={`Doctor on call in ${a.name}`} loading="lazy" className="h-16 w-16 rounded-2xl object-cover" />
                   <span className="flex-1 text-sm font-bold text-white">{a.shortName || a.name}</span>
                   <FaArrowRight className="mr-2 text-brand-accent-light transition group-hover:translate-x-1" />
                 </Link>

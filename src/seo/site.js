@@ -182,7 +182,23 @@ export const serviceNode = ({ name, description, path, serviceType, idSuffix = '
     : {}),
 });
 
-export const homepageJsonLd = () => ({
+const faqPageNode = (faqs = []) => {
+  const questions = faqs.filter((item) => item?.question && item?.answer);
+  if (!questions.length) return null;
+  return {
+    '@type': 'FAQPage',
+    mainEntity: questions.map((item) => ({
+      '@type': 'Question',
+      name: String(item.question).replace(/^\d+\.\s*/, ''),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
+};
+
+export const homepageJsonLd = (faqs = []) => ({
   '@context': 'https://schema.org',
   '@graph': [
     organizationNode(),
@@ -193,10 +209,11 @@ export const homepageJsonLd = () => ({
         description: `${service.name} by ${SITE_NAME}, available 24/7 across Dubai.`,
       }),
     ),
-  ],
+    faqPageNode(faqs),
+  ].filter(Boolean),
 });
 
-export const pageJsonLd = ({ path, name, description, type = 'WebPage' }) => ({
+export const pageJsonLd = ({ path, name, description, type = 'WebPage', faqs = [] }) => ({
   '@context': 'https://schema.org',
   '@graph': [
     organizationNode(),
@@ -218,7 +235,8 @@ export const pageJsonLd = ({ path, name, description, type = 'WebPage' }) => ({
       url: `${SITE_URL}/`,
       publisher: { '@id': ORG_ID },
     },
-  ],
+    faqPageNode(faqs),
+  ].filter(Boolean),
 });
 
 export const servicePageJsonLd = ({ name, description, path, faqs = [] }) => {
@@ -256,21 +274,6 @@ export const breadcrumbNode = (items = []) => ({
   })),
 });
 
-const faqPageNode = (faqs = []) => {
-  const questions = faqs.filter((item) => item?.question && item?.answer);
-  if (!questions.length) return null;
-  return {
-    '@type': 'FAQPage',
-    mainEntity: questions.map((item) => ({
-      '@type': 'Question',
-      name: String(item.question).replace(/^\d+\.\s*/, ''),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
-};
 
 export const stdTestPageJsonLd = ({ path, faqs = [], packages = [] }) => {
   const graph = [
@@ -357,9 +360,21 @@ export const blogIndexJsonLd = (posts = []) => {
 };
 
 export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs = [] }) => {
-  const published = post.date ? new Date(post.date) : null;
-  const datePublished =
-    published && !Number.isNaN(published.getTime()) ? published.toISOString() : undefined;
+  // Blog dates are written like 'November 2, 2026'; schema wants ISO dates.
+  const isoDate = (value) => {
+    const parsed = value ? new Date(value) : null;
+    return parsed && !Number.isNaN(parsed.getTime()) ? parsed.toISOString() : undefined;
+  };
+  const datePublished = isoDate(post.date);
+  const dateModified = isoDate(post.dateModified);
+  const lastReviewed = isoDate(post.reviewedDate);
+  const reviewer = post.reviewer
+    ? {
+        '@type': 'Person',
+        name: post.reviewer,
+        ...(post.reviewerCredential ? { jobTitle: post.reviewerCredential } : {}),
+      }
+    : null;
 
   const result = {
   '@context': 'https://schema.org',
@@ -372,22 +387,20 @@ export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs =
       description,
       articleBody,
       datePublished,
+      ...(dateModified ? { dateModified } : {}),
       author: {
         '@type': 'Person',
         name: post.author || 'SIMS Home Healthcare',
         ...(post.authorCredential ? { jobTitle: post.authorCredential } : {}),
       },
-      ...(post.reviewer
-        ? {
-            reviewedBy: {
-              '@type': 'Person',
-              name: post.reviewer,
-              ...(post.reviewerCredential ? { jobTitle: post.reviewerCredential } : {}),
-            },
-          }
-        : {}),
+      ...(reviewer ? { reviewedBy: reviewer } : {}),
       publisher: { '@id': ORG_ID },
-      mainEntityOfPage: absoluteUrl(path),
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': absoluteUrl(path),
+        ...(reviewer ? { reviewedBy: reviewer } : {}),
+        ...(lastReviewed ? { lastReviewed } : {}),
+      },
       url: absoluteUrl(path),
       articleSection: post.category,
       about: {
@@ -421,3 +434,61 @@ export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs =
 
   return result;
 };
+
+// Profile page for one clinician. Only the GP is a physician; everyone else is a
+// Person with their DHA licence as a credential.
+export const clinicianProfileJsonLd = ({ doctor, path, image }) => {
+  const url = absoluteUrl(path);
+  const credential = {
+    '@type': 'EducationalOccupationalCredential',
+    credentialCategory: 'DHA Professional License',
+    identifier: doctor.dhaLicense,
+    recognizedBy: { '@type': 'GovernmentOrganization', name: 'Dubai Health Authority' },
+  };
+  const person = {
+    '@type': 'Person',
+    '@id': `${url}#person`,
+    name: doctor.name,
+    jobTitle: doctor.specialty,
+    ...(image ? { image: absoluteUrl(image) } : {}),
+    knowsLanguage: doctor.languages,
+    hasCredential: credential,
+    worksFor: { '@id': ORG_ID },
+    url,
+  };
+  const graph = [organizationNode(), localBusinessNode(), { '@type': 'ProfilePage', url, mainEntity: { '@id': person['@id'] } }, person];
+  if (doctor.isPhysician) {
+    graph.push({
+      '@type': 'IndividualPhysician',
+      name: doctor.name,
+      url,
+      medicalSpecialty: 'PrimaryCare',
+      identifier: doctor.dhaLicense,
+      parentOrganization: { '@id': ORG_ID },
+    });
+  }
+  return { '@context': 'https://schema.org', '@graph': graph };
+};
+
+export const teamPageJsonLd = ({ doctors, path, description }) => ({
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationNode(),
+    localBusinessNode(),
+    {
+      '@type': 'CollectionPage',
+      name: 'Our clinical team',
+      description,
+      url: absoluteUrl(path),
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: doctors.map((doctor, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          url: absoluteUrl(`/team/${doctor.slug}`),
+          name: doctor.name,
+        })),
+      },
+    },
+  ],
+});
