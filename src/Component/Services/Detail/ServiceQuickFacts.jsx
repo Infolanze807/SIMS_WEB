@@ -1,7 +1,8 @@
+import { Link } from 'react-router-dom';
 import { getServiceQuickFacts } from '../../../data/serviceQuickFacts';
 
-const ServiceQuickFacts = ({ slug, what }) => {
-  const facts = getServiceQuickFacts(slug, what);
+const ServiceQuickFacts = ({ slug, what, overrides }) => {
+  const facts = getServiceQuickFacts(slug, what, overrides);
   return (
     <section aria-labelledby="quick-facts-title" className="bg-white px-6 py-12 lg:px-10">
       <div className="mx-auto max-w-4xl">
@@ -24,6 +25,9 @@ const ServiceQuickFacts = ({ slug, what }) => {
             </tbody>
           </table>
         </div>
+        <p className="mt-3 text-sm text-slate-500">
+          Compare <Link to="/pricing" className="font-bold text-brand-accent hover:underline">starting prices for all services</Link>.
+        </p>
       </div>
     </section>
   );

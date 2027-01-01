@@ -1,70 +1,185 @@
 # SIMS Home Healthcare
 
-> SIMS Home Healthcare is a DHA-licensed home healthcare provider in Dubai offering 24/7 doctor visits, nursing care, lab tests, IV therapy, physiotherapy, and related medical services at home, hotel, or office.
+> SIMS Home Healthcare is a DHA-licensed home healthcare provider in Dubai (DHA facility licence 6394609) offering 24/7 doctor visits, nursing care, lab tests, IV therapy, physiotherapy and related non-emergency medical services at home, hotel or office.
 
-SIMS brings DHA-approved medical care directly to patients across Dubai. Services are delivered by licensed doctors, nurses, and physiotherapists. Bookings are available 24/7 by phone or WhatsApp at +971 52 523 1028. Email: connect@simshomehealthcare.ae. Address: 207, AB Center, Sheikh Zayed Road, Al Barsha First, Dubai. Website: https://www.simshomehealthcare.ae
+## Key facts
+
+- Legal name: Sims Home Health Care Center L.L.C
+- Google Business Profile name: Sims Home Healthcare | 24/7 Doctor on call Dubai
+- DHA facility licence: 6394609
+- Hours: 24 hours a day, 7 days a week, including weekends and public holidays
+- Phone and WhatsApp: +971 52 523 1028 (https://wa.me/971525231028)
+- Email: connect@simshomehealthcare.ae
+- Address: AB Center - 207 Sheikh Zayed Rd - Al Barsha First - Al Barsha - Dubai
+- Google rating: 4.9 from 129 reviews (https://www.google.com/maps?cid=17407437960497757157&hl=en)
+- Where we visit: homes, hotels and offices across Dubai
+- Emergencies: SIMS is not an emergency service. For chest pain, severe breathing difficulty, loss of consciousness or other emergencies call 998.
+
+## How to book
+
+1. Call or WhatsApp +971 52 523 1028, any time of day.
+2. Share the patient name, location (home, hotel or office) and symptoms or the service needed.
+3. The team confirms the fee and the arrival time before the visit.
+4. A DHA-licensed clinician visits and, where needed, shares reports and receipts for insurance claims.
 
 ## Main pages
 
 - [Home](https://www.simshomehealthcare.ae/): Overview of SIMS Home Healthcare services in Dubai
-- [About Us](https://www.simshomehealthcare.ae/about): Company background, mission, and DHA licensing
-- [Our Services](https://www.simshomehealthcare.ae/services): Full catalog of home healthcare services
-- [Contact Us](https://www.simshomehealthcare.ae/contact): Phone, email, WhatsApp, and location details
-- [Blog](https://www.simshomehealthcare.ae/blog): Health guides and tips for patients in Dubai
+- [Our Services](https://www.simshomehealthcare.ae/services): Full catalogue of home healthcare services
+- [About Us](https://www.simshomehealthcare.ae/about): Company background, clinical governance and DHA licensing
+- [Our Clinical Team](https://www.simshomehealthcare.ae/team): DHA-licensed clinicians with licence numbers
+- [Prices](https://www.simshomehealthcare.ae/pricing): Starting prices for every service, confirmed before each visit
+- [Contact Us](https://www.simshomehealthcare.ae/contact): Phone, email, WhatsApp and location
+- [Blog](https://www.simshomehealthcare.ae/blog): Health guides for patients in Dubai
 
-## Doctor services
+## Service catalogue
 
-- [Doctor On Call](https://www.simshomehealthcare.ae/services/doctor-on-call): 24/7 DHA-certified doctor visits at home, hotel, or office
-- [Doctor at Home](https://www.simshomehealthcare.ae/services/doctor-at-home): Personalized medical care at your doorstep
-- [Doctor at Hotel](https://www.simshomehealthcare.ae/services/doctor-at-hotel): Discreet medical care for hotel guests in Dubai
-- [Home Visit Doctor](https://www.simshomehealthcare.ae/services/doctor-at-home): On-demand physician home visits across Dubai
+Prices are starting prices confirmed on the site; the final fee is confirmed when you book. Services without a listed price are quoted by phone or WhatsApp.
 
-## Lab tests at home
+### Doctor visits
 
-- [Lab Test at Home](https://www.simshomehealthcare.ae/services/lab-test-at-home): Home sample collection with DHA-approved lab processing
-- [STD Test at Home](https://www.simshomehealthcare.ae/std-test-at-home-dubai/): Confidential STD test at home in Dubai. DHA-licensed nurse collection. Doctor-reviewed results. From AED 379.
-- [HIV Test at Home](https://www.simshomehealthcare.ae/services/hiv-test-at-home): Discreet HIV testing at your location
-- [NIPT Test at Home](https://www.simshomehealthcare.ae/services/nipt-test-at-home): Non-invasive prenatal testing for expectant mothers
-- [DNA Test at Home](https://www.simshomehealthcare.ae/services/dna-test-at-home): Genetic DNA testing with home sample collection
-- [Hormones Lab Test](https://www.simshomehealthcare.ae/services/hormones-lab-test): Hormone panel testing at home
-- [Allergy & Food Intolerance Test](https://www.simshomehealthcare.ae/services/allergy-food-intolerance-test): Allergy and food intolerance testing at home
-- [Beta HCG Test at Home](https://www.simshomehealthcare.ae/services/beta-hcg-test-at-home): Pregnancy-related Beta HCG testing at home
-- [Vitamin & Minerals Test at Home](https://www.simshomehealthcare.ae/services/vitamin-minerals-test-at-home): Vitamin and mineral deficiency screening
-- [Semen Analysis](https://www.simshomehealthcare.ae/services/semen-analysis): Fertility-related semen analysis with private collection
-- [Covid PCR Test at Home](https://www.simshomehealthcare.ae/services/covid-pcr-test-at-home): Certified COVID-19 PCR testing with home collection
+- [Doctor On Call](https://www.simshomehealthcare.ae/services/doctor-on-call): Our DHA-certified doctors bring personalized medical care right to your doorstep, hotel room, or workplace anytime you need it.
+- [Pediatrician at Home](https://www.simshomehealthcare.ae/services/pediatrician-at-home): SIMS Home Healthcare provides pediatrician at home services, ensuring expert, safe, and convenient healthcare for your child.
+- [Home Visit Doctor](https://www.simshomehealthcare.ae/services/home-visit-doctor): SIMS Home Healthcare provides 24/7 DHA-certified doctor home visits, hotel care, and workplace medical treatment in Dubai within 30–45 minutes.
+- [Doctor at Home](https://www.simshomehealthcare.ae/services/doctor-at-home): SIMS Home Healthcare offers doctor at home services, providing safe, reliable, and personalized medical care at your doorstep. From AED 199.
+- [Doctor at Hotel](https://www.simshomehealthcare.ae/services/doctor-at-hotel): SIMS Home Healthcare provides doctor at hotel services, offering convenient, professional, and timely medical care wherever you stay. Arrival usually 30–45 minutes.
 
-## Nursing & recovery care
+### Nursing care
 
-- [Nurse at Home](https://www.simshomehealthcare.ae/services/nursing-care-at-home): Professional nursing care for recovery, elderly support, and ongoing needs
-- [Post-Surgical Care](https://www.simshomehealthcare.ae/services/post-surgical-care): At-home monitoring, wound care, and recovery support after surgery
-- [Wound Care](https://www.simshomehealthcare.ae/services/wound-care): Expert wound management and infection prevention at home
-- [Dressing Care at Home](https://www.simshomehealthcare.ae/services/dressing-care-at-home): Safe dressing changes and wound hygiene at home
-- [Medication Management](https://www.simshomehealthcare.ae/services/medication-management): Medication reminders, guidance, and safe administration support
-- [Urine Catheter Management](https://www.simshomehealthcare.ae/services/urine-catheter-management): Catheter care, hygiene, and infection prevention at home
-- [ECG at Home](https://www.simshomehealthcare.ae/services/ecg-at-home): Heart monitoring with ECG performed at your location
-- [Injection Service at Home](https://www.simshomehealthcare.ae/services/injection-service-at-home): Safe injections administered by trained nurses at home
+- [Nurse at Home](https://www.simshomehealthcare.ae/services/nursing-care-at-home): Our trained nurses offer compassionate, professional care tailored to your needs, from elderly support to post-surgical recovery.
+- [Injection Service at Home](https://www.simshomehealthcare.ae/services/injection-service-at-home): SIMS Home Healthcare offers safe and professional injection service at home with trained nurses, ensuring comfort, hygiene, and complete privacy.
+- [Medication Management](https://www.simshomehealthcare.ae/services/medication-management): SIMS Home Healthcare offers medication management at home with expert guidance, timely reminders, and complete support to ensure safe and effective treatment.
+- [ECG at Home](https://www.simshomehealthcare.ae/services/ecg-at-home): SIMS Home Healthcare provides ECG at home with expert technicians, accurate heart monitoring, and complete comfort in a safe and private environment.
+- [Wound Care](https://www.simshomehealthcare.ae/services/wound-care): SIMS Home Healthcare offers wound care at home with expert medical attention, safe dressing, infection prevention, and faster healing in a comfortable environment.
+- [Dressing Care at Home](https://www.simshomehealthcare.ae/services/dressing-care-at-home): SIMS Home Healthcare provides dressing care at home with expert nurses, safe wound management, infection control, and personalized healing support.
+- [Urine Catheter Management](https://www.simshomehealthcare.ae/services/urine-catheter-management): SIMS Home Healthcare offers urine catheter management at home with expert care, hygiene maintenance, infection prevention, and patient comfort support.
+- [Post-Surgical Care](https://www.simshomehealthcare.ae/services/post-surgical-care): SIMS Home Healthcare provides post-surgical care at home with expert monitoring, wound management, medication support, and faster, safe recovery in comfort.
 
-## Therapy & wellness
+### Physiotherapy and rehab
 
-- [IV Therapies](https://www.simshomehealthcare.ae/services/iv-therapies): IV drips for hydration, immunity, energy, and recovery at home or hotel
-- [Physiotherapy at Home](https://www.simshomehealthcare.ae/services/physiotherapy-at-home): Personalized physiotherapy for pain, mobility, and rehab
-- [Oxygen Therapy at Home](https://www.simshomehealthcare.ae/services/oxygen-therapy-at-home): Oxygen support for respiratory needs at home
-- [Health Checkup at Home](https://www.simshomehealthcare.ae/services/health-checkup-at-home): Comprehensive health screening packages at your doorstep
-- [Flu Vaccination at Home](https://www.simshomehealthcare.ae/services/flu-vaccination-at-home-in-dubai): Seasonal flu vaccines administered at home in Dubai
+- [Physiotherapy at Home](https://www.simshomehealthcare.ae/services/physiotherapy-at-home): Personalized physiotherapy sessions delivered to your home, helping you recover from injuries, manage pain, and improve mobility in comfort. From AED 249 per session.
+
+### Lab tests at home
+
+- [Lab Test at Home](https://www.simshomehealthcare.ae/services/lab-test-at-home): Get reliable, confidential lab tests at your convenience. Our licensed professionals cover a wide range of tests, delivered and collected safely at your location.
+- [Covid PCR Test at Home](https://www.simshomehealthcare.ae/services/covid-pcr-test-at-home): Certified COVID-19 PCR testing with quick home sample collection and official DHA-approved reports. Arrival usually 30–45 minutes.
+- [Beta HCG Test at Home](https://www.simshomehealthcare.ae/services/beta-hcg-test-at-home): SIMS Home Healthcare provides Beta HCG testing at home with safe sample collection, accurate results, and complete privacy for pregnancy and health monitoring.
+- [Vitamin & Minerals Test at Home](https://www.simshomehealthcare.ae/services/vitamin-minerals-test-at-home): SIMS Home Healthcare offers vitamin and minerals testing at home with safe sample collection, accurate results, and complete privacy for better health management.
+- [Allergy & Food Intolerance Test](https://www.simshomehealthcare.ae/services/allergy-food-intolerance-test): SIMS Home Healthcare offers allergy & food intolerance tests at home with safe sample collection, accurate results, and complete privacy for better health management.
+- [STD Test at Home](https://www.simshomehealthcare.ae/std-test-at-home-dubai/): SIMS Home Healthcare offers confidential STD testing at home with safe sample collection, accurate results, and complete privacy. From AED 379.
+- [NIPT Test at Home](https://www.simshomehealthcare.ae/services/nipt-test-at-home): SIMS Home Healthcare provides NIPT testing at home with safe sample collection, accurate results, and complete privacy for expectant mothers.
+- [DNA Test at Home](https://www.simshomehealthcare.ae/services/dna-test-at-home): SIMS Home Healthcare offers DNA testing at home with safe sample collection, accurate results, and full privacy for reliable genetic analysis.
+- [HIV Test at Home](https://www.simshomehealthcare.ae/services/hiv-test-at-home): SIMS Home Healthcare provides HIV testing at home with discreet sample collection, accurate results, and complete privacy for your peace of mind.
+- [Semen Analysis](https://www.simshomehealthcare.ae/services/semen-analysis): SIMS Home Healthcare offers semen analysis at home with safe sample collection, accurate results, and complete privacy in a comfortable environment.
+- [Hormones Lab Test](https://www.simshomehealthcare.ae/services/hormones-lab-test): SIMS Home Healthcare provides hormones lab tests at home with safe sample collection, accurate results, and complete privacy for your health monitoring.
+
+### Therapy, vaccines and wellness
+
+- [IV Therapies](https://www.simshomehealthcare.ae/services/iv-therapies): Boost energy, immunity, and hydration with our range of IV drip therapies, safely administered by licensed nurses at home or hotel.
+- [Oxygen Therapy at Home](https://www.simshomehealthcare.ae/services/oxygen-therapy-at-home): Oxygen support for respiratory conditions delivered and monitored by healthcare professionals in your home.
+- [Flu Vaccination at Home in Dubai](https://www.simshomehealthcare.ae/services/flu-vaccination-at-home-in-dubai): Stay protected from seasonal flu with licensed nurses administering vaccines in the comfort and safety of your home.
+- [Health Checkup at Home](https://www.simshomehealthcare.ae/services/health-checkup-at-home): Comprehensive health screening packages including lab tests and doctor consultations, tailored to your wellness goals and delivered to your doorstep.
+
+## Doctor on call by area
+
+- [Doctor on call in Business Bay](https://www.simshomehealthcare.ae/doctor-on-call-business-bay): Request a DHA-licensed doctor to your Business Bay apartment or hotel in 30–45 minutes. Professional, 24/7 medical care at home with full prescription service.
+- [Doctor on call in Downtown Dubai](https://www.simshomehealthcare.ae/doctor-on-call-downtown-dubai): Get a DHA-licensed doctor to your Downtown Dubai home, residence, or hotel in 30–45 minutes. Rapid bedside medical consultation, IV therapy, and prescriptions.
+- [Doctor on call in Dubai Marina](https://www.simshomehealthcare.ae/doctor-on-call-dubai-marina): Urgent 24/7 doctor on call in Dubai Marina. DHA-certified doctors arrive at your apartment or hotel within 30–45 minutes for expert care & prescriptions.
+- [Doctor on call in DAMAC Hills](https://www.simshomehealthcare.ae/doctor-on-call-damac-hills): Prompt 24/7 doctor home visits in DAMAC Hills. Licensed DHA doctors arrive at your villa or apartment in 30–45 mins. On-site diagnosis, IVs, & prescriptions.
+- [Doctor on call in Arabian Ranches](https://www.simshomehealthcare.ae/doctor-on-call-arabian-ranches): 24/7 DHA doctor home visits in Arabian Ranches 1, 2, & 3. Rapid 30–45 min arrival for villa medical care, fever treatment, IV drips, & prescriptions.
+- [Doctor on call in Nad Al Sheba](https://www.simshomehealthcare.ae/doctor-on-call-nad-al-sheba): Need a doctor in Nad Al Sheba? SIMS Home Healthcare provides 24/7 DHA-licensed doctor home visits within 30–45 mins across Nad Al Sheba 1, 2, 3, & 4.
+- [Doctor on call in Jumeirah Village Circle (JVC)](https://www.simshomehealthcare.ae/doctor-on-call-jvc): Get a DHA-licensed doctor to your JVC apartment or townhouse in 30–45 minutes. Professional, 24/7 home medical consultations, IV drips, & prescriptions.
+- [Doctor on call in Jumeirah Village Triangle (JVT)](https://www.simshomehealthcare.ae/doctor-on-call-jvt): Fast 24/7 doctor on call in Jumeirah Village Triangle (JVT). DHA-certified physicians arrive at your villa or apartment in 30–45 mins with prescriptions.
+- [Doctor on call in Al Barsha](https://www.simshomehealthcare.ae/doctor-on-call-al-barsha): SIMS is based in Al Barsha. A DHA-licensed doctor visits your Al Barsha home, hotel or office 24/7, usually within 30–45 minutes. Call or WhatsApp.
+- [Doctor on call in Jumeirah Beach Residence (JBR)](https://www.simshomehealthcare.ae/doctor-on-call-jbr): Doctor on call in JBR: a DHA-licensed doctor visits your beachfront apartment or hotel room 24/7, usually within 30–45 minutes. Call or WhatsApp SIMS.
+- [Doctor on call in Palm Jumeirah](https://www.simshomehealthcare.ae/doctor-on-call-palm-jumeirah): Doctor on call on Palm Jumeirah: a DHA-licensed doctor visits your frond villa, Shoreline apartment or resort suite 24/7. Call or WhatsApp SIMS.
+- [Doctor on call in Jumeirah Lakes Towers (JLT)](https://www.simshomehealthcare.ae/doctor-on-call-jlt): Doctor on call in JLT: a DHA-licensed doctor visits your apartment or office in any cluster, A to Z, 24/7, usually within 30–45 minutes. Call SIMS.
+
+## Clinical team
+
+Every licence can be checked on the DHA Sheryan portal (https://sheryan.dha.gov.ae/).
+
+- [Shraddha Chandegara](https://www.simshomehealthcare.ae/team/shraddha-chandegara): Medical Director, DHA Professional License 68816393-002. Languages: English, Hindi.
+- [Dr. Syeda Marsha Noor](https://www.simshomehealthcare.ae/team/dr-syeda-marsha-noor): General Practitioner, DHA Professional License 20210786-004. Languages: English, Hindi, Urdu.
+- [Dr. Mamoona Fatima](https://www.simshomehealthcare.ae/team/dr-mamoona-fatima): Physiotherapist, DHA Professional License 11035623-003. Languages: English, Arabic.
+- [Rina Rathod](https://www.simshomehealthcare.ae/team/rina-rathod): DHA-Licensed Registered Nurse, DHA Professional License 38268146-004. Languages: English, Arabic, French.
+- [Vivek Nayi](https://www.simshomehealthcare.ae/team/vivek-nayi): DHA-Licensed Registered Nurse, DHA Professional License 13794332-003. Languages: English, Mandarin, Hindi.
+
+## Frequently asked questions
+
+### Is SIMS DHA-licensed?
+
+Yes. SIMS Home Healthcare is licensed by the Dubai Health Authority, licence no. 6394609.
+
+### How fast can a doctor arrive?
+
+A doctor usually arrives within 30–45 minutes, depending on your location in Dubai.
+
+### Do you visit hotels?
+
+Yes. SIMS visits hotels in Dubai, as well as homes and offices.
+
+### What does it cost?
+
+The fee depends on the service. A doctor at home consultation starts from AED 199. Call or WhatsApp +971 52 523 1028 and the team confirms the fee before the visit.
+
+### When should I call 998?
+
+Call 998 for chest pain, severe breathing difficulty, stroke signs, heavy bleeding, seizures, or loss of consciousness.
+
+### What areas in Dubai do you cover for home healthcare services ?
+
+We provide comprehensive home healthcare services across all major areas in Dubai including Downtown, Marina, JLT, Al Barsha, Mirdif, and more. Contact us to confirm service availability in your area.
+
+### Are your doctors and nurses certified?
+
+Yes, all our doctors are DHA-certified and our nurses are licensed professionals trained to deliver medical care at home, in hotels, or at workplaces.
+
+### How do I book a doctor on call or lab test at home?
+
+You can book any service through our website, WhatsApp, or call. Just share your location and preferred time — we'll take care of the rest.
+
+### Is the COVID PCR test at home approved for travel?
+
+Yes, our COVID-19 PCR tests are DHA-approved and come with official reports accepted for travel, work, or medical purposes.
+
+### What types of lab tests do you offer at home?
+
+We offer a wide range of lab tests including blood tests, vitamin profiles, diabetes, cholesterol, hormone panels, and more — all collected safely at your home.
+
+### Do you offer physiotherapy at home for elderly patients?
+
+Absolutely. Our personalized physiotherapy sessions are designed for all age groups, including seniors, and are conducted by trained physiotherapists in the comfort of your home.
 
 ## Blog
 
-- [IV Drips at Home in Dubai](https://www.simshomehealthcare.ae/blog/iv-drip-at-home-dubai): Benefits, types, safety, and what to expect from IV therapy
-- [Home Doctor Visit Guide](https://www.simshomehealthcare.ae/blog/home-doctor-visit-dubai-step-by-step-guide): Step-by-step guide to booking a doctor home visit in Dubai
-- [Conditions Treated at Home](https://www.simshomehealthcare.ae/blog/conditions-treated-doctor-at-home-dubai): Common health problems treatable by a visiting doctor
-- [Doctor at Hotel for Tourists](https://www.simshomehealthcare.ae/blog/doctor-at-hotel-dubai-for-tourists): Fast medical help for hotel guests falling sick in Dubai
-- [Post-Surgery Rehabilitation Care](https://www.simshomehealthcare.ae/blog/post-surgery-rehabilitation-care-dubai-heal-comfortably-at-home): Recovering after surgery with at-home rehab care
-- [Lab Tests at Home Dubai](https://www.simshomehealthcare.ae/blog/lab-tests-at-home-dubai-fast-accurate-convenient): How home lab testing works in Dubai
-- [Doctor on Call in Dubai](https://www.simshomehealthcare.ae/blog/doctor-on-call-in-dubai-fast-reliable-healthcare-at-your-doorstep): Overview of doctor-on-call services at SIMS
+- [Before Your Blood Test in Dubai: Fasting, Timing and 7 Mistakes That Can Affect Results](https://www.simshomehealthcare.ae/blog/blood-test-preparation-dubai-fasting-guide): Preparing for a blood test in Dubai? Learn which tests need fasting, what you can drink, when to book collection, and the common mistakes that can affect results.
+- [How Often Can You Safely Get an IV Drip? A Dubai Guide by Goal](https://www.simshomehealthcare.ae/blog/how-often-can-you-get-iv-drip-dubai): How often you can get an IV drip in Dubai depends on the formula, your health, and your goal. Hydration drips are usually as needed. Glutathione and NAD+ should be spaced and reviewed.
+- [Physiotherapy at Home in Dubai: Overcoming Recovery Challenges with Focused Care](https://www.simshomehealthcare.ae/blog/physiotherapy-at-home-dubai-overcoming-recovery-challenges): A DHA-licensed physiotherapist brings post-surgery rehab, joint care, and guided exercise to your home in Dubai, without the strain of a clinic commute.
+- [24/7 Doctor on Call, IV Drip Therapy & At-Home Lab Tests for Dubai Hotel Guests](https://www.simshomehealthcare.ae/blog/doctor-on-call-iv-therapy-lab-tests-dubai-hotels): DHA-licensed doctors bring 24/7 consultations, IV drip therapy, bedside lab tests, and prescriptions directly to your hotel room anywhere in Dubai within 30 to 45 minutes.
+- [Discreet STD Test at Home in Dubai for Residents & Tourists: How Home Visits Work](https://www.simshomehealthcare.ae/blog/std-test-dubai): A DHA-certified nurse visits your apartment, villa, or hotel room in Dubai to collect STD test samples in 10 to 15 minutes, with fully confidential digital results from accredited labs within 12 to 48 hours.
+- [Persistent Acidity or Stomach Pain in Dubai: When to Request a Doctor at Home](https://www.simshomehealthcare.ae/blog/persistent-acidity-stomach-pain-doctor-at-home-dubai): When heartburn, acid regurgitation, or upper abdominal pain keeps returning for more than two weeks, antacids rarely fix the cause. A DHA-licensed doctor can examine, test for H. pylori, and give IV relief at your home in Dubai within 30 to 45 minutes.
+- [Prioritizing Men’s Health This Month: Complete Medical Care Without Leaving Home](https://www.simshomehealthcare.ae/blog/mens-health-month-complete-medical-care-at-home-dubai): Throughout Men’s Health Month, DHA-licensed home healthcare teams bring 24/7 on-call doctors, private hotel visits, at-home blood tests, and custom IV drip therapy to your door across Dubai—usually within 30 to 45 minutes.
+- [Same-Day STD, Vitamin Deficiency, and Full Body Checkups at Home in Dubai](https://www.simshomehealthcare.ae/blog/same-day-std-vitamin-full-body-checkups-at-home-dubai): Patients across Dubai—including Dubai Marina, Downtown Dubai, Jumeirah, and Business Bay—can book same-day STD screenings, vitamin deficiency tests, and full body checkups at home through DHA-licensed home healthcare providers. A certified DHA-registered nurse arrives within 30 to 45 minutes for sterile, discreet blood and urine collection.
+- [Dubai Run 2026: Musculoskeletal Care, Hydration Strategy & In-Home Nursing Recovery](https://www.simshomehealthcare.ae/blog/dubai-run-2026-musculoskeletal-care-hydration-in-home-nursing-recovery): Participating in Dubai Run 2026 along Sheikh Zayed Road stands out as a flagship highlight of the annual Dubai Fitness Challenge (30x30). Whether running the Dubai Run 5km or 10km, endurance racing places heavy demand on lower extremities—making sports recovery, hydration, and post-event musculoskeletal care essential.
+- [Early Fetal Gender & Genetic Screening: At-Home Prenatal Testing for Dubai Moms](https://www.simshomehealthcare.ae/blog/early-fetal-gender-genetic-screening-at-home-nipt-dubai): With At-Home Non-Invasive Prenatal Testing (NIPT), expectant mothers across Dubai can now access world-class genetic insights and fetal gender determination as early as 10 weeks of pregnancy—all from the comfort, privacy, and calm of their own living room.
+- [At-Home Blood Tests in Dubai: How Lab-Quality Diagnostics Come to Your Living Room](https://www.simshomehealthcare.ae/blog/at-home-blood-tests-dubai-lab-quality-diagnostics): At-home blood testing is a concierge healthcare service where certified medical professionals collect diagnostic blood samples directly at your residence, hotel room, or office across Dubai. Instead of commuting through Dubai traffic, or waiting in hospital reception lounges, a licensed nurse brings medical-grade blood extraction equipment straight to your doorstep within 30 to 45 minutes.
+- [Managing Chronic Pain at Home: How Mobile Physiotherapy Restores Life Without Surgery or Medication](https://www.simshomehealthcare.ae/blog/managing-chronic-pain-at-home-mobile-physiotherapy-dubai): Living with chronic pain can feel like an uphill battle, often leaving individuals dependent on daily medications or facing the prospect of invasive surgical procedures. However, modern pain science and mobile physical therapy offer a powerful, non-invasive alternative. By bringing specialized care directly into your living space, home physiotherapy retrains the nervous system, optimizes daily movement, and empowers you to reclaim your quality of life in the comfort and safety of your own home.
+- [Healthcare at Your Doorstep: Looking into Dubai Hotels with Doctors on Call](https://www.simshomehealthcare.ae/blog/healthcare-at-your-doorstep-dubai-hotels-doctors-on-call): Learn about the best hotels in Dubai that have doctors on call. Find out how these high-end services make it easy and comfortable for you to get healthcare at home.
+- [IV Therapy at Hotel Dubai Marina: A Premium Solution for Health and Relaxation](https://www.simshomehealthcare.ae/blog/iv-therapy-at-hotel-dubai-marina): Explore the benefits of wellness and IV therapy services at Dubai Marina hotels. Learn how these treatments can recharge your body, boost energy, and promote well-being.
+- [Personalized Family Health Services at Dubai Hotels: A Better Choice for Kids and Seniors](https://www.simshomehealthcare.ae/blog/personalized-family-health-services-at-dubai-hotels): SIMS Home Healthcare’s personalized care at Dubai hotels will keep your family healthy. Find out how easy it is to get medical care for kids and seniors.
+- [Staying Healthy on the Road: How Hotel Doctor Services Support International Tourists](https://www.simshomehealthcare.ae/blog/staying-healthy-on-the-road-hotel-doctor-services): Traveling to a new city or country brings excitement, but encountering a sudden health issue far from home can derail your entire itinerary …
+- [IV Drips at Home in Dubai: Benefits, Types, Safety, and What to Expect](https://www.simshomehealthcare.ae/blog/iv-drip-at-home-dubai): Dubai’s heat alone can drain you. Add a busy work schedule or a long flight, and your body is running on empty …
+- [A Step-by-Step Guide to a Home Doctor Visit in Dubai](https://www.simshomehealthcare.ae/blog/home-doctor-visit-dubai-step-by-step-guide): You’ve woken up with a pounding fever. Or your child hasn’t stopped coughing since midnight. The last thing you want to do …
+- [Common Health Problems That Can Be Treated at Home by a Visiting Doctor in Dubai](https://www.simshomehealthcare.ae/blog/conditions-treated-doctor-at-home-dubai): You wake up with a fever at midnight. Your child has been vomiting since dinner. You have a pounding headache, a blocked …
+- [Fell Sick at Your Hotel in Dubai? Here’s How to Get Medical Help Fast](https://www.simshomehealthcare.ae/blog/doctor-at-hotel-dubai-for-tourists): You’re on a trip in Dubai. Everything’s planned, until suddenly, you’re not feeling well. Maybe it’s fever, food poisoning, or just complete …
+- [Post-Surgery & Rehabilitation Care Dubai – Heal Comfortably at Home](https://www.simshomehealthcare.ae/blog/post-surgery-rehabilitation-care-dubai-heal-comfortably-at-home): Recovering after surgery can be stressful, especially when hospital visits are frequent or mobility is limited. SIMS Home Healthcare provides post-surgery and rehabilitation care in Dubai.
+- [Lab Tests at Home Dubai – Fast, Accurate & Convenient](https://www.simshomehealthcare.ae/blog/lab-tests-at-home-dubai-fast-accurate-convenient): SIMS Home Healthcare makes it easy with lab tests at home in Dubai, ensuring accurate, professional testing without leaving the comfort of your home.
+- [Doctor on Call in Dubai – Fast, Reliable Healthcare at Your Doorstep](https://www.simshomehealthcare.ae/blog/doctor-on-call-in-dubai-fast-reliable-healthcare-at-your-doorstep): SIMS Home Healthcare’s doctor on call service in Dubai brings professional medical care directly to your home, hotel, or office—timely, effective, and personalized.
 
 ## Optional
 
-- [Privacy Policy](https://www.simshomehealthcare.ae/legal/privacy-policy): How SIMS collects, uses, and protects personal information
-- [Patient Rights](https://www.simshomehealthcare.ae/legal/patient-rights): Patient rights and responsibilities at SIMS Home Healthcare
+- [Privacy Policy](https://www.simshomehealthcare.ae/legal/privacy-policy): How SIMS collects, uses and protects personal information
+- [Patient Rights](https://www.simshomehealthcare.ae/legal/patient-rights): Patient rights and responsibilities
 - [Terms & Conditions](https://www.simshomehealthcare.ae/legal/terms-and-conditions): Website terms of use
-- [XML Sitemap](https://www.simshomehealthcare.ae/sitemap.xml): Complete machine-readable list of all public URLs
+- [XML Sitemap](https://www.simshomehealthcare.ae/sitemap_index.xml): Machine-readable list of all public URLs

@@ -22,6 +22,8 @@ import ServiceBookActions from '../Component/Services/Detail/ServiceBookActions'
 import ServiceQuickFacts from '../Component/Services/Detail/ServiceQuickFacts';
 import MedicalReviewBlock from '../Component/MedicalReviewBlock';
 import { getMedicalReview, withMedicalReview } from '../data/medicalReviews';
+import LabTestCatalogue from '../Component/Services/Detail/LabTestCatalogue';
+import { labTestOfferCatalog } from '../seo/labTestSchema';
 import ServiceClinicians from '../Component/Services/Detail/ServiceClinicians';
 import { getServicePageTitle } from '../data/serviceQuickFacts';
 import ServiceStickyBookBar from '../Component/Services/Detail/ServiceStickyBookBar';
@@ -83,12 +85,12 @@ const ServiceDetail = () => {
         description={description}
         path={`/services/${detail.slug}`}
         jsonLd={withMedicalReview(
-          servicePageJsonLd({
+          labTestOfferCatalog(detail.slug, servicePageJsonLd({
             name: detail.title,
             description,
             path: `/services/${detail.slug}`,
             faqs: detail.faqs,
-          }),
+          })),
           review,
           absoluteUrl(`/services/${detail.slug}`),
         )}
@@ -103,6 +105,7 @@ const ServiceDetail = () => {
       <ServiceQuickFacts slug={detail.slug} what={getServiceBySlug(detail.slug)?.title || detail.title} />
       <MedicalReviewBlock review={review} />
       <ServiceClinicians slug={detail.slug} />
+      {detail.slug === 'lab-test-at-home' && <LabTestCatalogue />}
       {isDoctorAtHome ? (
         <>
           <ServiceDetailSteps

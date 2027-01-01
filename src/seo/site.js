@@ -409,6 +409,11 @@ export const blogPostingJsonLd = ({ post, path, articleBody, description, faqs =
       },
       isPartOf: { '@id': BUSINESS_ID },
     },
+    breadcrumbNode([
+      { name: 'Home', path: '/' },
+      { name: 'Blog', path: '/blog' },
+      { name: post.title, path },
+    ]),
   ],
   };
 

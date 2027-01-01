@@ -40,7 +40,7 @@ const BlogGrid = () => {
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                   <img
                     src={post.image}
-                    alt={post.title}
+                    alt={post.imageAlt || post.title}
                     width="800"
                     height="500"
                     loading="lazy"

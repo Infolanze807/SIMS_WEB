@@ -26,3 +26,15 @@ export async function render(url) {
   );
   return { html: await streamToString(prelude), seo };
 }
+
+// Site data for build-time files (llms.txt, ard.json), so they match the pages exactly.
+export { SERVICES_CATALOG } from './data/servicesCatalog.js';
+export { serviceHref } from './data/servicePaths.js';
+export { DOCTORS, clinicianPath } from './data/doctors.js';
+export { doctorOnCallAreas, areaPath } from './data/doctorOnCallAreas.js';
+export { getServiceQuickFacts } from './data/serviceQuickFacts.js';
+export { HOME_PAGE_FAQS } from './data/homePageContent.js';
+export { BLOG_POSTS } from './data/blogPosts.js';
+export { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from './data/googleReviews.js';
+export * as site from './seo/site.js';
+export { getPricedLabTests, formatAed } from './data/labTestCatalogue.js';

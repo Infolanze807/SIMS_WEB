@@ -4,6 +4,7 @@ import dubaiSkylineImage from '../assets/blog/dubai-skyline.webp';
 import familyHotelDoctorImage from '../assets/blog/family-hotel-doctor-dubai.webp';
 import marinaIvTherapyImage from '../assets/blog/iv-therapy-dubai-marina-hotel.webp';
 import labTestAtHomeImage01 from '../assets/LabTestAtHome01.webp';
+import labTestAtHomeImage from '../assets/LabTestAtHome02.webp';
 import niptTestAtHomeImage from '../assets/NIPTTestAtHome001.webp';
 import { DOCTOR_ON_CALL_HOTEL_ARTICLE } from './doctorOnCallHotelArticle';
 import { CHRONIC_PAIN_HOME_PHYSIOTHERAPY_ARTICLE } from './chronicPainHomePhysiotherapyArticle';
@@ -32,10 +33,35 @@ import {
   IV_DRIP_FREQUENCY_DUBAI_ARTICLE,
   IV_DRIP_FREQUENCY_DUBAI_FAQS,
 } from './ivDripFrequencyDubaiArticle';
+import {
+  BLOOD_TEST_PREPARATION_DUBAI_ARTICLE,
+  BLOOD_TEST_PREPARATION_DUBAI_FAQS,
+} from './bloodTestPreparationDubaiArticle';
 
 export const BLOG_POST_CONTENT = {
-  'how-often-can-you-get-iv-drip-dubai': {
+  'blood-test-preparation-dubai-fasting-guide': {
     previousSlug: null,
+    nextSlug: 'how-often-can-you-get-iv-drip-dubai',
+    faqTitle: 'Blood Test Preparation FAQs',
+    cta: {
+      title: 'Book with correct preparation',
+      description:
+        'WhatsApp SIMS Home Healthcare +971 52 523 1028 with the test name, location and preferred time. We will confirm fasting and timing before the nurse visit.',
+      buttonText: 'Call +971 52 523 1028',
+    },
+    sections: [
+      {
+        type: 'image',
+        src: labTestAtHomeImage,
+        alt: 'DHA nurse preparing blood test sample at home in Dubai',
+        caption: 'A DHA-licensed nurse prepares a blood test sample at home in Dubai.',
+      },
+      ...BLOOD_TEST_PREPARATION_DUBAI_ARTICLE,
+    ],
+    faqs: BLOOD_TEST_PREPARATION_DUBAI_FAQS,
+  },
+  'how-often-can-you-get-iv-drip-dubai': {
+    previousSlug: 'blood-test-preparation-dubai-fasting-guide',
     nextSlug: 'physiotherapy-at-home-dubai-overcoming-recovery-challenges',
     faqTitle: 'FAQs: How Often Can You Get an IV Drip?',
     cta: {

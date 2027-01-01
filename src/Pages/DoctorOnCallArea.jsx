@@ -12,6 +12,7 @@ import {
 } from '../data/doctorOnCallAreas';
 import { absoluteUrl, servicePageJsonLd, DHA_LICENSE_NO } from '../seo/site';
 import MedicalReviewBlock from '../Component/MedicalReviewBlock';
+import ServiceQuickFacts from '../Component/Services/Detail/ServiceQuickFacts';
 import { getMedicalReview, withMedicalReview } from '../data/medicalReviews';
 
 const GROUP_ICONS = { building: FaBuilding, hotel: FaHotel, villa: FaHome, map: FaMapMarkedAlt };
@@ -73,7 +74,7 @@ const DoctorOnCallArea = ({ slug }) => {
 
       {/* HERO */}
       <section className="relative isolate min-h-[640px] overflow-hidden bg-brand-dark">
-        <img src={area.image} alt={`${area.name}, Dubai skyline`} className="absolute inset-0 -z-10 h-full w-full object-cover" fetchPriority="high" />
+        <img src={area.image} alt={area.imageAlt || `${area.name}, Dubai skyline`} className="absolute inset-0 -z-10 h-full w-full object-cover" fetchPriority="high" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-dark via-brand-dark/85 to-brand-dark/20" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-brand-dark to-transparent" />
 
@@ -112,6 +113,23 @@ const DoctorOnCallArea = ({ slug }) => {
         </div>
       </section>
 
+      {/* DIRECT ANSWER */}
+      <section aria-labelledby="area-answer-title" className="bg-white px-6 pt-12 lg:px-10">
+        <div className="mx-auto max-w-4xl rounded-3xl border border-brand-accent/30 bg-[#F5F8FA] p-6">
+          <h2 id="area-answer-title" className="mb-2 text-xl font-black text-brand-dark sm:text-2xl">
+            Can I get a doctor at home in {area.shortName || area.name}?
+          </h2>
+          <p className="leading-relaxed text-slate-600">
+            Yes. SIMS Home Healthcare sends a DHA-licensed doctor to homes, hotels and offices in {area.shortName || area.name} 24 hours a day,
+            usually within 30–45 minutes. Call or WhatsApp {AREA_PHONE_DISPLAY} to book. SIMS is not an emergency service: for emergencies call 998.
+          </p>
+        </div>
+      </section>
+      <ServiceQuickFacts
+        slug="doctor-on-call"
+        what={`Doctor on call in ${area.shortName || area.name}`}
+        overrides={{ arrival: '30–45 minutes' }}
+      />
       <MedicalReviewBlock review={review} />
 
       {/* COVERAGE */}

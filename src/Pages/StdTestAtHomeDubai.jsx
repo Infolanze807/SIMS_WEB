@@ -1,7 +1,7 @@
 import React, { use, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FaChevronRight, FaPhoneAlt, FaWhatsapp, FaShieldAlt, FaUserMd, FaMapMarkerAlt, FaClock, FaStar } from 'react-icons/fa';
-import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
+import { GOOGLE_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../data/googleReviews';
 import Seo from '../Component/Seo';
 import ServiceQuickFacts from '../Component/Services/Detail/ServiceQuickFacts';
 import MedicalReviewBlock from '../Component/MedicalReviewBlock';
@@ -35,7 +35,7 @@ const TRUST_POINTS = [
   { icon: FaUserMd, label: 'Doctor-reviewed reports' },
   { icon: FaMapMarkerAlt, label: 'Home, hotel, or office' },
   { icon: FaClock, label: 'Results from 4–6 hours' },
-  { icon: FaStar, label: `Google ${GOOGLE_RATING} · ${GOOGLE_REVIEW_COUNT} reviews` },
+  { icon: FaStar, label: `Google ${GOOGLE_RATING} · ${GOOGLE_REVIEW_COUNT} reviews`, href: GOOGLE_PROFILE_URL },
 ];
 
 const StdTestAtHomeDubai = () => {
@@ -141,10 +141,16 @@ const StdTestAtHomeDubai = () => {
           </div>
 
           <ul className="mt-12 grid grid-cols-2 gap-3 border-t border-white/15 pt-6 sm:grid-cols-3 lg:grid-cols-5">
-            {TRUST_POINTS.map(({ icon: Icon, label }) => (
+            {TRUST_POINTS.map(({ icon: Icon, label, href }) => (
               <li key={label} className="flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-3 text-sm font-bold text-white">
                 <Icon className="shrink-0 text-brand-accent-light" aria-hidden="true" />
-                <span>{label}</span>
+                {href ? (
+                  <a href={href} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                    {label}
+                  </a>
+                ) : (
+                  <span>{label}</span>
+                )}
               </li>
             ))}
           </ul>

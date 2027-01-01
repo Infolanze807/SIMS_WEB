@@ -18,6 +18,7 @@ const Blog = lazy(() => import('./Pages/Blog'));
 const BlogPost = lazy(() => import('./Pages/BlogPost'));
 const Legal = lazy(() => import('./Pages/Legal'));
 const Team = lazy(() => import('./Pages/Team'));
+const Pricing = lazy(() => import('./Pages/Pricing'));
 const ClinicianProfile = lazy(() => import('./Pages/ClinicianProfile'));
 const Footer = lazy(() => import('./Component/Footer'));
 const ChatBot = lazy(() => import('./Component/ChatBot/ChatBot'));
@@ -95,6 +96,7 @@ export const AppRoutes = () => {
               <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="/legal/:slug" element={<Legal />} />
               <Route path="/team" element={<Team />} />
+              <Route path="/pricing" element={<Pricing />} />
               <Route path="/team/:slug" element={<ClinicianProfile />} />
             </Routes>
           </Suspense>

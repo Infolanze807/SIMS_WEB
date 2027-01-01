@@ -66,7 +66,9 @@ const AI_ASSIST_LINKS = [
 const quickLinks = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
+  { label: 'Our Team', to: '/team' },
   { label: 'Our Services', to: '/services' },
+  { label: 'Prices', to: '/pricing' },
   { label: 'Contact Us', to: '/contact' },
   { label: 'Blog', to: '/blog' },
 ];

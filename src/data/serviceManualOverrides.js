@@ -337,6 +337,12 @@ export const MANUAL_OVERRIDES = {
           to: '/blog/lab-tests-at-home-dubai-fast-accurate-convenient',
           after: '.',
         },
+        {
+          before: 'Before collection, read the ',
+          label: 'blood test preparation guide',
+          to: '/blog/blood-test-preparation-dubai-fasting-guide',
+          after: '.',
+        },
       ],
     },
     coverageTitle: 'Types of Lab Tests You Can Book from Home',

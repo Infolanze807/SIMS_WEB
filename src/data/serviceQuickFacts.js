@@ -1,4 +1,5 @@
 import { BUSINESS_PHONE_DISPLAY, DHA_LICENSE_NO } from '../seo/site';
+import { getLabTestsPriceFrom } from './labTestCatalogue';
 
 // Only facts that the page copy already states. Add a price or arrival time
 // here once the team confirms it; until then the table says to call.
@@ -19,6 +20,7 @@ const TITLE_NAMES = {
   'doctor-at-home': 'Doctor at Home',
   'doctor-at-hotel': 'Doctor at Hotel',
   'doctor-on-call': 'Doctor on Call',
+  'home-visit-doctor': 'Home Visit Doctor',
   'dressing-care-at-home': 'Dressing Care at Home',
   'ecg-at-home': 'ECG at Home',
   'flu-vaccination-at-home-in-dubai': 'Flu Vaccination at Home',
@@ -42,15 +44,27 @@ const TITLE_NAMES = {
   'wound-care': 'Wound Care at Home',
 };
 
+// Starting price for one service, or null if the client hasn't confirmed one.
+// The lab test hub takes its starting price from the cheapest test in the catalogue.
+const withCatalogue = (slug) => {
+  const known = KNOWN[slug] || {};
+  const labFrom = slug === 'lab-test-at-home' && !known.priceFrom ? getLabTestsPriceFrom() : null;
+  return labFrom ? { ...known, priceFrom: labFrom } : known;
+};
+
+export const getConfirmedPrice = (slug) => withCatalogue(slug).priceFrom || null;
+export const getServiceShortName = (slug, fallback) => TITLE_NAMES[slug] || fallback;
+
 // "from AED X" is added only when KNOWN has a price for the service.
 export const getServicePageTitle = (slug, fallbackName) => {
   const name = TITLE_NAMES[slug] || fallbackName;
-  const price = KNOWN[slug]?.priceFrom?.match(/AED [\d,]+/)?.[0];
+  const price = withCatalogue(slug).priceFrom?.match(/AED [\d,]+/)?.[0];
   return `${name} in Dubai | 24/7 DHA-Licensed${price ? `, from ${price}` : ''} | SIMS`;
 };
 
-export const getServiceQuickFacts = (slug, what) => {
-  const known = KNOWN[slug] || {};
+// overrides: facts the calling page already states, e.g. { arrival: '30–45 minutes' } on area pages.
+export const getServiceQuickFacts = (slug, what, overrides = {}) => {
+  const known = { ...withCatalogue(slug), ...overrides };
   return [
     { label: 'What', value: what },
     { label: 'Where', value: known.where || 'Home, hotel or office in Dubai' },

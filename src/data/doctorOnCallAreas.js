@@ -312,6 +312,148 @@ const AREAS = [
       { question: 'Do I need to supply any medical tools or equipment for the home visit?', answer: 'No. Our doctor brings a comprehensive medical bag with diagnostic devices, testing kits, protective equipment, and emergency medications.' },
     ],
   },
+  {
+    slug: 'al-barsha',
+    name: 'Al Barsha',
+    tagline: 'Home of the SIMS office',
+    // Placeholder photo reused from another page: replace with an Al Barsha photo the client approves.
+    image: u('photo-1512453979798-5ea266f8880c'),
+    imageAlt: 'Dubai skyline',
+    metaTitle: 'Doctor on Call Al Barsha | 24/7 Home & Hotel Visits | SIMS',
+    metaDescription:
+      'SIMS is based in Al Barsha. A DHA-licensed doctor visits your Al Barsha home, hotel or office 24/7, usually within 30–45 minutes. Call or WhatsApp.',
+    heading: '24/7 Doctor on Call Service in Al Barsha, Dubai',
+    intro:
+      'SIMS Home Healthcare is based in Al Barsha, at AB Center on Sheikh Zayed Road in Al Barsha First. When you call, a DHA-licensed doctor sets out from the neighbourhood to your villa, apartment, hotel room or office, usually within 30 to 45 minutes, day or night. The doctor examines you, treats the symptoms and issues an official DHA e-prescription on the spot.',
+    dispatch:
+      'Because our office sits on Sheikh Zayed Road in Al Barsha First, Al Barsha 1, 2 and 3, Al Barsha South and Barsha Heights are among the closest areas we cover. Doctors reach the villa streets behind Mall of the Emirates and the towers of Barsha Heights without crossing the city.',
+    groups: [
+      {
+        title: 'Neighbourhoods',
+        icon: 'map',
+        items: ['Al Barsha 1', 'Al Barsha 2', 'Al Barsha 3', 'Al Barsha South', 'Barsha Heights (Tecom)', 'Mall of the Emirates area'],
+      },
+      {
+        title: 'Hotels near Mall of the Emirates & Barsha Heights',
+        icon: 'hotel',
+        items: ['Kempinski Hotel Mall of the Emirates', 'Sheraton Mall of the Emirates', 'Novotel Dubai Al Barsha', 'Media Rotana', 'Grand Millennium Dubai', 'Holiday Inn Dubai Al Barsha'],
+      },
+    ],
+    accessTip:
+      'Al Barsha 2 and 3 are mostly villa streets: share your villa number and a landmark such as the nearest mosque or school. For apartments around Mall of the Emirates and in Barsha Heights, tell building security a doctor is visiting so our team can use visitor parking and the lift without delay.',
+    faqs: [
+      { question: 'Where is SIMS Home Healthcare located in Al Barsha?', answer: 'Our office is at AB Center, 207 Sheikh Zayed Road, Al Barsha First, Dubai. We are a home-visit service, so the doctor comes to you rather than you coming to the office.' },
+      { question: 'Can a doctor visit my hotel near Mall of the Emirates?', answer: 'Yes. Tell your hotel reception that a SIMS doctor is coming and share your room number. The doctor visits your room, treats you and can give an itemised receipt and medical report for travel insurance.' },
+      { question: 'Do you visit villas in Al Barsha 2 and Al Barsha 3 at night?', answer: 'Yes. Doctor on call visits run 24 hours a day, 7 days a week, including weekends and public holidays, across all of Al Barsha.' },
+    ],
+  },
+  {
+    slug: 'jbr',
+    name: 'Jumeirah Beach Residence (JBR)',
+    shortName: 'JBR',
+    tagline: 'Beachfront towers & The Walk',
+    // Placeholder photo reused from another page: replace with a JBR photo the client approves.
+    image: u('photo-1722502831583-b4e93ecc6027'),
+    imageAlt: 'Dubai waterfront towers',
+    metaTitle: 'Doctor on Call JBR | 24/7 Beach Hotel & Apartment Visits | SIMS',
+    metaDescription:
+      'Doctor on call in JBR: a DHA-licensed doctor visits your beachfront apartment or hotel room 24/7, usually within 30–45 minutes. Call or WhatsApp SIMS.',
+    heading: '24/7 Doctor on Call Service in JBR (Jumeirah Beach Residence), Dubai',
+    intro:
+      'Unwell in your JBR apartment or beach hotel? SIMS Home Healthcare sends a DHA-licensed doctor to the Sadaf, Bahar, Rimal, Murjan, Shams and Amwaj towers and to the hotels along The Walk, usually within 30 to 45 minutes. Many of our JBR visits are for holidaymakers, so the doctor can provide a medical report and itemised receipt for travel insurance.',
+    dispatch:
+      'Doctors reach JBR from Sheikh Zayed Road through Dubai Marina and the JBR back road (Al Mamsha Street side), avoiding The Walk itself during busy evenings and weekends.',
+    groups: [
+      {
+        title: 'Residential clusters',
+        icon: 'building',
+        items: ['Sadaf 1–8', 'Bahar 1–7', 'Rimal 1–6', 'Murjan 1–6', 'Shams 1–4', 'Amwaj 1–4'],
+      },
+      {
+        title: 'Beach hotels',
+        icon: 'hotel',
+        items: ['Hilton Dubai The Walk', 'Hilton Dubai Jumeirah', 'JA Ocean View Hotel', 'Sofitel Dubai Jumeirah Beach', 'Rixos Premium Dubai JBR', 'Amwaj Rotana', 'The Ritz-Carlton, Dubai', 'Delta Hotels by Marriott Jumeirah Beach'],
+      },
+    ],
+    accessTip:
+      'The Walk and the beach road get crowded in the evening and at weekends. Give us your cluster and tower number (for example Bahar 4) and tell your building reception or hotel concierge a doctor is on the way, so the doctor can use basement visitor parking and go straight up.',
+    faqs: [
+      { question: 'I am on holiday in a JBR hotel. Can a doctor come to my room?', answer: 'Yes. Call or WhatsApp us with your hotel name and room number, and let reception know. The doctor treats you in your room and gives an itemised receipt and medical report you can use for a travel insurance claim.' },
+      { question: 'Can the doctor treat heat exhaustion or dehydration after a day at the beach?', answer: 'Yes. Our doctors treat non-emergency heat exhaustion and dehydration at home or in your hotel, and can give IV fluids when clinically needed. If someone is confused, collapses or stops sweating in the heat, call 998 immediately.' },
+      { question: 'Do you visit every JBR cluster, from Sadaf to Amwaj?', answer: 'Yes. We cover all six JBR clusters, Sadaf, Bahar, Rimal, Murjan, Shams and Amwaj, as well as the hotels along The Walk, 24 hours a day.' },
+    ],
+  },
+  {
+    slug: 'palm-jumeirah',
+    name: 'Palm Jumeirah',
+    tagline: 'Frond villas, Shoreline & resorts',
+    // Placeholder photo reused from another page: replace with a Palm Jumeirah photo the client approves.
+    image: u('photo-1613490493576-7fde63acd811'),
+    imageAlt: 'Luxury villa in Dubai',
+    metaTitle: 'Doctor on Call Palm Jumeirah | 24/7 Villa & Resort Visits | SIMS',
+    metaDescription:
+      'Doctor on call on Palm Jumeirah: a DHA-licensed doctor visits your frond villa, Shoreline apartment or resort suite 24/7. Call or WhatsApp SIMS.',
+    heading: '24/7 Doctor on Call Service on Palm Jumeirah, Dubai',
+    intro:
+      'SIMS Home Healthcare brings a DHA-licensed doctor to every part of Palm Jumeirah: the trunk apartments such as Shoreline and the Golden Mile, the villas on the fronds, and the resorts on the crescent. Visits run 24/7, usually within 30 to 45 minutes of booking, with an examination, treatment and an official DHA e-prescription in your villa or suite.',
+    dispatch:
+      'Doctors enter the Palm from Sheikh Zayed Road through the trunk, then continue to the fronds or through the tunnel to the crescent. Telling us whether you are on the trunk, a frond (and which letter) or the crescent lets us plan the fastest route.',
+    groups: [
+      {
+        title: 'Trunk apartments & frond villas',
+        icon: 'villa',
+        items: ['Shoreline Apartments', 'Golden Mile', 'Tiara Residences', 'Oceana Residences', 'Garden Homes (Fronds)', 'Signature Villas (Fronds)'],
+      },
+      {
+        title: 'Resorts & hotels',
+        icon: 'hotel',
+        items: ['Atlantis The Palm', 'Atlantis The Royal', 'One&Only The Palm', 'Waldorf Astoria Dubai Palm Jumeirah', 'FIVE Palm Jumeirah', 'Fairmont The Palm', 'Jumeirah Zabeel Saray', 'The St. Regis Dubai, The Palm'],
+      },
+    ],
+    accessTip:
+      'Frond villas sit behind gated entrances and crescent resorts have their own security. Share your frond letter and villa number, or your resort and room number, and ask the gate or concierge to expect a SIMS doctor. This avoids waiting at security.',
+    faqs: [
+      { question: 'Can a doctor visit my villa on one of the Palm fronds?', answer: 'Yes. Share your frond letter and villa number when you book and let your gate security know. The doctor comes to your villa 24 hours a day.' },
+      { question: 'I am staying at a resort on the Palm crescent. Can you come to my suite?', answer: 'Yes. Tell the resort concierge that a SIMS doctor is visiting and share your room number. The doctor treats you in your suite and provides a receipt and medical report for travel insurance.' },
+      { question: 'Can I get an IV drip at home on Palm Jumeirah?', answer: 'Yes. IV therapy is given by our DHA-licensed team at your villa, apartment or resort suite after a clinical assessment. See our IV therapy page for details.' },
+    ],
+  },
+  {
+    slug: 'jlt',
+    name: 'Jumeirah Lakes Towers (JLT)',
+    shortName: 'JLT',
+    tagline: 'Lakeside clusters A to Z',
+    // Placeholder photo reused from another page: replace with a JLT photo the client approves.
+    image: u('photo-1460317442991-0ec209397118'),
+    imageAlt: 'Residential towers in Dubai',
+    metaTitle: 'Doctor on Call JLT | 24/7 Apartment & Office Visits | SIMS',
+    metaDescription:
+      'Doctor on call in JLT: a DHA-licensed doctor visits your apartment or office in any cluster, A to Z, 24/7, usually within 30–45 minutes. Call SIMS.',
+    heading: '24/7 Doctor on Call Service in JLT (Jumeirah Lakes Towers), Dubai',
+    intro:
+      'Living or working in JLT? SIMS Home Healthcare sends a DHA-licensed doctor to any tower in clusters A to Z, usually within 30 to 45 minutes. Because JLT mixes homes and offices, we see residents at home in the evening and staff at their desks during the day, with an examination, treatment and an official DHA e-prescription on the spot.',
+    dispatch:
+      'JLT sits between Sheikh Zayed Road and Al Khail Road, opposite Dubai Marina. Doctors use the JLT entrances from Sheikh Zayed Road and the cluster ring roads, so knowing your cluster letter helps us reach your tower quickly.',
+    groups: [
+      {
+        title: 'Towers & clusters',
+        icon: 'building',
+        items: ['Clusters A–Z', 'Almas Tower', 'Jumeirah Bay X2 & X3', 'Lake Terrace', 'Goldcrest Views', 'Armada Towers'],
+      },
+      {
+        title: 'Hotels',
+        icon: 'hotel',
+        items: ['Bonnington Jumeirah Lakes Towers', 'Mövenpick Hotel Jumeirah Lakes Towers', 'Pullman Dubai Jumeirah Lakes Towers'],
+      },
+    ],
+    accessTip:
+      'Each JLT cluster has three towers around a podium, and many have their own parking. Tell us your cluster letter and tower name, and let the lobby know a doctor is coming. For office visits, reception can send the doctor straight to your floor.',
+    faqs: [
+      { question: 'Can a doctor see me at my office in JLT?', answer: 'Yes. Doctors visit offices across JLT during working hours and after. Let your building reception know, and the doctor can see you in a meeting room or private space and give a sick leave certificate when medically appropriate.' },
+      { question: 'Which JLT clusters do you cover?', answer: 'All of them, from Cluster A to Cluster Z, including Almas Tower and the Jumeirah Bay towers, 24 hours a day.' },
+      { question: 'Can you do a blood test at my JLT apartment?', answer: 'Yes. A DHA-licensed nurse can collect blood and other samples at your apartment. See our lab tests at home page for the tests we offer.' },
+    ],
+  },
 ];
 
 export const doctorOnCallAreas = AREAS.map((a) => ({ ...a, steps: STEPS(a.shortName || a.name) }));
