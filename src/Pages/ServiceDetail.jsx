@@ -59,7 +59,7 @@ const ServiceDetail = () => {
   }, [slug]);
 
   if (slug === 'std-test-at-home') {
-    return <Navigate to="/std-test-at-home-dubai/" replace />;
+    return <Navigate to="/std-test-at-home-dubai" replace />;
   }
 
   if (loading) {

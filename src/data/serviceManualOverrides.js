@@ -29,8 +29,9 @@ export const MANUAL_OVERRIDES = {
         },
       ],
     },
-    reasonsTitle: 'Doctor on Call Dubai',
-    reasonsSubtitle: "4 Reasons It's the Smarter Healthcare Choice",
+    reasonsTitle: 'Why choose a doctor on call in Dubai?',
+    reasonsSubtitle:
+      'A doctor on call comes to your home, hotel or office, so you can skip travel and waiting rooms. SIMS doctors are DHA-licensed and available 24 hours a day, including nights, weekends and public holidays. Here are 4 reasons it’s the smarter healthcare choice.',
     reasons: [
       {
         title: '24/7 Access to a Physician on Demand',
@@ -53,9 +54,9 @@ export const MANUAL_OVERRIDES = {
           'Receive personalized treatment in a private setting, minimizing exposure to infections and ensuring a relaxed atmosphere for families, seniors, and children alike.',
       },
     ],
-    stepsTitle: 'Docter On Call in 3 Easy Steps',
+    stepsTitle: 'How does doctor on call work in Dubai?',
     stepsSubtitle:
-      'Book in minutes. Our DHA-certified doctor arrives at your home, hotel, or office across Dubai — fast, private, and professional.',
+      'Call or WhatsApp SIMS with your symptoms, location and preferred time, and book in minutes. Our DHA-certified doctor arrives at your home, hotel, or office across Dubai — fast, private, and professional. You’ll receive your prescription and medical summary digitally right after the consultation.',
     stepsLinks: [
       {
         before: 'Read ',
@@ -100,9 +101,9 @@ export const MANUAL_OVERRIDES = {
         ],
       },
     ],
-    coverageTitle: 'Comprehensive Services Covered by Our Doctor on Call in Dubai',
+    coverageTitle: 'What can a doctor on call treat in Dubai?',
     coverageIntro:
-      'Services Covered Under Our Doctor on Call. We specialize in delivering personalized medical care right to your doorstep. Our highly skilled and trusted doctors provide consultations and treatments for various health issues, including but not limited to:',
+      'Services covered under our Doctor on Call include fever, flu, stomach problems, minor injuries and other non-emergency illness. We specialize in delivering personalized medical care right to your doorstep. Our highly skilled and trusted doctors provide consultations and treatments for various health issues, including but not limited to:',
     coverage: [
       'Headaches, migraines, dizziness, and sleep disturbances',
       'Sprains, strains, back pain, and joint discomfort',
@@ -219,6 +220,8 @@ export const MANUAL_OVERRIDES = {
     hero: {
       eyebrow: 'Available 24/7 Support',
       headline: 'Lab Tests at Home in Dubai',
+      seoParagraph:
+        'Book a lab test at home in Dubai with SIMS Home Healthcare. A trained nurse or phlebotomist visits your home, hotel or office at your chosen time to collect your samples for testing in approved laboratories. DHA Licence Number: 6394609. Call or WhatsApp +971 52 523 1028 to book your collection.',
       subheadline:
         'SIMS arranges blood and other lab tests at your home, hotel or office in Dubai. A trained nurse or phlebotomist visits at your chosen time, collects your samples and delivers them to accredited Labs. Results are sent by E-mail or WhatsApp within 12 to 24 Hours. Call or WhatsApp +971 52 523 1028.',
       bookCtas: true,
@@ -237,8 +240,9 @@ export const MANUAL_OVERRIDES = {
         'We cover all areas of Dubai with trained, DHA-licensed phlebotomists who follow strict hygiene protocols. From basic blood tests to comprehensive health panels, your samples are collected at your home and tested in MOH- and DHA-approved labs with guaranteed accuracy.',
       ],
     },
-    reasonsTitle: 'Trusted by Dubai Residents',
-    reasonsSubtitle: 'for Safe, Fast & Private Testing at Home',
+    reasonsTitle: 'Why choose SIMS for lab tests at home in Dubai?',
+    reasonsSubtitle:
+      'SIMS is trusted by Dubai residents for safe, fast and private testing at home. Trained, licensed phlebotomists collect your samples at your home, hotel or office. The samples are then processed in DHA/MOH-approved labs.',
     reasons: [
       {
         title: 'DHA-Certified Professionals at Your Doorstep',
@@ -261,9 +265,9 @@ export const MANUAL_OVERRIDES = {
           'Enjoy competitive rates for all home lab tests in Dubai with everything included — sample pickup, testing, and report delivery.',
       },
     ],
-    stepsTitle: 'Lab at Home in 3 Easy Steps',
+    stepsTitle: 'How does a lab test at home work in Dubai?',
     stepsSubtitle:
-      'Book in minutes. Our DHA-certified team collects your sample at home, hotel, or office across Dubai — safe, private, and professional.',
+      'Call or WhatsApp SIMS with the test you need, your location and your preferred time, and book in minutes. Our DHA-certified team collects your sample at home, hotel, or office across Dubai — safe, private, and professional. Results are usually sent by email or WhatsApp within 12 to 24 hours, depending on the test.',
     stepsLinks: [
       {
         before: 'Read ',
@@ -345,8 +349,9 @@ export const MANUAL_OVERRIDES = {
         },
       ],
     },
-    coverageTitle: 'Types of Lab Tests You Can Book from Home',
-    coverageIntro: 'Choose a home test below, or call SIMS to arrange another blood or lab test.',
+    coverageTitle: 'Which lab tests can I do at home in Dubai?',
+    coverageIntro:
+      'You can book blood tests at home for CBC, diabetes, cholesterol, thyroid, kidney and liver function. Full body checkups, hormone tests and allergy tests are also available. Choose a home test below, or call SIMS to arrange another blood or lab test.',
     coverageLinksFirst: true,
     coverageLinks: [
       {
@@ -395,7 +400,7 @@ export const MANUAL_OVERRIDES = {
         before: 'Book discreet ',
         hint: 'Discreet sample collection at your location',
         label: 'STD tests at home',
-        to: '/std-test-at-home-dubai/',
+        to: '/std-test-at-home-dubai',
         after: '.',
       },
       {
@@ -2295,11 +2300,14 @@ export const MANUAL_OVERRIDES = {
   },
   'physiotherapy-at-home': {
     title: 'Physiotherapy at Home in Dubai: Convenient, Expert Rehab',
+    seoTitle: 'Physiotherapy at Home in Dubai: Expert Rehab | SIMS',
     metaDescription:
       'Get trusted DHA-certified physiotherapy at home in Dubai. Convenient 1-on-1 rehabilitation & mobility care in the comfort of your home.',
     hero: {
       eyebrow: 'Available 24/7 Support',
       headline: 'Physiotherapy at Home in Dubai: Convenient, Expert Rehab',
+      seoParagraph:
+        'SIMS Home Healthcare offers physiotherapy at home in Dubai for injury recovery, back pain, post-surgery rehab and mobility. A DHA-licensed physiotherapist visits your home, hotel or office and plans treatment around your condition. DHA Licence Number: 6394609. Call or WhatsApp +971 52 523 1028 to book your first session.',
       subheadline: 'Experience professional rehab in the comfort of your home. DHA Certified physiotherapy services in Dubai for back pain, sports injuries , post-op recovery & mobility.',
       bullets: [
         'Book licensed physiotherapists to your home, hotel, or office—available 7 days a week in Dubai.',
@@ -2317,7 +2325,9 @@ export const MANUAL_OVERRIDES = {
       ],
     },
     reasonsEyebrow: '',
-    reasonsTitle: 'Why Choose Home Physiotherapy Over a Clinic',
+    reasonsTitle: 'Why choose home physiotherapy over a clinic in Dubai?',
+    reasonsSubtitle:
+      'Home physiotherapy means no travel or waiting rooms while you recover. You get one-on-one sessions, with a treatment plan based on your own home. The same therapist can follow your progress from visit to visit where possible.',
     reasons: [
       {
         title: 'No travel during recovery',
@@ -2342,8 +2352,9 @@ export const MANUAL_OVERRIDES = {
           'The same therapist can follow your progress visit to visit where possible.',
       },
     ],
-    stepsTitle: 'How It Works',
-    stepsSubtitle: '',
+    stepsTitle: 'How does physiotherapy at home work in Dubai?',
+    stepsSubtitle:
+      'Call or WhatsApp SIMS and describe your condition, symptoms or doctor’s referral. We match you with a DHA-certified physiotherapist, who assesses your movement and posture at your home or hotel. Hands-on treatment begins during the first visit.',
     steps: [
       {
         title: 'Connect via Call or WhatsApp',
@@ -2387,9 +2398,9 @@ export const MANUAL_OVERRIDES = {
       },
     ],
     coverAreas: {
-      title: 'Areas We Cover',
+      title: 'Where in Dubai can I get physiotherapy at home?',
       intro:
-        'We provide home physiotherapy across Dubai, including these neighbourhoods and across the city.',
+        'We provide home physiotherapy across Dubai, including these neighbourhoods and across the city. Sessions can take place at your home, hotel or office. Call or WhatsApp us with your location to book.',
       areas: [
         { title: 'Downtown Dubai', description: 'Home physiotherapy for residents and visitors in Downtown.' },
         { title: 'Dubai Marina', description: 'Sessions at home along Dubai Marina.' },
@@ -2402,9 +2413,9 @@ export const MANUAL_OVERRIDES = {
         { title: 'Damac Hills', description: 'Physiotherapy at home in Damac Hills.' },
       ],
     },
-    coverageTitle: 'Physiotherapy at Home',
+    coverageTitle: 'What conditions can physiotherapy at home help with in Dubai?',
     coverageIntro:
-      'Our physiotherapists are trained to manage a wide range of health concerns, including:',
+      'Physiotherapy at home can help with back, neck, knee and shoulder pain, sports injuries, and recovery after surgery or a fracture. It is also available for elderly patients, children and people who are bedridden. Our physiotherapists are trained to manage a wide range of health concerns, including:',
     coverage: [
       'Orthopedic Physiotherapy',
       'Sports Injury Rehabilitation',
@@ -2510,11 +2521,14 @@ export const MANUAL_OVERRIDES = {
   },
   'nursing-care-at-home': {
     title: 'Nurse at Home in Dubai: 24/7 DHA-Licensed Nursing Care',
+    seoTitle: 'Nurse at Home in Dubai: 24/7 DHA-Licensed Care | SIMS',
     metaDescription:
       'Book a 24/7 DHA-certified nurse at home in Dubai. Fast, safe post-surgical care, wound dressing, ECG & injection administration at your home.',
     hero: {
       eyebrow: 'Available 24/7 Support',
       headline: 'Nurse at Home in Dubai: 24/7 DHA-Licensed Nursing Care',
+      seoParagraph:
+        'Book a nurse at home in Dubai with SIMS Home Healthcare for wound care, injections, post-surgery support and elderly care. A DHA-licensed nurse visits your home, hotel or office, day or night. DHA Licence Number: 6394609. Call or WhatsApp +971 52 523 1028 to arrange your visit.',
       subheadline: 'Compassionate, Professional Nursing Support in the Comfort of Your Home',
       bullets: [
         'Get licensed nursing care at your home, hotel, or workplace—24/7 across Dubai.',
@@ -2531,7 +2545,9 @@ export const MANUAL_OVERRIDES = {
         'You receive hospital-grade care at home, without long wait times or the stress of travel. Perfect for patients who require continuous attention, mobility support, or short-term medical supervision',
       ],
     },
-    reasonsTitle: 'Trusted by Families & Patients Across Dubai',
+    reasonsTitle: 'Why choose a home nurse from SIMS in Dubai?',
+    reasonsSubtitle:
+      'SIMS is trusted by families and patients across Dubai for one-on-one nursing care at home. Our male and female nurses are licensed by the Dubai Health Authority. You can book them day or night, for a single visit or ongoing care.',
     reasons: [
       {
         title: 'DHA-Certified Nurses with Clinical Experience',
@@ -2554,9 +2570,9 @@ export const MANUAL_OVERRIDES = {
           'Our services are competitively priced and fully inclusive—no hidden charges. Packages available for short-term or ongoing care.',
       },
     ],
-    stepsTitle: 'Nursing Care Dubai in 3 Easy Steps',
+    stepsTitle: 'How do I book a nurse at home in Dubai?',
     stepsSubtitle:
-      'Book in minutes. A DHA-certified nurse comes to your home, hotel, or office across Dubai — compassionate, professional care without the hospital visit.',
+      'Call or WhatsApp SIMS 24/7 with your location, preferred schedule and medical needs, and book in minutes. A DHA-certified nurse comes to your home, hotel, or office across Dubai — compassionate, professional care without the hospital visit. You can choose hourly, daily or overnight care.',
     steps: [
       {
         title: 'Reach Out Anytime',
@@ -2589,9 +2605,9 @@ export const MANUAL_OVERRIDES = {
         ],
       },
     ],
-    coverageTitle: 'Types of Nursing Care We Provide in Dubai',
+    coverageTitle: 'What can a nurse do at home in Dubai?',
     coverageIntro:
-      'At-home nursing care isn’t one-size-fits-all. That’s why we offer a wide range of personalized nursing services in Dubai—designed to meet your specific health needs, recovery goals, and daily routines. Whether you need short-term medical assistance or ongoing support for a loved one, our team of DHA-licensed home nurses brings hospital-grade care directly to your door.',
+      'A home nurse can help with post-surgery care, wound dressing, injections, IV drips, medication and elderly care. At-home nursing care isn’t one-size-fits-all. That’s why we offer a wide range of personalized nursing services in Dubai—designed to meet your specific health needs, recovery goals, and daily routines. Whether you need short-term medical assistance or ongoing support for a loved one, our team of DHA-licensed home nurses brings hospital-grade care directly to your door.',
     coverage: [
       'Post-Operative Care – At-home monitoring and recovery support',
       'Wound Dressing & Infection Control',
@@ -4273,11 +4289,14 @@ export const MANUAL_OVERRIDES = {
   },
   'iv-therapies': {
     title: 'IV Therapy at Home in Dubai: 24/7 Fast Hydration & Wellness',
+    seoTitle: 'IV Therapy at Home in Dubai: 24/7 Nurse Visits | SIMS',
     metaDescription:
       'Book 24/7 IV therapy at home in Dubai. DHA-licensed nurses deliver fast hydration, immunity & energy vitamin drips to your home or hotel in 30 mins.',
     hero: {
       eyebrow: 'Available 24/7 Support',
       headline: 'IV Therapy at Home in Dubai: 24/7 Fast Hydration & Wellness',
+      seoParagraph:
+        'SIMS Home Healthcare provides IV therapy at home in Dubai, including hydration and vitamin drips. A DHA-licensed nurse gives your drip at your home, hotel or office, day or night, using sterile equipment. DHA Licence Number: 6394609. Call or WhatsApp +971 52 523 1028 to book your session.',
       subheadline: 'Wellness & Recovery on Your Schedule – 24/7 IV Therapy Near You',
       bullets: [
         'Book DHA-certified nurses for IV hydration, vitamin drips, detox & more—available 24/7.',
@@ -4302,7 +4321,9 @@ export const MANUAL_OVERRIDES = {
       ],
     },
     reasonsEyebrow: '',
-    reasonsTitle: 'Why Choose SIMS for IV Therapy at Home',
+    reasonsTitle: 'Why choose SIMS for IV therapy at home in Dubai?',
+    reasonsSubtitle:
+      'Every drip is given by a DHA-licensed nurse using sterile, single-use equipment. The nurse does a brief health assessment first and monitors you throughout the session. A doctor consultation is available alongside your drip if needed.',
     reasons: [
       {
         title: 'DHA-licensed nurses',
@@ -4317,8 +4338,9 @@ export const MANUAL_OVERRIDES = {
         description: '',
       },
     ],
-    stepsTitle: 'How IV Therapy at Home Works',
-    stepsSubtitle: '',
+    stepsTitle: 'How does IV therapy at home work in Dubai?',
+    stepsSubtitle:
+      'Choose your preferred drip, or ask our team to recommend one. A DHA-licensed nurse then visits your home, hotel or office with sterile equipment and does a brief health assessment. The nurse gives the drip and monitors you throughout the session.',
     steps: [
       {
         title: 'Book your preferred drip',
@@ -4341,9 +4363,9 @@ export const MANUAL_OVERRIDES = {
         description: 'Within 30–45 minutes.',
       },
     ],
-    coverageTitle: 'Types of IV Therapy We Offer in Dubai',
+    coverageTitle: 'What types of IV therapy can I get at home in Dubai?',
     coverageIntro:
-      'We provide a wide range of IV therapy options based on your health, lifestyle, and wellness goals:',
+      'You can book hydration, vitamin, energy, immunity, jet lag and recovery drips, among others. Some drips may need a doctor’s assessment first, and we confirm this when you book. We provide a wide range of IV therapy options based on your health, lifestyle, and wellness goals:',
     coverage: [
       {
         title: 'Hydration IV Drip',
@@ -5258,8 +5280,9 @@ export const MANUAL_OVERRIDES = {
         },
       ],
     },
-    reasonsTitle: 'Why Choose Our Doctor at Hotel Service?',
-    reasonsSubtitle: 'Trusted, Private & Always Available – Medical Help Where You Stay',
+    reasonsTitle: 'Why choose a doctor at hotel service in Dubai?',
+    reasonsSubtitle:
+      'A doctor comes to your hotel room, so you don’t need to find a clinic while you are away. Our DHA-certified doctors are multilingual and work around the clock, including weekends and holidays. It is trusted, private and always available – medical help where you stay.',
     reasons: [
       {
         title: '24/7 Doctor Availability in All Hotels Across Dubai',
@@ -5279,9 +5302,9 @@ export const MANUAL_OVERRIDES = {
         description: 'We arrive quickly at your hotel, ensuring no delays in receiving essential care.',
       },
     ],
-    stepsTitle: 'How It Works – Doctor at Hotel in 3 Simple Steps',
+    stepsTitle: 'How do I get a doctor to my hotel room in Dubai?',
     stepsSubtitle:
-      'Book in minutes. A DHA-certified doctor arrives at your hotel room across Dubai — fast, private, and professional.',
+      'Call or WhatsApp SIMS with your hotel name, room number and symptoms, and book in minutes. A DHA-certified doctor arrives at your hotel room across Dubai — fast, private, and professional. The doctor usually arrives within 30–45 minutes, depending on your hotel location.',
     stepsLinks: [
       {
         before: 'Travelling in Dubai? Read about a ',
@@ -5312,9 +5335,9 @@ export const MANUAL_OVERRIDES = {
         ],
       },
     ],
-    coverageTitle: 'Conditions We Treat at Your Hotel',
+    coverageTitle: 'What can a hotel doctor treat in Dubai?',
     coverageIntro:
-      'Our hotel doctor service covers a wide range of non-emergency medical issues:',
+      'A hotel doctor can treat fever, flu, food poisoning, dehydration, allergies and minor injuries in your room. Medication can be prescribed if needed. Our hotel doctor service covers a wide range of non-emergency medical issues:',
     coverageLinks: [
       {
         before: 'If samples are needed, we can arrange ',
@@ -5355,7 +5378,9 @@ export const MANUAL_OVERRIDES = {
       'Children requiring pediatric attention',
     ],
     coverAreas: {
-      title: 'Doctor at Hotel — Areas We Cover in Dubai',
+      title: 'Which areas of Dubai do your hotel doctors cover?',
+      intro:
+        'Our doctors visit hotels across Dubai, including Downtown, Dubai Marina, Palm Jumeirah, Deira and Sheikh Zayed Road. Call us with your hotel name and room number to arrange a visit.',
       link: {
         before: 'See how care works as ',
         label: 'healthcare at your hotel doorstep',
@@ -6012,6 +6037,7 @@ export const MANUAL_OVERRIDES = {
   },
   'health-checkup-at-home': {
     title: 'Health Checkups at Home in Dubai: Full Body & Family Packages',
+    seoTitle: 'Health Checkups at Home in Dubai: Full Body | SIMS',
     metaDescription:
       'Book comprehensive health checkups at home in Dubai. DHA-certified doctors & nurses provide full body screenings, blood panels & family packages.',
     hero: {

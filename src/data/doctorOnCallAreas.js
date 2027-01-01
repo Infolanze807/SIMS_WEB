@@ -250,7 +250,7 @@ const AREAS = [
     shortName: 'JVC',
     tagline: 'Apartments & townhouses',
     image: u('photo-1460317442991-0ec209397118'),
-    metaTitle: 'Doctor on Call JVC | 24/7 Home Visit Doctors in Jumeirah Village Circle',
+    metaTitle: 'Doctor on Call JVC Dubai | 24/7 Home Visit Doctors',
     metaDescription:
       'Get a DHA-licensed doctor to your JVC apartment or townhouse in 30–45 minutes. Professional, 24/7 home medical consultations, IV drips, & prescriptions.',
     heading: '24/7 Doctor on Call Service in Jumeirah Village Circle (JVC)',

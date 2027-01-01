@@ -1,5 +1,5 @@
 export const STD_TEST_PAGE = {
-  path: '/std-test-at-home-dubai/',
+  path: '/std-test-at-home-dubai',
   title: 'STD Test at Home Dubai | Confidential Screening | SIMS',
   description:
     'Confidential STD test at home in Dubai. A DHA-licensed nurse collects your sample at home, hotel or office. Doctor-reviewed results. From AED 379.',

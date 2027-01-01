@@ -2,12 +2,12 @@
     "redirects": [
         {
             "source": "/services/std-test-at-home",
-            "destination": "/std-test-at-home-dubai/",
+            "destination": "/std-test-at-home-dubai",
             "permanent": true
         },
         {
             "source": "/services/std-test-at-home/",
-            "destination": "/std-test-at-home-dubai/",
+            "destination": "/std-test-at-home-dubai",
             "permanent": true
         },
         {
@@ -30,8 +30,14 @@
             "destination": "/blog/doctor-at-hotel-dubai-for-tourists",
             "permanent": true
         },
+        { "source": "/blog/iv-drips-at-home-dubai/", "destination": "/blog/iv-drip-at-home-dubai", "statusCode": 301 },
+        { "source": "/blog/home-doctor-visit-dubai-guide/", "destination": "/blog/home-doctor-visit-dubai-step-by-step-guide", "statusCode": 301 },
+        { "source": "/blog/common-health-problems-treated-at-home-dubai/", "destination": "/blog/conditions-treated-doctor-at-home-dubai", "statusCode": 301 },
+        { "source": "/blog/fell-sick-at-hotel-dubai-medical-help/", "destination": "/blog/doctor-at-hotel-dubai-for-tourists", "statusCode": 301 },
         { "source": "/doctor-at-home", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/doctor-at-home/", "destination": "/services/doctor-at-home", "statusCode": 301 },
+        { "source": "/doctor-at-home-dubai", "destination": "/services/doctor-at-home", "statusCode": 301 },
+        { "source": "/doctor-at-home-dubai/", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/services/home-visit-doctor", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/services/home-visit-doctor/", "destination": "/services/doctor-at-home", "statusCode": 301 },
         { "source": "/doctor-on-call", "destination": "/services/doctor-on-call", "statusCode": 301 },
@@ -54,10 +60,19 @@
         { "source": "/flu-vaccination-at-home/", "destination": "/services/flu-vaccination-at-home-in-dubai", "statusCode": 301 },
         { "source": "/pediatrician-at-home", "destination": "/services/pediatrician-at-home", "statusCode": 301 },
         { "source": "/pediatrician-at-home/", "destination": "/services/pediatrician-at-home", "statusCode": 301 },
+        { "source": "/wound-care-at-home-dubai", "destination": "/services/wound-care", "statusCode": 301 },
+        { "source": "/wound-care-at-home-dubai/", "destination": "/services/wound-care", "statusCode": 301 },
+        { "source": "/iv-therapy-at-home-dubai", "destination": "/services/iv-therapies", "statusCode": 301 },
+        { "source": "/iv-therapy-at-home-dubai/", "destination": "/services/iv-therapies", "statusCode": 301 },
+        { "source": "/pediatrician-on-call-dubai", "destination": "/services/pediatrician-at-home", "statusCode": 301 },
+        { "source": "/pediatrician-on-call-dubai/", "destination": "/services/pediatrician-at-home", "statusCode": 301 },
+        { "source": "/hormones-lab-test", "destination": "/services/hormones-lab-test", "statusCode": 301 },
+        { "source": "/hormones-lab-test/", "destination": "/services/hormones-lab-test", "statusCode": 301 },
         { "source": "/Home", "destination": "/", "statusCode": 301 },
         { "source": "/Home/", "destination": "/", "statusCode": 301 },
         { "source": "/services/", "destination": "/services", "statusCode": 301 },
         { "source": "/about/", "destination": "/about", "statusCode": 301 },
-        { "source": "/contact/", "destination": "/contact", "statusCode": 301 }
+        { "source": "/contact/", "destination": "/contact", "statusCode": 301 },
+        { "source": "/:path+/", "destination": "/:path+", "statusCode": 301 }
     ]
 }

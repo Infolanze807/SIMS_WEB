@@ -9,6 +9,7 @@ import ServiceBookActions from './ServiceBookActions';
 const ServiceDetailHero = ({
   eyebrow,
   headline,
+  seoParagraph,
   subheadline,
   bullets = [],
   image,
@@ -90,6 +91,9 @@ const ServiceDetailHero = ({
             >
               {headline}
             </motion.h1>
+            {seoParagraph && (
+              <p className="max-w-2xl text-base font-medium leading-relaxed text-white/85">{seoParagraph}</p>
+            )}
             {prioritizeImage && image && (
               <div className="relative lg:hidden">
                 <div className="relative aspect-[4/3] max-h-[280px] overflow-hidden rounded-[28px] border border-white/15 shadow-[0_24px_50px_rgba(0,0,0,0.35)]">
